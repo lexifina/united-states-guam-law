@@ -1,0 +1,69 @@
+# Public Law 34-79
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+2/14/2018 8:57 AM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+11/03/17 Committee on Appropriations 
+and Adjudication 
+11/08/17 Re‐referred : Committee on 
+Health, Tourism, Military 
+Affairs and Senior Citizens 
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+1/22/2018
+AN ACT TO REPEAL AND REENACT § 12212.1, AND TO REPEAL §§
+12212.2 AND 12212.3, ALL OF ARTICLE 2, PART 1, CHAPTER 12,
+TITLE 10, GUAM CODE ANNOTATED, RELATIVE TO EXPANDING
+ACCESS TO PHYSICIANS’ PROFESSIONAL PROFILES.
+01/26/18 01/29/181:45 p.m. 2/9/18
+34‐79 2/9/2018
+12/15/17
+11:00  a.m.
+1/18/18
+10:48 a.m.
+As Substituted by the Committee
+Fiscal Note
+Request
+11/03/17
+Fiscal Note
+11/16/17
+NOTES
+Received: 2/13/18
+Mess and Comm. Doc. No.
+ 34GL‐18‐1527.
+202‐34 (LS)
+As substituted by the 
+Committee on Health, 
+Tourism, Military Affairs 
+and Senior Citizens.
+Mary Camacho Torres
+James V. Espaldon 
+AN ACT TO AMEND § 12212.1 OF CHAPTER 12, TITLE 10, GUAM 
+CODE ANNOTATED, RELATIVE TO EXPANDING ACCESS TO 
+PHYSICIANS’ PROFESSIONAL PROFILES.
+10/26/17
+12:04 p.m. 
+Page 1
+
+
+
+Doc. No. 34GL-18-1527.
+
+Doc. No. 34GL-18-1527.
+
+Doc. No. 34GL-18-1527.
+
+Doc. No. 34GL-18-1527.
+
+Doc. No. 34GL-18-1527.
+
+Doc. No. 34GL-18-1527.
+
+Doc. No. 34GL-18-1527.
+
+Doc. No. 34GL-18-1527.
+
+Doc. No. 34GL-18-1527.
