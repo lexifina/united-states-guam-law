@@ -1,0 +1,51 @@
+# Public Law 34-140
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+12/19/2018 1:25 PM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+2/9/18
+10:07 a.m.
+Committee on Appropriations 
+and Adjudication 
+2/26/18 Re‐referred : 
+Committee on Environment, 
+Land, Agriculture, and 
+Procurement Reform
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW DATE SIGNED
+11/28/18
+AN ACT TO ADD A NEW CHAPTER 76A TO DIVISION 3 OF TITLE 10,
+GUAM CODE ANNOTATED, RELATIVE TO ABOVEGROUND STORAGE OF
+REGULATED SUBSTANCES. 11/30/18 11/30/187:55 p.m. 12/12/18 34‐140 12/12/18
+NOTES
+Received: 12/19/18
+Mess and Comm. Doc. No.
+34GL‐18‐2662.
+4/6/18
+9:00 a.m.
+10/16/18
+4:35 p.m.
+As amended by the Committee 
+on Environment,
+Land, Agriculture and 
+Procurement Reform.
+AN ACT TO ADD A NEW CHAPTER 76A TO DIVISION 3 OF TITLE 10,
+GUAM CODE ANNOTATED, RELATIVE TO ABOVEGROUND STORAGE OF
+REGULATED SUBSTANCES.
+Thomas C. Ada 1/31/18
+8:47 a.m.
+236‐34 (COR)
+As amended by the 
+Committee on 
+Environment, Land, 
+Agriculture and 
+Procurement Reform.
+Fiscal Note 
+Request 
+2/9/18
+Fiscal Note
+2/23/18
+Page 1
