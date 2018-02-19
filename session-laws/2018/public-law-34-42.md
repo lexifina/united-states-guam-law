@@ -1,0 +1,382 @@
+# Public Law 34-42
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+9/19/2017 5:36 PM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF THE
+EXECUTIVE BRANCH OF THE GOVERNMENT OF GUAM FOR FISCAL
+YEAR ENDING SEPTEMBER 30, 2018, MAKING OTHER
+APPROPRIATIONS, AND ESTABLISHING MISCELLANEOUS AND
+ADMINISTRATIVE PROVISIONS.
+AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF THE
+EXECUTIVE, LEGISLATIVE, AND JUDICIAL BRANCHES OF THE
+GOVERNMENT OF GUAM FOR FISCAL YEAR ENDING SEPTEMBER 30,
+2018 AND FISCAL YEAR ENDING SEPTEMBER 30, 2019, MAKING
+OTHER APPROPRIATIONS, AND ESTABLISHING MISCELLANEOUS
+AND ADMINISTRATIVE PROVISIONS.
+SESSION DATE TITLE DATE PASSED DATE AND TIMETRANSMITTED  DUE DATE
+8/14/2017 8/30/17
+8/30/17
+4:41  p.m. 
+As substituted by the Committee on 
+Appropriations and Adjudication; and 
+amended in the Committee of the Whole
+09/11/17
+SESSION DATE DATE PASSED DATE AND TIMETRANSMITTED  DATE SIGNED
+9/16/2017 OVERRIDDEN9/16/2017 9/16/174:14 p.m. 9/19/17
+8/14/17
+1:52 p.m
+As Substituted by the 
+Committee on Appropriations and 
+Adjudication
+Fiscal Note 
+Request 
+2/27/17
+Fiscal Note
+3/20/17
+NOTES
+Received: 9/19/17
+Mess and Comm. Doc. No.
+ 34GL‐17‐0986.
+2/23/17 Committee on Appropriations 
+and Adjudication 
+Committee on Rules  
+By request of i Maga’låhen 
+Guåhan, the Governor of Guam, 
+in accordance with the Organic 
+Act of Guam.
+2/16/17
+8:19 a.m.
+AS SUBSTITUTED 
+8/14/17
+1:52 p.m.
+NOTES
+AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF THE 
+EXECUTIVE, LEGISLATIVE, AND JUDICIAL BRANCHES OF THE 
+GOVERNMENT OF GUAM FOR FISCAL YEAR ENDING SEPTEMBER 30, 
+2018, MAKING OTHER APPROPRIATIONS, AND ESTABLISHING 
+MISCELLANEOUS AND ADMINISTRATIVE PROVISIONS.
+P.L. 34‐42
+DESIGNATED INTO LAW
+Received: 9/11/17
+Mess and Comm. Doc. No.
+ 34GL‐17‐0961.
+VETOED
+ 22‐34 (COR) 
+Page 1
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986. 
+
+Doc. No. 34GL-17-0986.
