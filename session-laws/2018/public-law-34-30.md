@@ -1,0 +1,58 @@
+# Public Law 34-30
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+7/17/2017 9:25 AM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Michael F.Q. San Nicolas
+Thomas C. Ada
+William M. Castro 
+AN ACT TO ADD A NEW SUBSECTION (c) TO § 61543 OF
+SUBARTICLE 5, ARTICLE 5, CHAPTER 61, TITLE 21, GUAM
+CODE ANNOTATED, RELATIVE TO ELECTRONIC SIGNAGE.
+5/23/17
+11:47 a.m.
+5/26/17 Committee on Environment, 
+Land, Agriculture, and 
+Procurement Reform
+6/9/17
+1:30 p.m.
+6/20/17
+12:14 p.m.
+As amended by the Committee on  
+Environment, Land, Agriculture, and 
+Procurement Reform
+Fiscal Note
+Request
+5/26/17
+Fiscal Note
+6/7/17
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW DATE SIGNED
+6/26/17
+AN ACT TO ADD A NEW SUBSECTION (c) TO § 61543 OF
+SUBARTICLE 5, ARTICLE 5, CHAPTER 61, TITLE 21, GUAM
+CODE ANNOTATED, RELATIVE TO ELECTRONIC SIGNAGE.
+6/30/17
+7/3/17
+2:10 p.m.
+As amended by the Committee on  
+Environment, Land, Agriculture, and 
+Procurement Reform.
+7/14/17 Public Law No. 34‐30 7/13/2017
+NOTES
+Received: 7/14/17
+Mess and Comm. Doc. No.
+ 34GL‐17‐0735
+95‐34 (LS) 
+Page 1
+
+
+
+Doc. No. 34GL-0735.
+
+Doc. No. 34GL-0735.
+
+Doc. No. 34GL-0735.
