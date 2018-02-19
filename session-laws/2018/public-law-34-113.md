@@ -1,0 +1,62 @@
+# Public Law 34-113
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+7/24/2018 3:56 PM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Michael F.Q. San Nicolas 3/27/18 Committee on Appropriations 
+and Adjudication 
+3/28/18 Committee on Education, 
+Finance and Taxation 
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE
+7/2/18 7/2/18 7/2/18
+5:52 p.m.
+7/13/18
+SESSION DATE OVERRIDDEN TRANSMITTED  DATE
+7/17/18 7/17/18 7/17/18
+4:10 p.m. 7/18/18
+AN ACT TO REPEAL SECTIONS 1, 3, 4, 16, 17, AND 18; AND TO AMEND   
+SECTION 2, ALL OF PUBLIC LAW 34‐87, RELATIVE TO REPEALING THE
+IMPOSITION OF A GENERAL SALES TAX IN GUAM.
+VETOED
+34‐113
+NOTES
+NOTES
+7/13/18 Received: 7/13/18
+Mess and Comm. Doc. No.
+ 34GL‐18‐2077.
+5/2/18 1:00 p.m.
+6/5/18 5:00 p.m.
+6/11/18 4:00 p.m.
+262‐34 (COR)
+As corrected by the Prime 
+Sponsor; and amended by 
+the Committee on Education, 
+Finance and Taxation and 
+further amended on the 
+Floor.
+7/2/18
+11:18 a.m.
+As amended by the Committee on 
+Education, Finance, and Taxation.
+Fiscal Note
+Request 
+3/30/18
+Fiscal Note 
+4/4/18
+Received: 7/18/18
+Mess and Comm. Doc. No.
+ 34GL‐18‐2101.
+AN ACT TO REPEAL §§ 1, 3, 4, 16, 17, AND 18 AND TO AMEND §§2
+AND 19, ALL OF PUBLIC LAW 34‐87, RELATIVE TO REPEALING THE
+IMPOSITION OF A GENERAL SALES TAX IN GUAM.
+3/19/18
+8:20 a.m.
+AS CORRECTED
+3/22/18
+2:54 p.m. 
+PUBLIC LAW
+Page 1
