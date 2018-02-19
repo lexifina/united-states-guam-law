@@ -1,0 +1,111 @@
+# Public Law 34-73
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+2/14/2018 8:49 AM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+7/5/17 Committee on Appropriations 
+and Adjudication 
+Re‐referred:
+7/10/17
+Re‐referred Committee: 
+Committee on Health, Tourism, 
+Military Affairs and Senior 
+Citizens 
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+1/22/2018
+AN ACT TO ADD A NEW ARTICLE 2A TO CHAPTER 12, PART 1, OF
+TITLE 10, GUAM CODE ANNOTATED, RELATIVEFOR PURPOSES TOF
+ADOPTING THE “INTERSTATE MEDICAL LICENSURE COMPACT”
+PURSUANT TO LAW.
+01/26/18 01/29/181:45 p.m. 2/9/18
+34‐73 2/9/2018
+NOTES
+Received: 2/13/18
+Mess and Comm. Doc. No.
+ 34GL‐18‐1521.
+6/23/17
+4:52 p.m.
+9/14/17
+4:00 p.m.
+Fiscal Note
+Request
+7/5/17
+Fiscal Note
+ Waiver
+7/28/17
+11/20/17
+4:31 p.m.
+124‐34 (COR)
+AN ACT TO ADD NEW ARTICLE 2A TO CHAPTER 12, PART 1 OF TITLE
+10, GUAM CODE ANNOTATED, FOR PURPOSES OF ADOPTING THE
+INTERSTATE MEDICAL LICENSURE COMPACT PURSUANT TO LAW.
+Dennis G. Rodriguez, Jr. 
+Joe S. San Agustin
+Fernando B. Esteves
+Tommy A. Morrison
+FRANK B. AGUON, JR.
+William M. Castro
+Telena C. Nelson
+Page 1
+
+
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
+
+Doc. No. 34GL-18-1521.
