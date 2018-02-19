@@ -1,0 +1,87 @@
+# Public Law 34-18
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+6/13/2017 12:52 PM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Mary Camacho Torres 
+AN ACT TO ADD CHAPTER 50 TO TITLE 15, GUAM CODE
+ANNOTATED, RELATIVE TO FIDUCIARY ACCESS TO DIGITAL
+ASSETS.
+4/28/17
+10:49 a.m.
+5/1/17 Committee on Culture and 
+Justice 
+5/11/17
+10:00 a.m.
+5/16/17
+2:27 p.m.
+As amended by the Committee on 
+Culture and Justice. 
+Fiscal Note
+Request
+5/1/17
+Fiscal Note 
+Waiver 
+5/19/17
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE LAPSED INTO LAW DATE 
+5/23/2017
+AN ACT TO ADD A NEW CHAPTER 50 TO TITLE 15, GUAM
+CODE ANNOTATED, RELATIVE TO FIDUCIARY ACCESS TO
+DIGITAL ASSETS.
+5/26/17
+5/26/2017
+5:25 p.m.
+As amended by the 
+Committee on Culture and 
+Justice.
+6/7/17 Public Law No. 34‐18 6/8/17
+NOTES
+Received: 6/13/17
+Mess and Comm. Doc. No.
+ 34GL‐17‐0628
+82‐34 (COR) 
+Page 1
+
+
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
+
+Doc. No. 34GL-17-0628.
