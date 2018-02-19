@@ -1,0 +1,402 @@
+# Public Law 34-80
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+2/14/2018 8:58 AM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Dennis G. Rodriguez, Jr. 
+Joe S. San Agustin
+AN ACT TO ADOPT THE RULES AND REGULATIONS ATTACHED AS 
+EXHIBIT “A” HERETO ENTITLED “THE RULES AND REGULATIONS 
+GOVERNING THE JOAQUIN (KC) CONCEPCION II COMPASSIONATE 
+CANNABIS USE ACT OF 2013”, AND TO AMEND § 122503 (aa) OF 
+ARTICLE 25, DIVISION 1, CHAPTER 102OF TITLE 10, GUAM CODE 
+ANNOTATED, RELATIVE TO ALLOWING MEDICAL USE OF CANNABIS 
+BY NON‐RESIDENTS, AND TO MODIFY OTHER DEFINITIONS 
+CONTAINED IN MEDICAL CANNABIS LAW. 
+11/13/17
+3:53 p.m. 
+11/21/17 Committee on Health, Tourism, 
+Military Affairs and Senior 
+Citizens 
+12/05/17
+5:30 p.m.
+ 
+12/14/17
+2:00 p.m. 
+12/21/17 
+9:00 a.m. 
+1/22/18 
+12:16 p.m. 
+As Substituted
+ by the Committee.
+Fiscal Note
+Request
+11/21/17
+Fiscal Note
+12/18/17
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+1/22/2018
+AN ACT TO ADOPT THE RULES AND REGULATIONS ATTACHED AS
+EXHIBIT A HERETO, ENTITLED: “RULES AND REGULATIONS
+GOVERNING THE JOAQUIN (KC) CONCEPCION II COMPASSIONATE
+CANNABIS USE ACT OF 2013”; AND TO AMEND SUBSECTIONS (a),
+(g), (h), (o), (t), AND (aa) OF § 122503, AND SUBSECTION (4) OF §
+122510, ALL OF ARTICLE 25, PART 2, CHAPTER 12, DIVISION 1, TITLE
+10, GUAM CODE ANNOTATED, RELATIVE TO ALLOWING MEDICAL
+USE OF CANNABIS BY NON‐RESIDENTS AND AMENDING CERTAIN
+DEFINITIONS CONTAINED IN THE MEDICAL CANNABIS LAW.
+01/26/18 01/29/181:45 p.m. 2/9/18
+34‐80 2/9/2018
+210‐34 (COR)
+As substituted by the 
+Committee on Health,
+Tourism, Military Affairs 
+and Senior Citizens;and 
+amended on the Floor.
+NOTES
+Received: 2/13/18
+Mess and Comm. Doc. No.
+ 34GL‐18‐1528.
+Page 1
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
+
+Doc. No. 34GL-18-1528.
