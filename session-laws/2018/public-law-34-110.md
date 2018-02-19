@@ -1,0 +1,78 @@
+# Public Law 34-110
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+6/7/2018 10:42 AM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Régine Biscoe Lee AN ACT TO ADD A NEW CHAPTER 54B TO TITLE 10, GUAM CODE
+ANNOTATED, RELATIVE TO IMPOSING AN OPTIONAL BAG FEE ON
+BANNING SINGLE‐USECARRYOUT BAGS PROVIDED TO CONSUMERS BY
+RETAIL ESTABLISHMENTS ON GUAM; AND TO CITE THIS ACT AS THE
+“CHOOSE TO REUSE: MUNGNGA MA AYEK I PLASTEK  ACT OF 2018.”
+3/23/18
+5:15 p.m.
+AS CORRECTED
+4/2/18
+9:36 a.m.
+4/2/18 Committee on Environment, 
+Land, Agriculture, and 
+Procurement Reform
+5/03/18
+4:00 p.m.
+5/15/18
+1:38 p.m.
+As amended by the Committee on  
+Environment, Land, Agriculture, and 
+Procurement Reform.
+Fiscal Note
+Request
+4/3/18
+Fiscal Note
+5/9/18
+Supplemental Information 
+append to the report by a motion 
+on session floor 5/21/18.
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW DATE SIGNED
+5/21/18
+AN ACT TO ADD A NEW CHAPTER 54B TO TITLE 10, GUAM CODE
+ANNOTATED, RELATIVE TO BANNING SINGLE‐USE CARRYOUT BAGS
+PROVIDED TO CONSUMERS BY RETAIL ESTABLISHMENTS ON GUAM;
+AND TO CITE THIS ACT AS THE “CHOOSE TO REUSE: MUNGNGA MA
+AYEK I PLASTEK  ACT OF 2018."
+5/23/18 5/24/2018
+4:30 p.m.
+6/5/18
+34‐110 6/5/18
+Received: 6/6/18
+Mess and Comm. Doc. No.
+34GL‐18‐1964.
+NOTES
+268‐34 (COR)
+As corrected by the Prime 
+Sponsor; amended by the 
+Committee on 
+Environment, Land, 
+Agriculture, and 
+Procurement Reform; and 
+further amended on the 
+Floor.
+Page 1
+
+
+
+Doc. No. 34GL-18-1964.
+
+Doc. No. 34GL-18-1964.
+
+Doc. No. 34GL-18-1964.
+
+Doc. No. 34GL-18-1964.
+
+Doc. No. 34GL-18-1964.
+
+Doc. No. 34GL-18-1964.
+
+Doc. No. 34GL-18-1964.
