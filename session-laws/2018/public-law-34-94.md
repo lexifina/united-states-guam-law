@@ -1,0 +1,54 @@
+# Public Law 34-94
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+5/20/2018 2:20 PM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+12/27/17 Committee on Appropriations 
+and Adjudication 
+1/2/18 Committee on Environment, 
+Land, Agriculture, and 
+Procurement Reform
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+4/23/18
+AN ACT TO AUTHORIZE THE SALE OF A THREE HUNDRED NINETY‐FOUR
+(394) SQUARE METER IRREGULAR REMNANT PORTION OF THE OLD
+PITI ‐AGAÑA ROAD FRONTING LOT 85‐2‐R1 IN THE MUNICIPALITY OF
+PITI.
+5/01/18 5/03/2018
+11:50 a.m.
+5/15/18
+34‐94 5/14/18
+NOTES
+Received: 5/17/18
+Mess and Comm. Doc. No.
+ 34GL‐18‐1892.
+12/22/17
+3:15 p.m.
+Thomas C. Ada AN ACT TO AUTHORIZE THE SALE OF A 394 SQUARE METER IRREGULAR
+REMNANT PORTION OF THE OLD PITI‐AGANA ROAD FRONTING LOT 85‐
+2‐R1 IN THE MUNICIPALITY OF PITI.
+2/9/18
+1:00 p.m. 
+3/13/18
+10:18 a.m.
+As amended by the Committee on  
+Environment, Land, Agriculture, and 
+Procurement Reform.
+Fiscal Note
+Request
+12/28/17
+Fiscal Note 
+1/8/18
+222‐34 (COR)
+As amended by the 
+Committee on 
+Environment,
+Land, Agriculture and 
+Procurement Reform;
+and further amended 
+on the Floor.
+Page 1
