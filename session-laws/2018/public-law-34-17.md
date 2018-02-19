@@ -1,0 +1,73 @@
+# Public Law 34-17
+
+34th GL CLERKS OFFICE
+Bill HISTORY
+6/13/2017 4:31 PM
+I Mina'Trentai Kuåttro Na Liheslaturan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+B. J.F. Cruz
+AN ACT TO ADD A NEW CHAPTER 15 TO TITLE 2, GUAM
+CODE ANNOTATED, RELATIVE TO ESTABLISHING THE
+GUAM COUNCIL ON CLIMATE CHANGE PREPAREDNESS
+AND RESILIENCY (GUAM C3PR).
+4/17/17
+8:29 a.m.
+4/18/17 Committee on Environment, 
+Land, Agriculture, and 
+Procurement Reform
+5/4/17
+9:00 a.m.
+5/16/17
+2:27 p.m.
+As amended by the Committee on 
+Environment, Land, Agriculture, 
+and Procurement Reform.
+Fiscal Note
+Request
+4/18/17
+Fiscal Note
+5/2/17
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE LAPSED INTO LAW DATE 
+5/23/2017
+AN ACT TO ADD  A NEW CHAPTER 15 TO TITLE 2 OF GUAM 
+CODE ANNOTATED, RELATIVE TO ESTABLISHING THE
+GUAM COUNCIL ON CLIMATE CHANGE PREPAREDNESS
+AND RESILIENCY (GUAM C3PR).
+5/26/17
+5/26/2017
+5:25 p.m.
+As amended by the 
+Committee on Environment, 
+Agriculture, Land and 
+Procurement Reform; and 
+further amended on the 
+Floor.
+6/7/17 Public Law No. 34‐17 6/8/17
+79‐34 (COR)
+NOTES
+Received: 6/13/17
+Mess and Comm. Doc. No.
+ 34GL‐17‐0627
+Page 1
+
+
+
+Doc. No. 34GL-17-0627.
+
+Doc. No. 34GL-17-0627.
+
+Doc. No. 34GL-17-0627.
+
+Doc. No. 34GL-17-0627.
+
+Doc. No. 34GL-17-0627.
+
+Doc. No. 34GL-17-0627.
+
+Doc. No. 34GL-17-0627.
+
+Doc. No. 34GL-17-0627.
+
+Doc. No. 34GL-17-0627.
