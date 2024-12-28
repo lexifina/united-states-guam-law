@@ -1,0 +1,65 @@
+# Public Law 37-51
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+12/15/2023 9:24 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Sabina Flores Perez
+Chris Barnett
+Roy A. B. Quinata
+Joanne Brown
+William A. Parkinson
+Jesse A. Lujan
+ Joe S. San Agustin
+Tina Rose Muña Barnes
+Telo T. Taitague
+AN ACT TOADD A NEW §5428 TO SUBARTICLE A, ARTICLE 9, CHAPTER 5,
+DIVISION 1, TITLE 5, GUAM CODE ANNOTATED, RELATIVE TO
+ADMINISTRATIVE REVIEW OF CRITICAL GOVERNMENT OF GUAM
+PROCUREMENT CONTRACT DECISIONS IN EXCESS OF FIVE MILLION DOLLARS
+($5,000,000).
+2/9/23
+2:22 p.m.
+2/10/23 Committee on Environment, Revenue 
+and Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+Request: 2/10/23
+2/16/23
+2/23/23
+9:00 a.m.
+4/7/23
+2:49 p.m.
+As amended by the Committee on 
+Environment, Revenue and 
+Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+ Additional Testimonies 
+6/22/23
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+11/27/23
+AN ACT TOADD NEW §§ 5428 AND 5429 TO SUBARTICLE A OF ARTICLE 9,
+CHAPTER 5, TITLE 5, GUAM CODE ANNOTATED, RELATIVE TO
+ADMINISTRATIVE REVIEW OF GOVERNMENT OF GUAM CRITICAL
+PROCUREMENT CONTRACT DECISIONS REASONABLY EXPECTED TO COST
+FIVE MILLION DOLLARS ($5,000,000) OR MORE USING FUNDS FROM THE
+AMERICAN RESCUE PLAN ACT AND OR THE INFRASTRUCTURE INVESTMENT
+AND JOBS ACT.
+11/30/23 12/1/23 12/13/23 37-51 12/13/23
+NOTES
+Received: 12/13/23
+Messages and Communications 
+ Doc. No.  37GL-23-1334
+36-37 (COR)
+As amended by the 
+Committee on 
+Environment, Revenue 
+and Taxation, Labor, 
+Procurement, and 
+Statistics, Research, 
+and Planning; 
+substituted; and further 
+amended on the Floor
+CLERKS OFFICE Page 1
