@@ -1,0 +1,61 @@
+# Public Law 37-25
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY‐SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+7/14/2023 10:08 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Chris Barnett
+Telo T. Taitague
+Joe S. San Agustin
+Amanda L. Shelton
+Christopher M. Dueñas
+Jesse A. Lujan
+Dwayne T.D. San Nicolas
+Thomas J. Fisher
+William A. Parkinson
+Roy A.B. Quinata
+Frank Blas, Jr.
+Therese M. Terlaje
+Joanne Brown
+Tina Rose Muña Barnes
+Sabina Flores Perez
+AN ACT TO ADD A NEW § 7117 TO CHAPTER 7, TITLE 17 GUAM CODE ANNOTATED
+RELATIVE TO REQUIRING THE AVAILABILITY OF AUTOMATED EXTERNAL DEFIBRILLATORS
+ON ALL SCHOOL CAMPUSES OF THE GUAM DEPARTMENT OF EDUCATION BY JUNE 30,
+2024.
+2/13/23
+5:18 p.m.
+2/16/23
+8:01 a.m.
+Committee on Education, Public Safety 
+and the Arts
+Request: 2/16/23
+3/8/23
+4/6/23
+2:00 p.m.
+5/3/23 
+5:02 p.m.
+As amended by the Committee on 
+Education, Public Safety and the 
+Arts
+SESSION DATE TITLE DATE  PASSED TRANSMITTED   DUE DATE PUBLIC  LAW NO.  DATE SIGNED
+6/27/23
+AN ACT TO ADD NEW §§ 7117 AND 7117.1 TO CHAPTER 7 OF TITLE 17, GUAM CODE
+ANNOTATED, RELATIVE TO REQUIRING THE AVAILABILITY OF AUTOMATED EXTERNAL
+DEFIBRILLATORS AT ALL SCHOOL CAMPUSES OF THE GUAM DEPARTMENT OF EDUCATION
+BY JUNE 30, 2024. 6/30/23 6/30/23 7/12/23 37‐25 7/12/23
+42‐37 (COR)
+As amended by the 
+Committee on
+Education, Public 
+Safety, and the Arts; 
+and
+further amended on 
+the Floor NOTES
+Received: 7/12/23
+Messages and Communications
+Doc. No. 37GL‐23‐0711
+CLERKS OFFICE Page 1
