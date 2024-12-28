@@ -1,0 +1,70 @@
+# Public Law 37-41
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+8/16/2023 9:16 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Sabina Flores Perez
+Chris Barnett
+Frank Blas, Jr.
+Joanne Brown
+Christopher M. Dueñas
+Thomas J. Fisher
+Jesse A. Lujan
+Tina Rose Muña Barnes
+William A. Parkinson
+Roy A. B. Quinata
+Joe S. San Agustin
+Dwayne T.D. San Nicolas
+Amanda L. Shelton
+Telo T. Taitague
+ Therese M. Terlaje
+AN ACT TOADD A NEW § 12217, DIVISION 4, CHAPTER 12, OF TITLE 2, GUAM
+ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO THE ADOPTION OF RULES AND
+REGULATIONS TO IMPLEMENT PUBLIC LAW 37-6 PROVIDING TEMPORARY EXPEDITED
+PROCUREMENT PROTEST PROCEDURES FOR ACQUISITIONS FUNDED WITH AMERICAN
+RESCUE PLAN ACT, EDUCATION STABILIZATION FUND, OR HEAD START GRANT MONEYS
+ALLOTTED TO THE GUAM DEPARTMENT OF EDUCATION.
+7/7/23
+2:22 p.m.
+7/7/23 Committee on Environment, Revenue 
+and Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+Request: 7/7/23
+Waiver: 7/17/23
+7/18/23
+5:00 p.m.
+7/25/23
+1:42 p.m.
+As amended by the Committee on 
+Environment, Revenue and 
+Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+7/31/23
+AN ACT TOADD A NEW § 12117 TO CHAPTER 12 OF DIVISION 4, TITLE 2, GUAM
+ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO THE ADOPTION OF RULES AND
+REGULATIONS PROVIDING TEMPORARY EXPEDITED PROCUREMENT PROTEST
+PROCEDURES FOR ACQUISITIONS FUNDED WITH AMERICAN RESCUE PLAN ACT,
+EDUCATION STABILIZATION FUND, OR HEAD START GRANT MONEYS ALLOTTED TO THE
+GUAM DEPARTMENT OF EDUCATION.
+8/3/23 8/3/23 8/15/23 37-41 8/15/23
+NOTES
+Received: 8/15/23
+Messages and Communications 
+ Doc. No.  37GL-23-0865
+149-37 (COR)
+As amended by the 
+Committee on
+Environment, Revenue 
+and Taxation, 
+Labor, Procurement, and 
+Statistics,
+Research, and Planning; 
+substituted; 
+and further amended on 
+the Floor
+CLERKS OFFICE Page 1
