@@ -1,0 +1,68 @@
+# Public Law 37-29
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY‐SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+7/14/2023 10:35 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Sabina Flores Perez
+Telo T. Taitague
+Chris Barnett
+Joanne Brown
+Frank Blas, Jr.
+Thomas J. Fisher
+Christopher M. Dueñas
+Jesse A. Lujan
+Tina Rose Muña Barnes
+William A. Parkinson
+Roy A.B. Quinata
+Joe S. San Agustin
+Dwayne T.D. San Nicolas
+Amanda L. Shelton
+Therese M. Terlaje
+AN ACT TO REPEAL AND REENACT § 1310 OF ARTICLE 1, CHAPTER 1, TITLE 22 GUAM
+ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO ADOPTING UPDATED
+EMISSION STANDARDS FOR SULFUR OXIDES FROM FUEL COMBUSTION TO ENSURE THE
+ISLAND OF GUAM MEETS THE NATIONAL AMBIENT AIR QUALITY STANDARDS FOR SULFUR
+DIOXIDE BY THE GUAM ENVIRONMENTAL PROTECTION AGENCY.
+4/19/23
+11:28 a.m.
+4/19/23 Committee  on Environment, Revenue 
+and Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+Request: 4/19/23
+Waiver:5/1/23
+5/5/23
+9:00 a.m.
+5/11/23
+2:29 p.m.
+As amended by the Committee on 
+Environment, Revenue and 
+Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+SESSION DATE TITLE DATE  PASSED TRANSMITTED   DUE DATE PUBLIC  LAW NO.  LAPSED
+6/27/23
+AN ACT TO REPEAL AND REENACT § 1310 OF ARTICLE 3, CHAPTER 1, TITLE 22, GUAM
+ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO ADOPTING UPDATED
+EMISSION STANDARDS FOR SULFUR OXIDES FROM FUEL COMBUSTION TO ENSURE THE
+ISLAND OF GUAM MEETS THE NATIONAL AMBIENT AIR QUALITY STANDARDS FOR SULFUR
+DIOXIDE BY THE GUAM ENVIRONMENTAL PROTECTION AGENCY.
+6/30/23 6/30/23 7/12/23 37 ‐29 7/12/23
+Received: 7/12/23
+Messages and Communications 
+ Doc. No.  37GL‐23‐0716
+NOTES
+101‐37 (COR)
+As amended by the 
+Committee on 
+Environment, Revenue 
+and Taxation, 
+Labor, Procurement, 
+and Statistics,
+Research and Planning; 
+and substituted 
+and further amended 
+on the Floor
+CLERKS OFFICE Page 1
