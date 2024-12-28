@@ -1,0 +1,60 @@
+# Public Law 37-106
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+8/5/2024 1:08 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Tina Rose Muña Barnes
+Joe S. San Agustin
+Christopher M. Dueñas
+Dwayne T.D. San Nicolas
+Chris Barnett
+Frank Blas, Jr.
+Joanne M. Brown
+Thomas J. Fisher
+Jesse A. Lujan
+William A. Parkinson
+Roy A. B. Quinata
+Amanda L. Shelton
+Telo T. Taitague
+Therese M. Terlaje
+AN ACT TO APPROPRIATE FIVE MILLION DOLLARS ($5,000,000) FROM FISCAL
+YEAR 2024 GENERAL FUND REVENUES COLLECTED IN EXCESS OF THE
+ADOPTED LEVELS ENUMERATED IN PUBLIC LAW 37-42, AS AMENDED, TO THE
+DEPARTMENT OF PARKS AND RECREATION FOR THE PURPOSE OF
+CONSTRUCTING THE “NÅFTAN MAÑAINA-TA SHRINE”.
+4/4/24
+3:33 p.m.
+4/8/24 Committee on General Government 
+Operations and Appropriations
+Request: 4/8/24
+4/19/24
+5/15/24
+2:00 p.m.
+6/11/24
+4:12 p.m.
+As amended by the Committee on 
+General Government Operations 
+and Appropriations
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+6/24/24
+AN ACT TO APPROPRIATE FIVE MILLION DOLLARS ($5,000,000) FROM FISCAL
+YEAR 2024 GENERAL FUND REVENUES COLLECTED IN EXCESS OF THE
+ADOPTED LEVELS ENUMERATED IN PUBLIC LAW 37-42, AS AMENDED, TO THE
+DEPARTMENT OF PARKS AND RECREATION FOR THE PURPOSE OF
+CONSTRUCTING THE “NÅFTAN MAÑAINA-TA SHRINE.” 7/10/24 7/10/24 7/22/24 37-106 7/18/24
+NOTES
+Received: 7/18/24
+Messages and Communications 
+ Doc. No.  37GL-24-2364
+264-37 (COR)
+As amended by the 
+Committee on General 
+Government Operations 
+and Appropriations; and 
+further amended in the 
+Committee of the Whole
+CLERKS OFFICE Page 1
