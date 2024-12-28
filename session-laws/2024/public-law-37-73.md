@@ -1,0 +1,57 @@
+# Public Law 37-73
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+3/11/2024 1:11 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Jesse A. Lujan
+Christopher M. Dueñas
+Telo T. Taitague
+Tina Rose Muña Barnes
+Chris Barnett
+Dwayne T.D. San Nicolas 
+Joe S. San Agustin
+AN ACT TO AUTHORIZE THE TRANSFER OF A SEVEN HUNDRED SEVEN (707)
+SQUARE METER PORTION OF LOT NO. 5173-NEW-3 FROM THECHAMORRO 
+LAND TRUST COMMISSION TO THE OFFICE OF THE MAYOR OF TAMUNING.
+12/14/23
+3:43 p.m.
+12/19/23 Committee on Health, Land, Justice, and 
+Culture
+Request: 12/15/23
+Waiver: 12/26/23
+1/16/24
+8:30 a.m.
+2/6/24
+2:20 p.m.
+As amended by the Committee on 
+Health, Land, Justice, and Culture
+Exhibit C
+Referred Version
+12/18/23
+Addendum
+2/20/24
+Addendum
+2/21/24
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+2/19/24
+AN ACT TO AUTHORIZE THE TRANSFER OF A SEVEN HUNDRED SEVEN (707)
+SQUARE METER PORTION OF LOT NO. 5173-NEW-3 FROM THECHAMORRO 
+LAND TRUST COMMISSION TO THE OFFICE OF THE MAYOR OFTAMUNING-
+TUMON-HARMON .
+2/23/24 2/23/24 3/6/24 37-73 3/6/24
+NOTES
+Received: 3/6/24
+Mess and Comm. Doc. No.
+37GL-24-1725
+212-37 (LS)
+As amended by the 
+Committee on
+Health, Land, Justice, 
+and Culture; and
+further amended on the 
+Floor.
+CLERKS OFFICE Page 1
