@@ -1,0 +1,50 @@
+# Public Law 37-42
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+9/12/2023 1:45 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Committee on Rules
+by request of I Magaʹhågan Guåhan , 
+the Governor of Guam, in accordance 
+with the Organic Act of Guam.
+AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF THE EXECUTIVE,
+LEGISLATIVE, AND JUDICIAL BRANCHES OF THE GOVERNMENT OF GUAM FOR FISCAL
+YEAR ENDING SEPTEMBER 30, 2024, MAKING OTHER APPROPRIATIONS, AND
+ESTABLISHING MISCELLANEOUS AND ADMINISTRATIVE PROVISIONS.
+2/1/23
+12:47 p.m.
+2/2/23 Committee on General Government 
+Operations and Appropriations
+8/7/23
+2:33 p.m.
+As substituted by the Committee 
+on General Government 
+Operations and Appropriations
+8/7/23
+As substituted by the Committee 
+on General Government 
+Operations and Appropriations
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. LAPSED
+8/7/23
+AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF THE EXECUTIVE,
+LEGISLATIVE, AND JUDICIAL BRANCHES OF THE GOVERNMENT OF GUAM FOR FISCAL
+YEAR ENDING SEPTEMBER 30, 2024, MAKING OTHER APPROPRIATIONS, AND
+ESTABLISHING MISCELLANEOUS AND ADMINISTRATIVE PROVISIONS. 8/30/23 8/30/23 9/11/23 37-42 9/11/23
+NOTES
+Received: 9/11/23
+Messages and Communications
+Doc. No. 37GL-23-0949
+26-37 (COR)
+As substituted by the 
+Committee on 
+General Government 
+Operations
+and Appropriations; and 
+amended
+in the Committee of the 
+Whole
+CLERKS OFFICE Page 1
