@@ -1,0 +1,53 @@
+# Public Law 37-57
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+12/15/2023 9:32 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Chris Barnett
+Telo T. Taitague
+William A. Parkinson
+Roy A. B. Quinata
+Christopher M. Dueñas
+Joe S. San Agustin
+Amanda L. Shelton
+Dwayne T.D. San Nicolas
+Thomas J. Fisher
+Tina Rose Muña Barnes
+AN ACT TOADD A NEW ARTICLE 4 TO CHAPTER 77, TITLE 10 GUAM CODE
+ANNOTATED RELATIVE TO ALLOWING THE USE OFBODY-WORN-CAMERAS BY
+UNIFORMED OFFICERS OF THE GUAM POLICE DEPARTMENT.
+9/29/23
+3:12 p.m.
+10/5/23 Committee on Education, Public Safety 
+and the Arts
+Request: 10/5/23
+10/16/23
+11/1/23
+5:30 p.m.
+11/13/23
+8:55 a.m.
+As amended by the Committee on 
+Education, Public Safety and the 
+Arts
+Referred Version
+10/4/23
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+11/27/23
+AN ACT TOADD A NEW ARTICLE 4 TO CHAPTER 77 OF TITLE 10, GUAM CODE
+ANNOTATED, RELATIVE TO ALLOWING THE USE OF BODY-WORN CAMERAS
+BY UNIFORMED OFFICERS OF THE GUAM POLICE DEPARTMENT. 11/30/23 12/1/23 12/13/23 37-57 12/13/23
+NOTES
+Received: 12/13/23
+Messages and Communications 
+ Doc. No.  37GL-23-1340
+181-37 (COR)
+As amended by the 
+Committee on Education, 
+Public Safety, and the 
+Arts; and further amended 
+on the Floor
+CLERKS OFFICE Page 1
