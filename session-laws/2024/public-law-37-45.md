@@ -1,0 +1,59 @@
+# Public Law 37-45
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+11/13/2023 3:00 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Roy A. B. Quinata
+Telo T. Taitague
+Jesse A. Lujan
+Tina Rose Muña Barnes
+Amanda L. Shelton
+Joe S. San Agustin
+William A. Parkinson
+Dwayne T.D. San Nicolas
+Thomas J. Fisher
+Sabina Flores Perez
+Chris Barnett
+Frank Blas, Jr.
+Therese M. Terlaje
+Joanne Brown
+hi h
+AN ACT TO TRANSFER LOT NO. 106, MUNICIPALITY OFINALÅHAN ,F O R M E R L Y
+KNOWN AS THEINALÅHAN BAPTIST CHURCH TO THE GUAM PRESERVATION
+TRUST.
+4/12/23
+4:16 p.m.
+4/17/23 Committee on Health, Land, Justice, and 
+Culture
+Request: 4/17/23
+Waiver: 4/25/23
+5/2/23
+2:00 p.m.
+10/5/23
+2:47 p.m.
+As amended by the Committee on 
+Health, Land, Justice, and Culture
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+10/23/23
+AN ACT TO AUTHORIZE THE GOVERNMENT OF GUAM TO ENTER INTO A
+MEMORANDUM OF AGREEMENT WITH THE INALÅHAN MAYOR AND
+INALÅHAN MUNICIPAL PLANNING COUNCIL FOR LOT NO. 106-1, BLOCK 12, IN
+THE MUNICIPALITY OF INALÅHAN, FORMERLY KNOWN AS THEINALÅHAN 
+BAPTIST CHURCH, FOR THE PRESERVATION OF THEINALÅHAN BAPTIST
+10/31/23 11/1/23 11/13/23 37-45 11/10/23
+NOTES
+Received: 11/10/23
+Messages and Communications 
+ Doc. No.  37GL-23-1243
+97-37 (COR)
+As amended by the 
+Committee on
+Health, Land, Justice, 
+and Culture; and
+further amended on the 
+Floor
+CLERKS OFFICE Page 1
