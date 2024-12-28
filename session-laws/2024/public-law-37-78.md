@@ -1,0 +1,51 @@
+# Public Law 37-78
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+3/11/2024 1:20 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Sabina Flores Perez
+Chris Barnett
+AN ACT TOAMEND §6 1 0 2( l )O FA R T I C L E1 ,A N DAMEND § 6505, REPEAL AND
+REENACT § 6506; ANDAMEND § 6507 ALL OF ARTICLE 5, CHAPTER 6, TITLE 11,
+RELATIVE TO UPDATING THE USE OF TOBACCO FEES AND PENALTIES TO
+PROTECT GUAM YOUTH FROM THE HARMS OF NICOTINE AND TOBACCO USE.
+10/13/23
+3:58 p.m.
+10/17/23 Committee on Environment, Revenue 
+and Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+Request: 10/17/23
+11/1/23
+12/12/23
+1:30 p.m.
+1/11/24
+9:09 a.m.
+As amended by the Committee on 
+Environment, 
+Revenue and Taxation, Labor, 
+Procurement, and 
+Statistics, Research, and Planning
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+2/19/24
+AN ACT TOAMEND §§ 6505 AND 6507, ANDREPEAL AND REENACT § 6506 OF
+ARTICLE 5, CHAPTER 6, TITLE 11, GUAM CODE ANNOTATED, RELATIVE TO
+UPDATING THE USE OF TOBACCO FEES AND PENALTIES TO PROTECT GUAM’S
+YOUTH FROM THE HARMFUL EFFECTS OF NICOTINE AND TOBACCO USE.
+2/23/24 2/23/24 3/6/24 37-78 3/6/24
+NOTES
+Received: 3/6/24
+Mess and Comm. Doc. No.
+37GL-24-1740
+186-37 (LS)
+As amended by the Committee 
+on Environment, 
+Revenue and Taxation, Labor, 
+Procurement, and
+Statistics, Research, and 
+Planning; substituted; and 
+further amended on the Floor.
+CLERKS OFFICE Page 1
