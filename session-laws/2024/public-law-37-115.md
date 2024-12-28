@@ -1,0 +1,57 @@
+# Public Law 37-115
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+8/5/2024 2:13 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Dwayne T.D. San Nicolas
+William A. Parkinson
+Amanda L. Shelton
+Joe S. San Agustin
+Roy A. B. Quinata
+Tina Rose Muña Barnes
+Jesse A. Lujan
+Chris Barnett
+Frank Blas, Jr.
+Joanne M. Brown
+Christopher M. Dueñas
+Thomas J. Fisher
+Sabina Flores Perez
+Telo T. Taitague
+Therese M. Terlaje
+AN ACT TO ADD A NEW § 11318 TO ARTICLE 3 OF CHAPTER 11, TITLE 7, GUAM
+CODE ANNOTATED, RELATIVE TO REMOVING THE STATUTE OF LIMITATIONS
+FOR FINANCIAL AND PROPERTY EXPLOITATION OF AN ELDERLY PERSON OR
+INDIVIDUAL WITH DISABILITY.
+2/13/24
+1:38 p.m.
+2/15/24 Committee on Health, Land, Justice, and 
+Culture
+Request: 2/15/24
+Waiver: 2/20/24
+4/1/24
+8:30 a.m.
+5/29/24
+10:44 a.m.
+As amended by the Committee on 
+Health, Land, Justice, and Culture
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+6/24/24
+AN ACT TO ADD A NEW § 11318 TO ARTICLE 3 OF CHAPTER 11, TITLE 7, GUAM
+CODE ANNOTATED, RELATIVE TO REMOVING THE STATUTE OF LIMITATIONS
+FOR FINANCIAL AND PROPERTY EXPLOITATION OF AN ELDERLY PERSON OR
+INDIVIDUAL WITH DISABILITY. 7/10/24 7/10/24 7/22/24 37-115 7/22/24
+NOTES
+Received: 7/22/24
+Messages and Communications 
+ Doc. No.  37GL-24-2388
+243-37 (COR)
+As amended by the 
+Committee on Health, 
+Land, Justice, and 
+Culture; and further 
+amended on the Floor
+CLERKS OFFICE Page 1
