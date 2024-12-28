@@ -1,0 +1,48 @@
+# Public Law 37-76
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+3/11/2024 1:17 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Therese M. Terlaje
+Joe S. San Agustin
+Dwayne T. D. San Nicolas
+AN ACT TO APPROPRIATE FIFTY THOUSAND DOLLARS ($50,000) TO THE GUAM
+OFFICE OF VETERANS AFFAIRS RELATIVE TO FUNDING THE APRIL 2024
+ISLAND-WIDE VETERANS CONVENTION.
+5/10/23
+9:47 a.m.
+5/11/23 Committee on General Government 
+Operations and Appropriations
+Request: 5/12/23
+6/2/23
+2/5/24
+2:00 p.m.
+2/12/24
+3:39 p.m.
+As amended by the Committee on 
+General Government Operations 
+and Appropriations
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+2/19/24
+AN ACT TO APPROPRIATE FIFTY THOUSAND DOLLARS ($50,000) TO THE GUAM
+OFFICE OF VETERANS AFFAIRS, RELATIVE TO FUNDING THE APRIL 2024
+ISLAND-WIDE VETERANS CONVENTION.
+2/23/24 2/23/24 3/6/24 37-76 3/6/24
+NOTES
+Received: 3/6/24
+Mess and Comm. Doc. No.
+37GL-24-1733
+114-37 (LS)
+As amended by the 
+Committee on General 
+Government 
+Operations and 
+Appropriations; and 
+substituted in the 
+Committee of the 
+Whole.
+CLERKS OFFICE Page 1
