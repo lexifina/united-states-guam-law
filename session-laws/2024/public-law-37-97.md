@@ -1,0 +1,55 @@
+# Public Law 37-97
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+6/10/2024 1:43 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Frank Blas, Jr. 
+Thomas J. Fisher
+Dwayne T.D. San Nicolas
+Frank Blas, Jr.
+Thomas J. Fisher
+ Dwayne T.D. San Nicolas
+Roy A. B. Quinata
+Jesse A. Lujan
+Sabina Flores Perez
+Telo T. Taitague
+Joanne M. Brown
+Chris Barnett
+Tina Rose Muña Barnes
+Therese M. Terlaje
+Christopher M. Dueñas
+William A. Parkinson
+Joe S. San Agustin
+Amanda L. Shelton
+AN ACT TO ADD A NEW SUBSECTION 80.37(b) TO ARTICLE 2, CHAPTER 80,
+TITLE 9, GUAM CODE ANNOTATED, RELATIVE TO THE POSSESSION OR USE OF
+AN EXPLOSIVE OR AN IMPROVISED EXPLOSIVE DEVICE IN THE COMMISSION
+OF A FELONY.
+7/26/23
+12:08 p.m.
+7/27/23 Committee on Health, Land, Justice, and 
+Culture
+Request: 7/27/23
+8/2/23
+1/8/24
+4:00 p.m.
+5/10/24
+11:34 a.m.
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+5/28/24
+AN ACT TO ADD A NEW SUBSECTION (f) TO § 80.37 OF ARTICLE 2, CHAPTER 80,
+TITLE 9, GUAM CODE ANNOTATED, RELATIVE TO THE POSSESSION OR USE OF
+AN EXPLOSIVE OR AN IMPROVISED EXPLOSIVE DEVICE IN THE COMMISSION
+OF A FELONY.
+5/31/24 5/31/24 6/12/24 37-97 6/5/24
+NOTES
+Received: 6/5/24
+Messages and Communications 
+ Doc. No.  37GL-24-2169
+153-37 (LS)
+As amended on the Floor
+CLERKS OFFICE Page 1
