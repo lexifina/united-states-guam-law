@@ -1,0 +1,55 @@
+# Public Law 37-94
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+5/14/2024 3:09 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Therese M. Terlaje
+Sabina Flores Perez
+Chris Barnett
+Joe S. San Agustin
+AN ACT TOADD A NEW § 57109 TO CHAPTER 57 OF TITLE 10, GUAM CODE
+ANNOTATED, RELATIVE TO PROVIDING A GUAM IDENTIFICATION CARD AND
+GUAM REAL ID FEE WAIVER FOR JUNIORS AND SENIORS IN HIGH SCHOOL,
+FOSTER CHILDREN, AND UPON ORDER BY THE COURT.
+2/14/24
+8:45 a.m.
+2/15/24 Committee on Environment, Revenue 
+and Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+Request: 2/15/24
+2/26/24
+3/28/24
+9:00 a.m.
+4/9/24
+12:27 p.m.
+As amended by the Committee on 
+Environment, Revenue and 
+Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+4/19/24
+AN ACT TOADD A NEW § 57109 TO CHAPTER 57 OF TITLE 10, GUAM CODE
+ANNOTATED, RELATIVE TO PROVIDING A GUAM IDENTIFICATION CARD AND
+GUAM REAL ID FEE WAIVER FOR JUNIORS AND SENIORS IN HIGH SCHOOL,
+FOSTER CHILDREN OR CHILDREN UNDER THE CUSTODY OF CPS, A JUVENILE
+UPON ORDER BY THE COURT, AND RESIDENTS OF GUAM AGED SIXTY-FIVE
+(65) YEARS OR OLDER.
+4/26/24 4/26/24 5/8/24 37-94 5/8/24
+244-37 (COR)
+As amended by the 
+Committee on 
+Environment, Revenue 
+and Taxation, Labor, 
+Procurement, and 
+Statistics, Research, and 
+Planning; and further 
+amended on the Floor
+NOTES
+Received: 5/8/24
+Messages and Communications 
+ Doc. No.  37GL-24-2063
+CLERKS OFFICE Page 1
