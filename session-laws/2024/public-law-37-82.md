@@ -1,0 +1,63 @@
+# Public Law 37-82
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+4/10/2024 8:25 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Tina Rose Muña Barnes
+Dwayne T.D. San Nicolas
+Jesse A. Lujan
+Christopher M. Dueñas
+Amanda L. Shelton 
+Joe S. San Agustin
+Chris Barnett
+Therese M. Terlaje
+Roy A. B. Quinata
+William A. Parkinson
+Frank Blas, Jr.
+AN ACT TO AMEND § 73151 OF ARTICLE 1, CHAPTER 73, TITLE 5, GUAM CODE
+ANNOTATED, AND TO ADD NEW § 73127.1, § 73104.1, § 73104.2, § 73104.3, AND §
+73104.4 TO ARTICLE 1 OF CHAPTER 73, TITLE 5, GUAM CODE ANNOTATED,
+RELATIVE TO AUTHORIZING THE GUAM CUSTOMS AND QUARANTINE
+AGENCY (CQA) TO ADOPT AND IMPLEMENT A CUSTOMS AUTOMATED
+SYSTEM AND THE HARMONIZED COMMODITY AND CODING SYSTEM (HCCS).
+9/27/23
+4:21 p.m.
+9/29/23 Committee on Emergency Response, 
+Military and Veteran Affairs, Border 
+Safety and Mayors Council
+Request: 9/29/23
+10/11/23
+11/20/23
+9:00 a.m.
+3/6/24
+2:59 p.m.
+As amended by the Committee on 
+Emergency Response, Military and 
+Veteran Affairs, Border Safety and 
+Mayors Council
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+3/18/24
+AN ACT TO AMEND § 73151, AND TO ADD NEW §§ 73127.1, 73104.1, 73104.2,
+73104.3, AND 73104.4 OF ARTICLE 1, CHAPTER 73, TITLE 5, GUAM CODE
+ANNOTATED, RELATIVE TO AUTHORIZING THE GUAM CUSTOMS AND
+QUARANTINEAGENCY TO ADOPT AND IMPLEMENT A CUSTOMS AUTOMATED
+SYSTEM AND THE HARMONIZED COMMODITY AND CODING SYSTEM.
+3/22/24 3/22/24 4/3/24 37-82 4/2/24
+NOTES
+Received: 4/2/24
+Messages and Communications 
+ Doc. No.  37GL-24-1873
+176-37 (COR)
+As amended by the 
+Committee on Emergency 
+Response, Military and 
+Veteran Affairs, 
+Border Safety and Mayors 
+Council; and 
+further amended on the 
+Floor.
+CLERKS OFFICE Page 1
