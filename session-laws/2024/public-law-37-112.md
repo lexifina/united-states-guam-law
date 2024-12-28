@@ -1,0 +1,57 @@
+# Public Law 37-112
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+8/5/2024 1:55 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Sabina Flores Perez
+Therese M. Terlaje
+Chris Barnett
+Joanne M. Brown
+Tina Rose Muña Barnes
+Telo T. Taitague
+Dwayne T.D. San Nicolas
+AN ACT TO ADD A NEW § 14104(p) TO ARTICLE 1 OF CHAPTER 14, DIVISION 1,
+TITLE 12, GUAM CODE ANNOTATED, RELATIVE TO AUTHORIZING THE GUAM
+WATERWORKS AUTHORITY TO ESTABLISH A CUSTOMER ASSISTANCE
+PROGRAM TO PROMOTE WATER CONSERVATION AND TO FACILITATE
+REPAIRS ON PRIVATE PROPERTY.
+4/17/24
+3:59 p.m.
+4/18/24 Committee on Environment, Revenue 
+and Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+Request: 4/18/24
+4/29/24
+5/1/24
+9:00 a.m.
+5/15/24
+3:30 p.m.
+As amended by the Committee on 
+Environment, Revenue and 
+Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+6/24/24
+AN ACT TO ADD A NEW § 14104(p) TO ARTICLE 1 OF CHAPTER 14, DIVISION 1,
+TITLE 12, GUAM CODE ANNOTATED, RELATIVE TO AUTHORIZING THE GUAM
+WATERWORKS AUTHORITY TO ESTABLISH A CUSTOMER ASSISTANCE
+PROGRAM TO PROMOTE WATER CONSERVATION AND TO FACILITATE
+REPAIRS ON PRIVATE PROPERTY. 7/10/24 7/10/24 7/22/24 37-112 7/22/24
+NOTES
+Received: 7/22/24
+Messages and Communications 
+ Doc. No.  37GL-24-2385
+273-37 (COR)
+As amended by the 
+Committee on 
+Environment, Revenue 
+and Taxation, Labor, 
+Procurement, and 
+Statistics, Research, and 
+Planning; and further 
+amended on the Floor 
+CLERKS OFFICE Page 1
