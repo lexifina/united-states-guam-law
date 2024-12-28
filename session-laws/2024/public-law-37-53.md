@@ -1,0 +1,54 @@
+# Public Law 37-53
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+12/15/2023 9:28 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Amanda L. Shelton
+Roy A. B. Quinata
+Joe S. San Agustin
+Jesse A. Lujan
+Tina Rose Muña Barnes
+Sabina Flores Perez
+Dwayne T.D. San Nicolas
+ William A. Parkinson
+Thomas J. Fisher
+Christopher M. Dueñas
+AN ACT TOAMEND § 10113 OF ARTICLE 1, CHAPTER 10, TITLE 22, GUAM CODE
+ANNOTATED, RELATIVE TO STRENGTHENING WORKFORCE DEVELOPMENT
+BY EXTENDING THE SUNSET PROVISION OF THE GUAM REGISTERED
+APPRENTICESHIP PROGRAM FOR AN ADDITIONAL FIVE (5) YEARS.
+5/16/23
+10:15 a.m.
+5/18/23 Committee on General Government 
+Operations and Appropriations
+Request: 5/18/23
+6/12/23
+10/2/23
+3:00 p.m.
+10/19/23
+2:39 p.m.
+As amended by the Committee on 
+General Government Operations 
+and Appropriations
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+11/27/23
+AN ACT TOAMEND § 10113 OF ARTICLE 1, CHAPTER 10, TITLE 22, GUAM CODE
+ANNOTATED, RELATIVE TO STRENGTHENING WORKFORCE DEVELOPMENT
+BY EXTENDING THE SUNSET PROVISION OF THE GUAM REGISTERED
+APPRENTICESHIP PROGRAM FOR AN ADDITIONAL FIVE (5) YEARS. 11/30/23 12/1/23 12/13/23 37-53 12/13/23
+NOTES
+Received: 12/13/23
+Messages and Communications 
+ Doc. No.  37GL-23-1336
+120-37 (COR)
+As amended by the 
+Committee on General 
+Government Operations 
+and Appropriations; and 
+further amended in the 
+Committee of the Whole
+CLERKS OFFICE Page 1
