@@ -1,0 +1,55 @@
+# Public Law 37-13
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+5/18/2023 8:51 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+1/27/23 Committee on General Government 
+Operations and Appropriations
+2/8/23 Re-Referred: Committee on 
+Environment, Revenue and Taxation, 
+Labor, Procurement, and Statistics, 
+Research, and Planning
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+4/24/23
+AN ACT TOADD A NEW § 77103 TO ARTICLE 1 OF CHAPTER 77, TITLE 12, GUAM CODE
+ANNOTATED, RELATIVE TO ENSURING FISCAL RESPONSIBILITY BY LIMITING THE TOTAL
+AUTHORIZED AMOUNT OF TAX CREDITS EACH YEAR TO THE AMOUNT SET ASIDE BYI 
+LIHESLATURAN GUÅHANAS THE GENERAL FUND RESERVE (DEFICIT REDUCTION/RAINY
+DAY FUND). 4/28/23 5/1/23 5/12/23 37-13 5/12/23
+NOTES
+Received: 5/12/23
+Messages and Communications 
+ Doc. No.  37GL-23-0524
+17-37 (COR)
+As amended by the Committee 
+on Environment, Revenue and 
+Taxation, Labor, Procurement, 
+and Statistics, Research, and 
+Planning
+Request: 1/27/23
+2/16/23
+1/27/23
+8:03 a.m.
+2/27/23
+2:00 p.m.
+4/5/23
+5:00 p.m.
+As amended by the Committee on 
+Environment, Revenue and 
+Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+Telo T. Taitague
+Joanne Brown
+Sabina Flores Perez
+Roy A. B. Quinata
+Jesse A. Lujan
+AN ACT TO ADD  A NEW § 77103 TO ARTICLE 1 OF CHAPTER 77, TITLE 12, GUAM CODE 
+ANNOTATED, RELATIVE TO ENSURING FISCAL RESPONSIBILITY BY LIMITI NG THE TOTAL 
+AUTHORIZED AMOUNT OF TAX CREDITS EACH YEAR TO THE AMOUNT SET AS IDE BY I 
+LIHESLATURAN GUÅHAN AS THE GENERAL FUND RESERVE (DEFICIT REDUCTION/RAINY 
+DAY FUND).
+CLERKS OFFICE Page 1
