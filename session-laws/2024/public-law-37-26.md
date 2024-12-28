@@ -1,0 +1,49 @@
+# Public Law 37-26
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY‐SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+7/14/2023 10:14 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Chris Barnett
+Sabina Flores Perez
+Tina Rose Muña Barnes
+Therese M. Terlaje
+William A. Parkinson
+Joe S. San Agustin
+Roy A.B. Quinata
+Dwayne T.D. San Nicolas
+Christopher M. Dueñas
+Amanda L. Shelton
+Joanne Brown
+Frank Blas, Jr.
+Jesse A. Lujan
+AN ACT TO ADD NEW §§ 7112(D) AND 7112.2 OF CHAPTER 7, TITLE 17, GUAM CODE
+ANNOTATED, RELATIVE TO CREATING THE SAFE SCHOOL FACILITIES ACT OF 2023 .
+2/13/23
+6:44 p.m.
+2/16/23
+8:01 a.m.
+Committee on Education, Public Safety 
+and the Arts
+Request: 2/16/23
+3/8/23
+4/6/23
+2:00 p.m.
+5/8/23
+12:53 p.m.
+SESSION DATE TITLE DATE  PASSED TRANSMITTED   DUE DATE PUBLIC  LAW NO.  LAPSED
+6/27/23
+AN ACT TO ADD NEW §§ 7112(d) AND 7112.2 TO CHAPTER 7 OF TITLE 17, GUAM CODE
+ANNOTATED, RELATIVE TO CREATING THE SAFE SCHOOL FACILITIES ACT OF 2023.
+6/30/23 6/30/23 7/12/23 37 ‐26 7/12/23
+NOTES
+Received: 7/12/23
+Messages and Communications
+Doc. No. 37GL‐23‐0712
+44‐37 (COR)
+As amended on the 
+Floor
+CLERKS OFFICE Page 1
