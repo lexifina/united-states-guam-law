@@ -1,0 +1,52 @@
+# Public Law 37-56
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+12/15/2023 9:31 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Roy A. B. Quinata
+ Amanda L. Shelton
+Tina Rose Muña Barnes
+William A. Parkinson
+Dwayne T.D. San Nicolas
+Joe S. San Agustin
+Chris Barnett
+AN ACT TOADD A NEW § 96106 TO CHAPTER 96 OF TITLE 10, GUAM CODE
+ANNOTATED, RELATIVE TO REQUIRING THE AVAILABILITY OF AUTOMATED
+EXTERNAL DEFIBRILLATORS AT ALL GOVERNMENT OF GUAM OFFICES BY
+JUNE 30, 2024.
+6/28/23
+2:44 p.m.
+6/30/23 Committee on General Government 
+Operations and Appropriations
+Request: 6/30/23
+7/7/23
+9/27/23
+9:00 a.m.
+10/25/23
+10:57 a.m.
+As Amended by the Committee on 
+General Government Operations 
+and Appropriations
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+11/27/23
+AN ACT TOADD A NEW § 96106 TO CHAPTER 96 OF TITLE 10, GUAM CODE
+ANNOTATED, RELATIVE TO REQUIRING THE AVAILABILITY OF AUTOMATED
+EXTERNAL DEFIBRILLATORS AT ALL GOVERNMENT OF GUAM OFFICES BY
+DECEMBER 31, 2024.
+11/30/23 12/1/23 12/13/23 37-56 12/13/23
+NOTES
+Received: 12/13/23
+Messages and Communications 
+ Doc. No.  37GL-23-1339
+143-37 (LS)
+As amended by the 
+Committee on General
+Government Operations 
+and Appropriations; and
+further amended on the 
+Floor
+CLERKS OFFICE Page 1
