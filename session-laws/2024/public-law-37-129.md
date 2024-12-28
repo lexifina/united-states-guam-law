@@ -1,0 +1,51 @@
+# Public Law 37-129
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+10/25/2024 12:24 PM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Telo T. Taitague
+Joanne M. Brown
+Chris Barnett
+Frank Blas, Jr.
+Joe S. San Agustin
+Christopher M. Dueñas
+Jesse A. Lujan
+Tina Rose Muña Barnes
+AN ACT TO ADD A NEW § 58.61 TO CHAPTER 58 OF TITLE 9 OF THE GUAM
+CODE ANNOTATED RELATIVE TO THE USE OF ALCOHOL AND CONTROLLED
+SUBSTANCES WITHIN DETENTION AND CORRECTIONAL FACILITIES.
+5/1/24
+10:56 a.m.
+5/6/24 Committee on Education, Public Safety 
+and the Arts
+Request: 5/6/24
+5/10/24
+7/24/24
+2:00 p.m.
+9/9/24
+10:42 a.m.
+As amended by the Committee on 
+Education, Public Safety and the 
+Arts
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+9/23/24
+AN ACT TO ADD A NEW § 58.70 TO CHAPTER 58 OF TITLE 9, GUAM CODE
+ANNOTATED, RELATIVE TO THE USE OF ALCOHOL AND CONTROLLED
+SUBSTANCES WITHIN DETENTION AND CORRECTIONAL FACILITIES.
+10/7/24 10/8/24 10/19/24 37-129 10/18/24
+293-37 (COR)
+As amended by the 
+Committee on 
+Education, Public 
+Safety, and the Arts; 
+and further amended on 
+the Floor
+NOTES
+Received: 10/18/24
+Messages and Communications 
+ Doc. No.  37GL-24-2866
+CLERKS OFFICE Page 1
