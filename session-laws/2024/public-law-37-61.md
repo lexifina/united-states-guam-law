@@ -1,0 +1,46 @@
+# Public Law 37-61
+
+I Mina’trentai Siette Na Liheslaturan Guåhan
+THE THIRTY-SEVENTH GUAM LEGISLATURE
+Bill HISTORY 
+2/15/2024 10:40 AM
+I Mina'trentai Siette Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Amanda L. Shelton
+Tina Rose Muña Barnes
+Jesse A. Lujan
+Roy A. B. Quinata
+Dwayne T.D. San Nicolas
+William A. Parkinson
+Joe S. San Agustin
+AN ACT TO AUTHORIZE THE PORT AUTHORITY OF GUAM TO ENTER INTO A
+TEN (10) – YEAR LEASE AGREEMENT WITH THE MARIANAS YACHT CLUB.
+5/16/23
+11:06 a.m.
+5/18/23 Committee on Health, Land, Justice, and 
+Culture
+Request: 5/18/23
+6/8/23
+9/28/23
+9:00 a.m.
+1/10/24
+1:32 p.m.
+As amended by the Committee on 
+Health, Land, Justice, and Culture
+Exhibit A
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+1/22/24
+AN ACT TO AUTHORIZE THE PORT AUTHORITY OF GUAM TO ENTER INTO A
+TEN (10)-YEAR LEASE AGREEMENT OF PUBLIC PROPERTY WITH THE
+MARIANAS YACHT CLUB.
+1/26/24 1/30/24 2/10/24 37-61 2/9/24
+121-37 (COR)
+As amended by the 
+Committee on Health, 
+Land, Justice, and Culture
+NOTES
+Received: 2/9/24
+Messages and Communications 
+ Doc. No.  37GL-24-1637
+CLERKS OFFICE Page 1
