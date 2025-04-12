@@ -1,0 +1,84 @@
+# Public Law 38-7
+
+I Mina’trentai  Ocho Na Liheslaturan Guåhan
+THE THIRTY-EIGHTH GUAM LEGISLATURE
+Bill HISTORY 
+4/18/2025 2:37 PM
+I Mina'trentai Ocho Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+Christopher M. Dueñas 
+V. Anthony Ada
+Jesse A. Lujan
+Tina Rose Muna Barnes
+Frank F. Blas, Jr.
+Vincent A.V. Borja
+Shelly V. Calvo
+Eulogio Shawn Gumataotao
+Sabrina Salas Matanane
+William A. Parkinson
+Joe S. San Agustin 
+AN ACT TO STRENGTHEN HOUSING OPTIONS BYADDING A NEW SUBARTICLE 3
+TO ARTICLE 1 OF CHAPTER 61, TITLE 21, GUAM CODE ANNOTATED, RELATIVE
+TO AUTHORIZING THE CONSTRUCTION OF ACCESSORY DWELLING UNITS
+(ADUs) IN RESIDENTIAL ZONES.
+2/10/25
+3:25 p.m.
+2/10/25 Committee on Land, Environment, 
+Housing, Agriculture, Parks, and 
+Infrastructure.
+Request: 2/10/25
+Waiver: 2/18/25
+2/18/25
+9:00 a.m.
+3/11/25
+As Amended.
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+3/24/25
+AN ACT TOADD A NEW SUBARTICLE 3 AND A NEW § 61103(mm) OF ARTICLE 1;
+AND AMEND §§ 61304(a)(4), 61305(a)(4), AND 61306(a) OF ARTICLE 3, ALL OF
+CHAPTER 61, TITLE 21, GUAM CODE ANNOTATED, RELATIVE TO AUTHORIZING
+THE CONSTRUCTION OF ACCESSORY DWELLING UNITS (ADUs) IN RESIDENTIAL
+ZONES TO STRENGTHEN HOUSING OPTIONS ON GUAM.
+3/31/25 4/1/25 4/12/25 38--7 4/12/25
+NOTES
+Received: 4/12/25
+Mess and Comm. Doc. No. 
+38GL-25-0459
+57-38 (COR)
+As amended by the 
+Committee on Land, 
+Environment, Housing, 
+Agriculture, Parks,
+and Infrastructure; and 
+further amended on the 
+Floor.
+CLERKS OFFICE- ^Referred Version Page 1
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
+
+HC Doc. No. 38GL-25-0459.
