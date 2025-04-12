@@ -1,0 +1,51 @@
+# Public Law 38-31
+
+I Mina’trentai  Ocho Na Liheslaturan Guåhan
+THE THIRTY-EIGHTH GUAM LEGISLATURE
+Bill HISTORY 
+8/28/2025 5:01 PM
+I Mina'trentai Ocho Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED FISCAL NOTES PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED NOTES
+William A. Parkinson
+V. Anthony Ada
+ Eulogio Shawn Gumataotao
+AN ACT TOAMEND §§ 60100, 60102, 60103, 60106, 60108(b)(5), 60111, 60114(b), AND
+60118 OF CHAPTER 60, TITLE 10, GUAM CODE ANNOTATED, RELATIVE TO
+OWNERSHIP, POSSESSION, AND USE OF FIREARM SILENCERS.
+1/15/25
+10:33 a.m.
+1/23/25 Committee on Public Safety, Emergency 
+Management, and Guam National Guard.
+Request 1/24/25
+Waiver: 2/18/25
+2/26/25
+10:00 a.m.
+4/24/25
+As Amended.
+Motion to append to the 
+Committee Report
+No Objections 5/28/25
+VETOED
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE
+5/27/25 6/3/25 6/5/25 6/17/25
+SESSION DATE DATE OVERRIDDEN TRANSMITTED 
+7/28/25 7/31/25 8/6/25
+Received: 6/18/25
+Mess and Comm. Doc. No. 
+38GL-25-0737
+NOTES
+NOTES
+AN ACT TOAMEND §§ 60100, 60102, 60103, 60106, 60108(b)(5), 60111, 60114(b), AND
+60118 OF CHAPTER 60, TITLE 10, GUAM CODE ANNOTATED, RELATIVE TO
+OWNERSHIP, POSSESSION, AND USE OF FIREARM SILENCERS.
+27-38 (COR)
+As amended by the 
+Committee on Public 
+Safety,
+Emergency 
+Management, and 
+Guam National Guard;
+and further amended on 
+the Floor.
+CLERKS OFFICE- ^Referred Version Page 1
