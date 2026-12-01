@@ -1,0 +1,64 @@
+# Public Law 36-112
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+10/13/2022 9:42 AM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Clynton E. Ridgell
+Tina Rose Muña Barnes
+Jose “Pedo” Terlaje
+AN ACT TOAMEND § 3402 OF ARTICLE 4, CHAPTER 3, DIVISION 1, TITLE 9, GUAM
+ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO ALLOWING WILD DEER TO BE
+TAKEN AND HARBORED AS LIVESTOCK.
+9/9/21
+9:11 a.m.
+9/14/21 Committee on Economic 
+Development, Agriculture, Power and 
+Energy Utilities, and the Arts
+11/17/21
+9:00 a.m.
+9/22/22
+10:31 a.m.
+As Amended by the Committee on 
+Economic 
+Development, Agriculture, Power 
+and Energy Utilities,
+And the Arts
+Request: 9/15/21
+9/21/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE LAPSED
+9/23/22
+AN ACT TOAMEND § 3402 OF ARTICLE 4, CHAPTER 3, DIVISION 1, TITLE 9, GUAM
+ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO ALLOWING WILD DEER TO BE
+TAKEN AND HARBORED AS LIVESTOCK. 9/30/22 9/30/22 10/12/22 36- 112 10/12/22
+NOTES
+Received: 10/12/22
+Mess and Comm. Doc. No. 
+36GL-22-2666
+191-36 (COR)
+As amended by the Committee 
+on Economic 
+Development, Agriculture, 
+Power and Energy Utilities, and 
+the Arts; and further amended 
+on the Floor
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-22-2666.
+
+COMMITTEE ON RULES
+RECEIVED:
+October 13, 2022
+8:00 A.M.
+Doc. No. 36GL-22-2666.
+
+Doc. No. 36GL-22-2666.
+
+Doc. No. 36GL-22-2666.
+
+Doc. No. 36GL-22-2666.
+
+Doc. No. 36GL-22-2666.
