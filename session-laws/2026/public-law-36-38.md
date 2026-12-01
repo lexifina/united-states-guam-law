@@ -1,0 +1,78 @@
+# Public Law 36-38
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+7/22/2021 9:13 AM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Frank Blas Jr.
+Tina Rose Muña Barnes
+V. Anthony Ada
+Christopher M. Dueñas
+Telena Cruz Nelson
+Joanne Brown
+Telo T. Taitague
+Jose “Pedo” Terlaje
+Joe S. San Agustin
+Clynton E. Ridgell
+Sabina Flores Perez
+Amanda L. Shelton
+James C. Moylan
+Therese M. Terlaje
+Mary Camacho Torres
+AN ACT TOADD A NEW CHAPTER 9 TO TITLE 1 OF GUAM CODE ANNOTATED,
+RELATIVE TO CREATING THE GUAM HUMANITARIAN SERVICE AWARD TO RECOGNIZE
+ALL SUPPORT EFFORTS BY INDIVIDUALS FOR DISASTERS OR DECLARED EMERGENCY
+OPERATIONS AND ACTIVITIES. 
+5/21/21
+2:35 p.m.
+5/28/21 Committee on General Government 
+Operations, Appropriations, and 
+Housing
+6/22/21
+2:00 p.m.
+6/29/21
+3:43 p.m.
+As amended by the Committee on 
+General Government Operations, 
+Appropriations, and Housing
+Request: 5/28/21
+6/3/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE
+6/25/21
+AN ACT TOADD A NEW CHAPTER 9 TO TITLE 1 OF GUAM CODE ANNOTATED,
+RELATIVE TO CREATING THEGUAM HUMANITARIAN SERVICE AWARD TO RECOGNIZE
+ALL SUPPORT EFFORTS MADE BY INDIVIDUALS DURING DISASTERS OR DECLARED
+EMERGENCY OPERATIONS AND ACTIVITIES.
+7/8/21 7/8/21 7/20/21 36-38 7/20/21
+140-36 (LS)
+As amended by the 
+Committee on General 
+Government Operations, 
+Appropriations, and 
+Housing.
+NOTES
+Received: 7/20/21
+Mess and Comm. Doc. No.
+ 36GL-21-0837
+CLERKS OFFICE Page 1
+
+COMMITTEE ON RULES
+RECEIVED: 
+July  20, 2021
+5:31 P.M.
+Doc. No. 36GL-21-0837.*
+
+Doc. No. 36GL-21-0837.*
+
+Doc. No. 36GL-21-0837.*
+
+Doc. No. 36GL-21-0837.*
+
+Doc. No. 36GL-21-0837.*
+
+Doc. No. 36GL-21-0837.*
+
+Doc. No. 36GL-21-0837.*
