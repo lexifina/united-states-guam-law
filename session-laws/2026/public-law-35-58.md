@@ -1,0 +1,75 @@
+# Public Law 35-58
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+11/29/2019 10:57 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Telo T. Taitague AN ACT TO ADD A NEW ARTICLE 9 TO CHAPTER 77 OF DIVISION 2,
+TITLE 12, GUAM CODE ANNOTATED, RELATIVE TO DEVELOPING A NEW
+PUBLIC HOSPITAL FACILITY THROUGH THE ESTABLISHMENT OF “THE
+ESPETÅT-TA. LINA’LÅ-TA – OUR HOSPITAL. OUR LIFE .PLANNING TASK
+FORCE.”
+1/7/19
+11:20 a.m.
+1/18/19 Committee on General 
+Government Operations, 
+Appropriations, and Housing
+8/2/19
+2:00 p.m.
+10/1/19
+4:30 p.m.
+As amended by the Committee 
+on General Government  
+Operations, Appropriations, and 
+Housing
+ Request: 1/22/19
+ 1/31/19 
+10/30/19
+As amended by the Committee on 
+General Government  Operations, 
+Appropriations, and Housing; and 
+further amended on the floor
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+11/18/19
+AN ACT TOADD A NEW ARTICLE 9 TO CHAPTER 77 OF DIVISION
+2, TITLE 12, GUAM CODE ANNOTATED, RELATIVE TO
+DEVELOPING A NEW PUBLIC HOSPITAL FACILITY THROUGH THE
+ESTABLISHMENT OF THE “ESPETÅT-TA. LINA'LÅ-TA. – OUR
+HOSPITAL. OUR LIFE.  PLANNING TASK FORCE.”
+11/18/19 11/18/19 11/29/19 35-58 11/27/19
+5-35 (LS)
+As amended by the 
+Committee on General
+Government Operations, 
+Appropriations, 
+and Housing; and further 
+amended on the Floor
+NOTES
+Received: 11/27/19
+Mess and Comm. Doc. No.
+ 35GL-19-1276.
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-19-1276.
+
+Doc. No. 35GL-19-1276.
+
+Doc. No. 35GL-19-1276.
+
+Doc. No. 35GL-19-1276.
+
+Doc. No. 35GL-19-1276.
+
+Doc. No. 35GL-19-1276.
+
+Doc. No. 35GL-19-1276.
+
+Doc. No. 35GL-19-1276.
+
+Doc. No. 35GL-19-1276.
