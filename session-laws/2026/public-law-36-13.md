@@ -1,0 +1,79 @@
+# Public Law 36-13
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+4/12/2021 3:08 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Sabina Flores Perez AN ACT TO REPEAL AND REENACT § 5233 OF SUBARTICLE D, ARTICLE 3,
+CHAPTER 5 OF TITLE 5, GUAM CODE ANNOTATED, RELATIVE TO DISCLOSURE
+OF OWNERSHIP, FINANCIAL AND CONFLICT OF INTERESTS UNDER GUAM
+PROCUREMENT LAW.
+2/2/21
+2:14 p.m.
+2/3/21 Committee on Environment, 
+Revenue and Taxation, Labor, 
+Procurement, and Statistics, 
+Research, and Planning
+2/11/21
+8:00 a.m.
+3/12/21
+2:08 p.m.
+As amended by the Committee 
+on Environment, Revenue and 
+Taxation, Labor, Procurement, 
+and Statistics, Research, and 
+Planning
+Request: 2/3/21
+Waiver: 2/5/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+3/19/21
+AN ACT TO REPEAL AND REENACT § 5233 OF SUBARTICLE D, ARTICLE 3,
+CHAPTER 5, TITLE 5, GUAM CODE ANNOTATED, RELATIVE TO DISCLOSURE OF 
+OWNERSHIP, FINANCIAL, AND CONFLICTS OF INTEREST UNDER GUAM
+PROCUREMENT LAW.
+3/26/21 3/29/21 4/9/21 36-13 4/9/21
+NOTES
+Received: 4/9/21
+Mess and Comm. Doc. No.
+ 36GL-21-0416
+52-36 (COR)
+As amended by the 
+Committee on 
+Environment,
+Revenue and Taxation, 
+Labor, Procurement, and
+Statistics, Research and 
+Planning
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
+
+COMMITTEE ON RULES
+RECEIVED:
+April 9, 2021
+5:27 P.M. 
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
+
+Doc. No. 36GL-21-0416.*
