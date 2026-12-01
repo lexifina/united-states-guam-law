@@ -1,0 +1,87 @@
+# Public Law 35-21
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+5/21/2019 11:25 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Sabina Flores Perez
+Joe S. San Agustin
+Tina Rose Muña Barnes
+Telo T. Taitague
+Louise B. Muña
+William M. Castro
+James C. Moylan
+Jose “Pedo” Terlaje
+Kelly Marsh (Taitano), PhD
+AN ACT TO ADD §1512.4 TO TITLE 5, GUAM CODE ANNOTATED,
+RELATIVE TO AUTHORIZING THE GOVERNOR OF GUAM, I 
+MAGA’LAHEN GUÅHA N, TO ISSUE GOVERNMENT OF GUAM BONDS
+FOR THE PURPOSE OF FINANCING A NEW LANDFILL CELL FOR THE
+LAYON LANDFILL.
+4/10/19
+8:35 a.m.
+4/19/19 Committee on General 
+Government Operations, 
+Appropriations, and Housing
+5/3/19
+1:00 p.m.
+5/15/19
+3:35 p.m.
+As amended by the Committee 
+on General Government 
+Operations, Appropriations, and 
+Housing
+Fiscal Note 
+Request: 4/22/19
+Fiscal Note: 5/2/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+5/16/19
+AN ACT TO ADD A NEW § 1512.4 TO ARTICLE 5 OF CHAPTER 1,
+TITLE 5, GUAM CODE ANNOTATED, RELATIVE TO AUTHORIZING
+I MAGA′HÅGAN GUÅHAN (THE GOVERNOR OF GUAM) TO
+ISSUE GOVERNMENT OF GUAM BONDS FOR THE PURPOSE OF
+FINANCING A NEW LANDFILL CELL FOR THE LAYON  LANDFILL.
+5/17/19 5/17/19 5/29/19 35‐21 5/20/19
+79‐35 (COR)
+As amended by the 
+Committee on General 
+Government Operations, 
+Appropriations, and 
+Housing
+NOTES
+Received: 5/21/19
+Mess and Comm. Doc. No.
+ 35GL‐19‐0539.
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
+
+Doc. No. 35GL-19-0539.
