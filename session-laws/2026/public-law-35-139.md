@@ -1,0 +1,65 @@
+# Public Law 35-139
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+1/26/2021 8:51 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Kelly Marsh (Taitano), PhD AN ACT TO AMEND § 3115 OF CHAPTER 3, TITLE 5, AND § 77105 AND
+77107(a) OF CHAPTER 77, TITLE 21, ALL OF GUAM CODE ANNOTATED,
+RELATIVE TO CLARIFYING THE APPOINTMENT PROCESS OF THE
+DIRECTOR OF THE DEPARTMENT OF PARKS AND RECREATION.
+11/6/20
+10:16 a.m.
+11/23/20 Committee on Heritage and 
+the Arts, Parks, Guam 
+Products, Hagåtña-
+Revitalization, Self-
+Determination, and Regional 
+Affairs
+12/1/20
+6:30 p.m.
+12/14/20
+3:18 p.m.
+As Substituted by the 
+Committee on 
+Heritage and the Arts, Parks, 
+Guam 
+Products, Hagåtña 
+Revitalization, 
+Self-Determination, and 
+Regional Affairs
+Request: 11/24/20
+Waiver: 12/1/20
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+12/7/20
+AN ACT TOAMEND § 3115 OF ARTICLE 1, CHAPTER 3, TITLE 5, GUAM
+CODE ANNOTATED; ANDAMEND §§ 77105 AND 77107(a) OF ARTICLE
+1, CHAPTER 77, TITLE 21, GUAM CODE ANNOTATED, RELATIVE TO
+CLARIFYING THE APPOINTMENT PROCESS OF THE DIRECTOR OF THE
+DEPARTMENT OF PARKS AND RECREATION.
+12/23/20 12/23/20 1/4/21 35-139 1/15/21
+NOTES
+Received: 1/19/21
+Mess and Comm. Doc. No.
+ 36GL-21-0072
+426-35 (COR)
+As substituted by the 
+Committee on Heritage 
+and the Arts, Parks, Guam 
+Products, Hagåtña 
+Revitalization, 
+Self-Determination, and 
+Regional Affairs
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-21-0072.*
+
+Doc. No. 36GL-21-0072.*
+
+Doc. No. 36GL-21-0072.*
+
+Doc. No. 36GL-21-0072.*
