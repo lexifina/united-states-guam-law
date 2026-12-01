@@ -1,0 +1,71 @@
+# Public Law 36-18
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+4/12/2021 3:18 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Jose “Pedo” Terlaje
+Tina Rose Muña Barnes
+Joe S. San Agustin
+V. Anthony Ada
+ James C. Moylan
+AN ACT TOAMEND §§ 25.15(c) AND §25.20(c) ANDADD A NEW § 25.25(c)
+ALL OF CHAPTER 25, TITLE 9, GUAM CODE ANNOTATED, RELATIVE TO
+MANDATORY MINIMUM SENTENCES FOR REPEAT SEXUAL OFFENDERS.
+1/29/21
+8:00 a.m.
+2/1/21 Committee on Health, Land, 
+Justice, and Culture
+2/25/21
+9:00 a.m.
+3/12/21
+10:04 a.m.
+As amended by the Committee 
+on Health,
+Land, Justice and Culture
+Request: 2/1/21
+Waiver: 2/10/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+3/19/21
+AN ACT TOAMEND §§ 25.15(c) AND 25.20(c) ANDADD A NEW § 25.25(c),
+ALL OF CHAPTER 25, TITLE 9, GUAM CODE ANNOTATED, RELATIVE TO
+MANDATORY MINIMUM SENTENCES FOR REPEAT SEXUAL OFFENDERS. 3/26/21 3/29/21 4/9/21 36-18 4/9/21
+NOTES
+Received: 4/9/21
+Mess and Comm. Doc. No.
+ 36GL-21-0421
+45-36 (COR)
+As amended by the 
+Committee on Health,
+Land, Justice, and Culture; 
+and further
+amended on the Floor
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-21-0421.*
+
+Doc. No. 36GL-21-0421.*
+
+Doc. No. 36GL-21-0421.*
+
+Doc. No. 36GL-21-0421.*
+
+Doc. No. 36GL-21-0421.*
+
+COMMITTEE ON RULES
+RECEIVED:
+April 9, 2021
+5:27 P.M.
+Doc. No. 36GL-21-0421.*
+
+Doc. No. 36GL-21-0421.*
+
+Doc. No. 36GL-21-0421.*
+
+Doc. No. 36GL-21-0421.*
+
+Doc. No. 36GL-21-0421.*
