@@ -1,0 +1,81 @@
+# Public Law 35-109
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+11/4/2020 10:59 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Sabina Flores Perez 
+Kelly Marsh (Taitano), PhD
+Amanda L. Shelton
+AN ACT TO REPEAL AND REENACT § 5215 OF SUBARTICLE B, ARTICLE
+3, CHAPTER 5, TITLE 5, GUAM CODE ANNOTATED, RELATIVE TO
+PROVIDING FOR EMERGENCY PROCUREMENT FOR THREATS TO THE
+ENVIRONMENT, INCREASING TRANSPARENCY AND OTHERWISE
+IMPROVING EMERGENCY PROCUREMENT.
+4/12/19
+4:46 p.m.
+5/2/19 Committee on Environment, 
+Revenue and Taxation, and 
+Procurement
+6/5/19
+9:00 a.m.
+2/26/20
+1:10 p.m.
+As substituted; and 
+amended by the Committee 
+on Environment, Revenue 
+and Taxation, and 
+Procurement
+Waiver: 4/24/19
+9/4/19
+5:57 p.m.
+As substituted by the 
+Committee on Environment, 
+Revenue and Taxation, and 
+Procurement
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+10/12/20
+AN ACT TO REPEAL AND REENACT § 5215 OF SUBARTICLE B, ARTICLE
+3; AND AMEND § 5030(x) OF SUBARTICLE C, ARTICLE 1, BOTH OF
+CHAPTER 5, TITLE 5, GUAM CODE ANNOTATED, RELATIVE TO
+PROVIDING FOR EMERGENCY PROCUREMENT FOR THREATS TO THE
+ENVIRONMENT, INCREASING TRANSPARENCY, AND OTHERWISE
+IMPROVING EMERGENCY PROCUREMENT.
+10/19/20 10/19/20 10/30/20 35‐109 10/30/20
+NOTES
+Received: 10/30/20
+Mess and Comm. Doc. No.
+ 35GL‐20‐2396.
+90‐35 (COR)
+As substituted; amended 
+by the Committee on 
+Environment, Revenue 
+and Taxation, and 
+Procurement; further 
+substituted; and amended 
+on the Floor
+CLERKS OFFICE Page 1
+
+Doc. No. 35GL-20-2396.*
+
+Doc. No. 35GL-20-2396.*
+
+Doc. No. 35GL-20-2396.*
+
+Doc. No. 35GL-20-2396.*
+
+Doc. No. 35GL-20-2396.*
+
+Doc. No. 35GL-20-2396.*
+
+Doc. No. 35GL-20-2396.*
+
+Doc. No. 35GL-20-2396.*
+
+Doc. No. 35GL-20-2396.*
+
+Doc. No. 35GL-20-2396.*
