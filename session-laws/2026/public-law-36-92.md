@@ -1,0 +1,58 @@
+# Public Law 36-92
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY‐SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+4/13/2022 4:30 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Sabina Flores Perez
+Telo T. Taitague
+Joanne Brown
+AN ACT TO REPEAL CHAPTER 19, DIVISION 3 OF TITLE 30, GUAM ADMINISTRATIVE RULES AND
+REGULATIONS AND TO ADD A NEW CHAPTER 2 TO TITLE 12, GUAM ADMINISTRATIVE RULES
+AND REGULATIONS, RELATIVE TO CLARIFYING INSURANCE CONTINUING EDUCATION. 
+11/23/21
+1:36 p.m.
+12/1/21 Committee on Environment, Revenue 
+and Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+1/3/22
+9:00 a.m.
+3/17/22
+3:55 p.m.
+As amended by the Committee on 
+Environment, Revenue and 
+Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning. 
+Request: 12/2/21
+Waiver: 12/15/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+3/25/22
+AN ACT TO REPEAL CHAPTER 19, DIVISION 3 OF TITLE 30, GUAM ADMINISTRATIVE RULES AND
+REGULATIONS; AND TO ADD A NEW CHAPTER 2 TO TITLE 12, GUAM ADMINISTRATIVE RULES
+AND REGULATIONS, RELATIVE TO CLARIFYING
+INSURANCE CONTINUING EDUCATION. 
+4/1/22 4/1/22 4/13/22 36‐ 92 4/11/22
+NOTES
+Received: 4/12/2022
+Mess and Comm. Doc. No. 
+36GL‐22‐‐1906
+224‐36 (COR)
+As amended by the 
+Committee on 
+Environment, Revenue 
+and Taxation, Labor, 
+Procurement, and 
+Statistics, Research, and 
+Planning; and further 
+amended on the Floor. 
+CLERKS OFFICE Page 1
+
+
+
+COMMITTEE ON RULES
+RECEIVED:
+April 13, 2022
+9:46 A.M.
