@@ -1,0 +1,78 @@
+# Public Law 36-101
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+6/22/2022 3:30 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Mary Camacho Torres
+Therese M. Terlaje
+Tina Rose Muña Barnes
+Amanda L. Shelton
+James C. Moylan
+Jose “Pedo” Terlaje
+V. Anthony Ada
+Frank Blas Jr.
+Clynton E. Ridgell
+Joe S. San Agustin
+Christopher M. Dueñas 
+Sabina F. Perez
+Telena Cruz Nelson
+AN ACT TO AMEND §25.10(a), §25.15(a)(4)-(7), §25.20(a)(4)-(7), §25.25(a)(3), AND
+§25.30(a)(2), ALL OF CHAPTER 25, TITLE 9, GUAM CODE ANNOTATED, RELATIVE TODEFINING
+“CONSENT,” REVISING THE LANGUAGE OF “MENTALLY DEFECTIVE” TO “MENTALLY
+IMPAIRED,” AND EXPANDING THE DEFINITION OF “MENTAL INCAPACITATION” AND
+“PHYSICALLY HELPLESS.”
+1/26/22
+8:00 a.m.
+2/1/22 Committee on Health, Land, Justice, 
+and Culture
+4/6/22
+10:00 a.m.
+5/16/22
+4:31 p.m.
+As amended by the Committee on 
+Health, Land, Justice, and Culture
+Request: 2/4/22
+Waiver: 2/8/22
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+5/27/22
+AN ACT TO AMEND  §§ 25.10(a), 25.15(a)(4)-(7), 25.20(a)(4)-(7), 25.25(a)(3), AND 25.30(a)(2) 
+OF CHAPTER 25, TITLE 9, GUAM CODE ANNOTATED, RELATIVE TO DEFINING “CONSENT,” 
+REVISING THE LANGUAGE OF “MENTALLY DEFECTIVE” TO “MENTALLY IMPA IRED,” AND 
+EXPANDING THE DEFINITION OF “MENTAL INCAPACITATION” AND “PHYSICALLY HELPLESS.” 6/2/22 6/3/22 6/15/22 36-101 6/15/22
+NOTES
+Received: 6/15/22
+Mess and Comm. Doc. No. 
+36GL-22-2141
+243-36 (LS)
+As amended by the 
+Committee on Health, 
+Land, Justice, and 
+Culture; and further 
+amended on the Floor
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
+
+Doc. No. 36GL-22-2141.
