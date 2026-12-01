@@ -1,0 +1,73 @@
+# Public Law 35-132
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+12/30/2020 12:45 PM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Telo T. Taitague
+William M. Castro
+Régine Biscoe Lee
+Sabina Flores Perez
+AN ACT TOADD A NEW ARTICLE 4 TO CHAPTER 12, DIVISION 1, TITLE
+12, GUAM CODE ANNOTATED, RELATIVE TO CREATING A TASK FORCE
+TO REVIEW INFORMATION, CONDUCT A FEASIBILITY STUDY, AND
+DEVELOP RECOMMENDATIONS CONCERNING SUBMARINE CABLES.
+3/7/19
+9:39 a.m.
+4/1/19 Committee on Environment, 
+Revenue and Taxation, and 
+Procurement
+9/11/19
+10:30 a.m.
+12/10/19
+5:06 p.m.
+As substituted; and amended 
+by the Committee on 
+Environment, 
+Revenue and Taxation, and 
+Procurement
+Request: 4/1/19
+Waiver: 4/2/19 9/4/19
+5:57 p.m.
+As substituted by the 
+Committee on Environment, 
+Revenue and Taxation, and 
+Procurement
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+12/7/20
+AN ACT TOADD A NEW ARTICLE 4 TO CHAPTER 12 OF DIVISION 1,
+TITLE 12, GUAM CODE ANNOTATED, RELATIVE TO CREATING A TASK
+FORCE TO REVIEW INFORMATION, CONDUCT A FEASIBILITY STUDY,
+AND DEVELOP RECOMMENDATIONS CONCERNING SUBMARINE
+CABLES ON GUAM.
+12/17/20 12/17/20 12/29/20 35-132 12/29/20
+NOTES
+Received: 12/29/20
+Mess and Comm. Doc. No.
+ 35GL-20-2559
+56-35 (COR)
+As substituted; and 
+amended by the 
+Committee on 
+Environment, 
+Revenue and Taxation, 
+and Procurement; and 
+further amended on the 
+Floor
+CLERKS OFFICE Page 1
+
+Doc. No. 35GL-20-2559.*
+
+Doc. No. 35GL-20-2559.*
+
+Doc. No. 35GL-20-2559.*
+
+Doc. No. 35GL-20-2559.*
+
+Doc. No. 35GL-20-2559.*
+
+Doc. No. 35GL-20-2559.*
