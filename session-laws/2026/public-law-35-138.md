@@ -1,0 +1,71 @@
+# Public Law 35-138
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+1/26/2021 8:58 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Amanda L. Shelton
+Therese M. Terlaje
+Tina Rose Muña Barnes
+Telena Cruz Nelson
+Joe S. San Agustin
+William M. Castro
+Clynton E. Ridgell
+Kelly Marsh (Taitano), PhD 
+James C. Moylan
+Jose “Pedo” Terlaje
+AN ACT TO ADD A NEW ARTICLE 11 TO CHAPTER 77, OF DIVISION 2,
+TITLE 12, GUAM CODE ANNOTATED, RELATIVE TO AUTHORIZING
+CERTAIN TAX CREDITS FOR REQUIRED MEDICAL EQUIPMENT FOR THE
+GUAM MEMORIAL HOSPITAL AUTHORITY.
+2/21/20
+4:42 p.m.
+3/20/20 Committee on Health, 
+Tourism, Historic 
+Preservation, Land, and 
+Justice
+11/10/20
+2:15 p.m
+12/10/20
+9:38 p.m.
+As amended by the Committee 
+on Health, 
+Tourism, Historic Preservation, 
+Land and Justice.
+3/11/20
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+12/7/20
+AN ACT TOADD A NEW ARTICLE 11 TO CHAPTER 77 OF DIVISION 2,
+TITLE 12, GUAM CODE ANNOTATED, RELATIVE TO AUTHORIZING
+CERTAIN TAX CREDITS FOR REQUIRED MEDICAL EQUIPMENT FOR THE
+GUAM MEMORIAL HOSPITAL AUTHORITY.
+12/23/20 12/23/20 1/4/21 35-138 1/15/21
+NOTES
+Received: 1/19/21
+Mess and Comm. Doc. No.
+ 36GL-21-0073
+301-35 (COR)
+As amended by the 
+Committee on Health, 
+Tourism, Historic 
+Preservation, Land and 
+Justice
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-21-0073.*
+
+Doc. No. 36GL-21-0073.*
+
+Doc. No. 36GL-21-0073.*
+
+Doc. No. 36GL-21-0073.*
+
+Doc. No. 36GL-21-0073.*
+
+Doc. No. 36GL-21-0073.*
+
+Doc. No. 36GL-21-0073.*
