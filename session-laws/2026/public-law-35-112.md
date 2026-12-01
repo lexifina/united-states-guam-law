@@ -1,0 +1,96 @@
+# Public Law 35-112
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+12/12/2020 2:51 PM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Therese M. Terlaje AN ACT TO ADD A NEW CHAPTER 75A AND TO AMEND § 75109(a) OF
+CHAPTER 75, BOTH OF TITLE 21, GUAM CODE ANNOTATED, RELATIVE
+TO PRESERVING THE LAND RESTORATION AND JUSTICE MISSION OF
+THE CHAMORU LAND TRUST.
+10/9/20
+4:57 p.m.
+10/21/20 Committee on Health, 
+Tourism, Historic 
+Preservation, Land, and 
+Justice
+11/5/20
+9:00 a.m.
+11/18/20
+2:59 p.m.
+As substituted by the Committee 
+on Health, Tourism, Historic 
+Preservation, Land, and Justice
+Request: 10/21/20
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+11/16/20
+AN ACT TOADD A NEW CHAPTER 75A AND TOAMEND § 75109(a) OF
+CHAPTER 75, BOTH OF TITLE 21, GUAM CODE ANNOTATED, RELATIVE
+TO PRESERVING THE LAND RESTORATION AND JUSTICE MISSION OF
+THE CHAMORRO LAND TRUST COMMISSION.
+12/1/20 12/1/20 12/12/20 35-112 12/10/20
+419-35 (COR)
+As substituted by the 
+Committee on Health, 
+Tourism, Historic 
+Preservation, Land, and 
+Justice; and further 
+substituted on the 
+Floor.
+NOTES
+Received: 12/10/20
+Mess and Comm. Doc. No.
+ 35GL-20-2492
+CLERKS OFFICE Page 1
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
+
+Doc. No. 35GL-20-2492.*
