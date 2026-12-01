@@ -1,0 +1,69 @@
+# Public Law 36-87
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY‐SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+3/19/2022 8:10 AM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Clynton E. Ridgell
+Christopher M. Dueñas
+Tina Rose Muña Barnes
+Amanda L. Shelton
+Joe S. San Agustin
+Telo T. Taitague
+James C. Moylan
+AN ACT TO AMEND § 14101 OF CHAPTER 14, DIVISION 4, TITLE 8, GUAM ADMINISTRATIVE
+RULES AND REGULATIONS, AND TO REPEAL AND REENACT § 14102 OF CHAPTER 14, DIVISION
+4, TITLE 8, GUAM ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO THE GUA M
+INVASIVE SPECIES INSPECTION FEE AND ITS ASSESSMENT.
+9/9/21
+9:15 a.m.
+9/14/21 Committee on Economic 
+Development, Agriculture, Power and 
+Energy Utilities, and the Arts
+11/17/21
+9:00 a.m.
+1/12/22
+8:01 a.m.
+As amended by the Committee on 
+Economic Development, 
+Agriculture, Power and Energy 
+Utilities, and the Arts
+Request: 9/15/21
+9/24/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  LAPSED
+2/18/22
+AN ACT TO AMEND § 14101 AND REPEAL AND REENACT § 14102 OF CHAPTER 14, DIVISION
+4, TITLE 8, GUAM ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO THE GUA M
+INVASIVE SPECIES INSPECTION FEE AND ASSESSMENTS.
+2/25/22 2/28/22 3/11/22 36‐87 3/11/22
+NOTES
+Received: 3/11/2022
+Mess and Comm. Doc. No. 
+36GL‐22‐1747
+194‐36 (COR)
+As amended by the 
+Committee on Economic 
+Development, 
+Agriculture, Power and 
+Energy Utilities, and the 
+Arts; and substituted and 
+further amended on the 
+Floor.
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-22-1747.
+
+Doc. No. 36GL-22-1747.
+
+Doc. No. 36GL-22-1747.
+
+Doc. No. 36GL-22-1747.
+
+Doc. No. 36GL-22-1747.
+
+Doc. No. 36GL-22-1747.
+
+Doc. No. 36GL-22-1747.
