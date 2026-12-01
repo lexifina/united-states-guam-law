@@ -1,0 +1,42 @@
+# Public Law 36-137
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+12/30/2022 4:06 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Clynton E. Ridgell
+Joe S. San Agustin
+Tina Rose Muña Barnes
+Jose “Pedo” Terlaje
+Amanda L. Shelton
+Sabina Flores Perez
+AN ACT TOADD A NEW ARTICLE 6 TO CHAPTER 8 OF TITLE 12, GUAM CODE ANNOTATED,
+RELATIVE TO CREATING A VIRTUAL POWER PLANT PROGRAM. 
+11/1/22
+11:17 a.m.
+11/1/22 Committee on Economic 
+Development, Agriculture, Power and 
+Energy Utilities, and the Arts
+11/18/22
+9:00 a.m.
+12/6/22
+3:51 p.m.
+As amended by the Committee on 
+Economic Development, 
+Agriculture, Power and 
+Energy Utilities, and the Arts
+Request: 11/3/22
+11/9/22
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. LAPSED
+12/2/22
+AN ACT TOADD A NEW ARTICLE 6 TO CHAPTER 8 OF TITLE 12, GUAM CODE ANNOTATED,
+RELATIVE TO CREATING A VIRTUAL POWER PLANT PROGRAM. 12/16/22 12/16/22 12/28/22 36-137 12/28/22
+NOTES
+Received: 12/29/22
+Mess and Comm. Doc. No. 
+36GL-22-2940
+351-36 (COR) 
+CLERKS OFFICE Page 1
