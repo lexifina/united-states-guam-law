@@ -1,0 +1,93 @@
+# Public Law 35-48
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+11/13/2019 1:21 PM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Tina Rose Muña Barnes
+Kelly Marsh (Taitano), PhD
+AN ACT TOREPEAL ARTICLE 4 OF CHAPTER 50, TITLE 12, GUAM CODE
+ANNOTATED, TOADD A NEW ARTICLE 2 AND A NEW § 3103(h) BOTH
+TO CHAPTER 3, TITLE 12 GUAM CODE ANNOTATED; RELATIVE TO
+ESTABLISHING THE GUAM FILM OFFICE UNDER THE GUAM
+EDUCATIONAL TELECOMMUNICATIONS CORPORATION.
+6/3/19
+2:37 p.m.
+6/28/19 Committee on Heritage and 
+the Arts, Parks, Guam 
+Products, Hagåtña-
+Revitalization, Self-
+Determination, and Regional 
+Affairs
+7/8/19
+9:30 a.m.
+10/22/19
+3:01 p.m.
+As substituted by the Committee 
+on Heritage and the Arts, Parks, 
+Guam Products, Hagåtña-
+Revitalization, Self-
+Determination, and Regional 
+Affairs
+6/26/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+10/28/19
+AN ACT TOREPEAL ARTICLE 4 OF CHAPTER 50, AND TO ADD A NEW
+ARTICLE 2 AND A NEW § 3103(h) TO CHAPTER 3, ALL OF TITLE 12,
+GUAM CODE ANNOTATED, RELATIVE TO ESTABLISHING THE GUAM
+FILM OFFICE WITHIN THE GUAM EDUCATIONAL
+TELECOMMUNICATIONS CORPORATION
+10/31/19 10/31/19 11/12/19 35-48 11/12/19
+152-35 (COR)
+As substituted by the 
+Committee on Heritage 
+and the Arts, 
+Parks, Guam Products, 
+Hagåtña Revitalization, 
+Self-Determination, and 
+Regional Affairs; 
+and amended on the Floor NOTES
+Received: 11/13/19
+Mess and Comm. Doc. No.
+ 35GL-19-1222.
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
+
+Doc. No. 35GL-19-1222.
