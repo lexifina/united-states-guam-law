@@ -1,0 +1,65 @@
+# Public Law 36-41
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+7/22/2021 10:42 AM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+James C. Moylan
+Tina Rose Muña Barnes
+Joe S. San Agustin
+Jose “Pedo” Terlaje
+Mary Camacho Torres
+AN ACT TOAMEND § 10107 ANDADD A NEW § 10107.1 TO CHAPTER 10 OF TITLE 3,
+GUAM CODE ANNOTATED, RELATIVE TO PERMANENTLY ESTABLISHING EARLY IN-
+OFFICE ABSENTEE VOTING. 
+4/13/21
+3:48 p.m.
+4/15/21 Committee on General Government 
+Operations, Appropriations, and 
+Housing
+6/22/21
+2:00 p.m.
+7/1/21
+3:03 p.m.
+As Substituted by the Committee 
+on 
+General Government Operations, 
+Appropriations, 
+and Housing.
+Request: 4/16/21
+4/21/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE
+6/25/21
+AN ACT TOAMEND § 10107 ANDADD A NEW § 10107.1 TO CHAPTER 10 OF
+TITLE 3, GUAM CODE ANNOTATED, RELATIVE TO PERMANENTLY ESTABLISHING
+EARLY IN-OFFICE ABSENTEE VOTING. 7/8/21 7/8/21 7/20/21 36-41 7/20/21
+NOTES
+120-36 (COR)
+As substituted by the 
+Committee on General 
+Government Operations, 
+Appropriations, and 
+Housing.
+Received: 7/20/21
+Mess and Comm. Doc. No.
+ 36GL-21-0840
+CLERKS OFFICE Page 1
+
+COMMITTEE ON RULE 
+RECEIVED:
+July 20, 2021
+5:31 P.M.
+Doc. No. 36GL-21-0840.*
+
+Doc. No. 36GL-21-0840.*
+
+Doc. No. 36GL-21-0840.*
+
+Doc. No. 36GL-21-0840.*
+
+Doc. No. 36GL-21-0840.*
+
+Doc. No. 36GL-21-0840.*
