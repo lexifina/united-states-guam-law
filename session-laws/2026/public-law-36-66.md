@@ -1,0 +1,75 @@
+# Public Law 36-66
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+12/27/2021 3:13 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Committee on Air 
+Transportation, Parks, Tourism, 
+Higher Education, and the 
+Advancement of Women, Youth 
+ and Senior CiƟzens                           
+by request of I Kongressun 
+Manhoben Guåhan , the Guam 
+Youth Congress, in accordance 
+with 2 GCA § 7102.
+AN ACT TOADD A NEW § 6121 TO ARTICLE 1 OF CHAPTER 6, TITLE 17, GUAM CODE
+ANNOTATED, RELATIVE TO REQUIRING GUAM DEPARTMENT OF EDUCATION AND GUAM
+CHARTER SCHOOLS TO PROVIDE AND REGULARLY STOCK MENSTRUAL HYGIENE PRODUCTSI N
+ALL GUAM PUBLIC AND CHARTER SCHOOLS; TO REQUIRE THE UNIVERSITY OF GUAM AND THE
+GUAM COMMUNITY COLLEGE TO THE SAME; AND TO CITE THIS ACT AS THE“PERIOD
+POVERTY ACT OF 2021."
+3/25/21
+3:11 p.m.
+3/26/21 Committee on Air Transportation, 
+Parks, Tourism, Higher Education and 
+the Advancement of Women, Youth, 
+and Senior Citizens
+11/9/21
+4:30 p.m.
+ As amended by the Committee on 
+Air Transportation, Parks, Tourism, 
+Higher Education, and the 
+Advancement of Women, Youth 
+and Senior Citizens
+Request: 3/29/21
+4/19/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+12/6/21
+AN ACT TOADD A NEW § 6122 TO ARTICLE 1 OF CHAPTER 6, TITLE 17, GUAM CODE
+ANNOTATED, RELATIVE TO REQUIRING GUAM DEPARTMENT OF EDUCATION AND GUAM
+CHARTER SCHOOLS TO PROVIDE AND REGULARLY STOCK MENSTRUAL HYGIENE PRODUCTSI N
+ALL GUAM PUBLIC AND CHARTER SCHOOLS; TO REQUIRE THE UNIVERSITY OF GUAM AND THE
+GUAM COMMUNITY COLLEGE TO DO THE SAME; AND TO CITE THIS ACT AS THE“PERIOD 
+POVERTY ACT OF 2021.”
+12/15/21 12/15/21 12/27/21 36-66 12/23/21
+NOTES
+Received: 12/27/21
+Mess and Comm. Doc. No. 
+36GL-21-1448
+97-36 (LS)
+As amended by the 
+Committee on Air 
+Transportation, Parks, 
+Tourism, Higher Education, 
+and the Advancement of 
+Women, Youth and Senior 
+Citizens.
+CLERKS OFFICE Page 1
+
+COMMITTEE ON RULES
+RECEIVED:
+December 27, 2021
+9:54 A.M.
+Doc. No. 36GL-21-1448.*
+
+Doc. No. 36GL-21-1448.*
+
+Doc. No. 36GL-21-1448.*
+
+Doc. No. 36GL-21-1448.*
+
+Doc. No. 36GL-21-1448.*
