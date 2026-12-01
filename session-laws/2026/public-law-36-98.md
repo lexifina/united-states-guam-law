@@ -1,0 +1,46 @@
+# Public Law 36-98
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+5/16/2022 5:03 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Sabina F. Perez AN ACT TO AMEND § 54B103(b) OF CHAPTER 54B, TITLE 10, GUAM CODE ANNOTATED,
+RELATIVE TO EXTENDING THE EFFECTIVE DATE OF THE PAPER BAG BAN FOR RETAIL AND
+WHOLESALE ESTABLISHMENTS TO JULY 1, 2025.
+1/28/22
+10:09 a.m.
+2/1/22 Committee on Environment, Revenue 
+and Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+3/3/22
+9:00 a.m.
+4/19/22 
+2:20 p.m.
+As amended by the Committee on 
+Environment, 
+Revenue and Taxation, Labor, 
+Procurement, and 
+Statistics, Research, and Planning
+Request: 2/4/22
+Waiver: 2/10/22
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+4/22/22
+AN ACT TOAMEND § 54B103(b) OF CHAPTER 54B, TITLE 10, GUAM CODE ANNOTATED,
+RELATIVE TO EXTENDING THE EFFECTIVE DATE OF THE PAPER BAG BAN FOR RETAIL AND
+WHOLESALE ESTABLISHMENTS TO JULY 1, 2025.
+4/29/22 5/2/22 5/13/22 36- 98 5/13/22
+NOTES
+Received: 5/13/22
+Mess and Comm. Doc. No. 
+36GL-22-2029
+245-36 (LS)
+As amended by the 
+Committee on Environment, 
+Revenue and Taxation, 
+Labor, Procurement, and 
+Statistics, Research, and 
+Planning.
+CLERKS OFFICE Page 1
