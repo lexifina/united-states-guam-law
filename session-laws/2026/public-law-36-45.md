@@ -1,0 +1,129 @@
+# Public Law 36-45
+
+Clerks Office
+36TH GL PUBLIC LAW LOG
+8/23/2021 12:48 PM
+I Mina'trentai Sais Na Liheslaturan
+PUBLIC LAWS
+Public Law
+NO.
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+V. Anthony Ada
+Telo T. Taitague
+Joe S. San Agustin
+Joanne Brown
+Mary Camacho Torres
+Sabina Flores Perez
+Christopher M. Dueñas
+Jose “Pedo” Terlaje
+Frank Blas Jr.
+James C. Moylan
+AN ACT TOADD A NEW § 26203(k)(38) TO CHAPTER 26 AND A NEW §
+28106(i) TO CHAPTER 28, BOTH OF TITLE 11, GUAM CODE ANNOTATED,
+RELATIVE TO EXEMPTING MEDICAL EQUIPMENT AND TELEMEDICINE
+TECHNOLOGY FROM THE BUSINESS PRIVILEGE TAX AND THE USE TAX.
+1/4/21
+3:27 p.m.
+1/13/21 Committee on General Government 
+Operations, Appropriations, and 
+Housing
+3/10/21
+9:00 a.m.
+6/23/21
+3:46 p.m.
+As amended by the Committee on 
+General Government Operations, 
+Appropriations, and Housing
+Request: 1/13/21
+1/20/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+8/2/21
+AN ACT TOADD A NEW § 26203(k)(38) TO ARTICLE 2 OF CHAPTER 26,
+AND A NEW § 28106(i) TO CHAPTER 28, BOTH OF TITLE 11, GUAM
+CODE ANNOTATED, RELATIVE TO EXEMPTING MEDICAL EQUIPMENT
+AND TELEMEDICINE TECHNOLOGY FROM THE BUSINESS PRIVILEGE TAX
+AND THE USE TAX.
+8/6/21 8/7/21 8/19/21 36-45 8/16/21
+7-36 (COR)
+As amended by the 
+Committee on 
+General Government 
+Operations, 
+Appropriations, and 
+Housing; and further 
+amended on the Floor.
+NOTES
+Received: 8/18/21
+Mess and Comm. Doc. No. 
+36GL-21-0980
+36-45
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+8/19/2021 1:14 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+V. Anthony Ada
+Telo T. Taitague
+Joe S. San Agustin
+Joanne Brown
+Mary Camacho Torres
+Sabina Flores Perez
+Christopher M. Dueñas
+Jose “Pedo” Terlaje
+Frank Blas Jr.
+James C. Moylan
+AN ACT TOADD A NEW § 26203(k)(38) TO CHAPTER 26 AND A NEW § 28106(i) TO
+CHAPTER 28, BOTH OF TITLE 11, GUAM CODE ANNOTATED, RELATIVE TO EXEMPTING
+MEDICAL EQUIPMENT AND TELEMEDICINE TECHNOLOGY FROM THE BUSINESS
+PRIVILEGE TAX AND THE USE TAX.
+1/4/21
+3:27 p.m.
+1/13/21 Committee on General Government 
+Operations, Appropriations, and 
+Housing
+3/10/21
+9:00 a.m.
+6/23/21
+3:46 p.m.
+As amended by the Committee on 
+General Government Operations, 
+Appropriations, and Housing
+Request: 1/13/21
+1/20/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+8/2/21
+AN ACT TOADD A NEW § 26203(k)(38) TO ARTICLE 2 OF CHAPTER 26, AND A NEW §
+28106(i) TO CHAPTER 28, BOTH OF TITLE 11, GUAM CODE ANNOTATED, RELATIVE TO
+EXEMPTING MEDICAL EQUIPMENT AND TELEMEDICINE TECHNOLOGY FROM THE
+BUSINESS PRIVILEGE TAX AND THE USE TAX. 8/6/21 8/7/21 8/19/21 36-45 8/16/21
+NOTES
+Received: 8/18/21
+Mess and Comm. Doc. No. 
+36GL-21-0980
+7-36 (COR)
+As amended by the 
+Committee on 
+General Government 
+Operations, 
+Appropriations, and 
+Housing; and further 
+amended on the Floor.
+CLERKS OFFICE Page 1
+
+COMMITTEE ON RULES 
+RECEIVED:
+August 18, 2021
+11:41 P.M. 
+Doc. No. 36GL-21-0980.*
+
+Doc. No. 36GL-21-0980.*
+
+Doc. No. 36GL-21-0980.*
+
+Doc. No. 36GL-21-0980.*
+
+Doc. No. 36GL-21-0980.*
