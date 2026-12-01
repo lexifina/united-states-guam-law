@@ -27,7 +27,7 @@ The record holds 824 chapters, compiled between 2006-06-30 and 2026-10-26, in 83
 | What changed in a chapter since this build (after later builds) | `git log -p -- title-01/chapter-016` |
 | When the Compiler last compiled each chapter | [`data/units.csv`](data/units.csv) |
 
-Files sit at `title-NN/chapter-NNN/<section>.md` (Title 13, the Uniform Commercial Code, uses `division-NN`; Title 20 has `part-04`). A section's number is unique within its title, so `1 GCA § 1607` is `title-01/chapter-016/1607.md`. Where a chapter prints two sections with the same number (public laws sometimes added two, as with 1 GCA § 1026), the second is `1026-2.md`. Each chapter's `chapter.md` holds what the PDF prints before its first section: the chapter heading, the chapter's own SOURCE note and its list of sections. Its `index.txt` lists the files in the order of the chapter. A section file starts with any Article or Subchapter headings above it (`## ARTICLE 1 GENERAL PROVISIONS`), then the section's own line as printed (`§ 1607. Copyright.`), then its paragraphs, one per line: `(a) ...`, `(1) ...`. Last come the Compiler's notes, copied as printed: `SOURCE: GC § 42104, as added by P.L. 14-093:2 (Dec. 31, 1977). ...`, then any `NOTE:`, `2019 NOTE:`, `COMMENT:` or `COURT DECISIONS:` lines.
+Files sit at `title-NN/chapter-NNN/<section>.md` (Title 13, the Uniform Commercial Code, uses `division-NN`; Title 20 has `part-04`). A section's number is unique within its title, so `1 GCA § 1607` is `code/title-01/chapter-016/1607.md`. Where a chapter prints two sections with the same number (public laws sometimes added two, as with 1 GCA § 1026), the second is `1026-2.md`. Each chapter's `chapter.md` holds what the PDF prints before its first section: the chapter heading, the chapter's own SOURCE note and its list of sections. Its `index.txt` lists the files in the order of the chapter. A section file starts with any Article or Subchapter headings above it (`## ARTICLE 1 GENERAL PROVISIONS`), then the section's own line as printed (`§ 1607. Copyright.`), then its paragraphs, one per line: `(a) ...`, `(1) ...`. Last come the Compiler's notes, copied as printed: `SOURCE: GC § 42104, as added by P.L. 14-093:2 (Dec. 31, 1977). ...`, then any `NOTE:`, `2019 NOTE:`, `COMMENT:` or `COURT DECISIONS:` lines.
 
 Three parts of the Code are split differently. The 2006 Guam Rules of Evidence (6 GCA, Appendix A) have one file per rule (`rule-401.md`), with the appendix's title page and table of contents in `appendix-a.md`. The official probate forms (15 GCA, Appendix A) have one file per form (`form-1.md`). 35 chapters print no section of their own, because they are repealed, vacant, reserved or moved (12 GCA Chapter 2, for example, lists where its articles went), or are a single form (the transfer-on-death deeds of 15 GCA Chapter 33). These are held whole in `chapter.md`.
 
@@ -99,47 +99,47 @@ The defined contribution retirement compilation uses its latest source-stated 20
 
 | Unit | In-force date | File |
 | --- | --- | --- |
-| Chapter 2. Initiative, Referendum and Legislative Submission | 2014-08-12 | [garr/06gr002](garr/06gr002/text.md) |
-| Chapter 4. Public Official Financial Disclosure | 2014-08-12 | [garr/06gr004](garr/06gr004/text.md) |
-| Chapter 6A - Senator Paul Bordallo Rules and Regulations for Chamorro Land Trust Commission Effective February 9, 2022 | 2022-02-09 | [garr/18gar00-6a](garr/18gar00-6a/text.md) |
-| Chapter 2. Insurance Continuing Education | 2022-08-01 | [garr/12gr-002](garr/12gr-002/text.md) |
-| Chapter 12. Tow Truck Regulations | 1999-01-01 | [garr/30gar002-12-doc](garr/30gar002-12-doc/text.md) |
-| Chapter 1. Conduct of Elections | 2014-08-12 | [garr/06gr001](garr/06gr001/text.md) |
-| Chapter 4B. Government of Guam Deferred Compensation Plan | 2018-01-01 | [garr/2-1gar04b](garr/2-1gar04b/text.md) |
-| Chapter 6. Fair Employment Practice | 2018-07-25 | [garr/17gr01-006](garr/17gr01-006/text.md) |
-| Chapter 56. Energy Efficient Products Mandate | 2020-01-18 | [garr/22gar011-56](garr/22gar011-56/text.md) |
-| Chapter 4. Bank Organizations | 1977-09-26 | [garr/14gar001-4](garr/14gar001-4/text.md) |
-| Chapter 7. Foreign Banking Corporation | 1977-11-08 | [garr/14gar001-7](garr/14gar001-7/text.md) |
-| Chapter 5. Prohibited Practices, Sanctions | 1979-03-20 | [garr/14gar001-5](garr/14gar001-5/text.md) |
-| Chapter 6. Branch Banks and International Banking Corporations | 1979-03-20 | [garr/14gar001-6](garr/14gar001-6/text.md) |
-| Chapter 3. Banking Practices | 1980-04-01 | [garr/14gar001-3](garr/14gar001-3/text.md) |
-| Chapter 2. Commissioner of Banking | 1981-01-08 | [garr/14gar001-2](garr/14gar001-2/text.md) |
-| Chapter 9. Guam Board of Examiners for Optometry | 1997-05-06 | [garr/25gar001-9](garr/25gar001-9/text.md) |
-| Interim Rules for Recording Grand Jury Proceedings (PRM08-002-1, effective July 16, 2008) | 2008-07-16 | [court/interim-20rules-20for-20recording-20grand-20jury-20proceedings-2007162008](court/interim-20rules-20for-20recording-20grand-20jury-20proceedings-2007162008/text.md) |
-| Chapter 7. Temporary Alien Workers | 2009-07-20 | [garr/17gar007](garr/17gar007/text.md) |
-| Traffic Court Rules for the Superior Court of Guam (Amended by PRM20-003-02, effective April 3, 2024) | 2024-04-03 | [court/traffic-20court-20rules-2020240403](court/traffic-20court-20rules-2020240403/text.md) |
-| Chapter 2. Customs and Quarantine | 2013-08-01 | [garr/04gar001-2](garr/04gar001-2/text.md) |
-| Chapter 4. Criminal Injuries Compensation Commission Rules and Regulation for the Adjudication of Victim Claims | 2025-08-18 | [garr/19gar004](garr/19gar004/text.md) |
-| Chapter 11. Guam Board of Medical Examiners | 2025-08-18 | [garr/25gr011](garr/25gr011/text.md) |
-| Chapter 3. Election Campaign Contributions and Expenditures | 2025-12-20 | [garr/06gr003](garr/06gr003/text.md) |
-| Chapter 13. Guam Board of Examiners for Pharmacy | 2017-05-22 | [garr/25gar013](garr/25gar013/text.md) |
-| Solid Waste Collection Regulations | 1986-07-31 | [garr/22gar004-21](garr/22gar004-21/text.md) |
-| Beverage Container Regulations | 1984-09-30 | [garr/22gar004-22](garr/22gar004-22/text.md) |
-| Invasive Species Inspection Fee | 2022-03-11 | [garr/08-gr04-014](garr/08-gr04-014/text.md) |
-| Farmers' and Fishermen's Small Loan Revolving Fund | 1990-09-09 | [garr/08gar001-3](garr/08gar001-3/text.md) |
-| Fishing Regulations | 1998-01-12 | [garr/09gar002-12](garr/09gar002-12/text.md) |
-| Chapter 15. Pesticides | 2011-10-01 | [garr/22gar003-15](garr/22gar003-15/text.md) |
-| Guam Rules of Civil Procedure | 2023-10-19 | [court/grcp-2020240401-control](court/grcp-2020240401-control/text.md) |
-| Chapter 7. Guam Airport Authority | 1985-06-08 | [garr/04gar001-7](garr/04gar001-7/text.md) |
-| Guam Rules for Judicial Disciplinary Enforcement | 2012-12-28 | [court/grjde-20final-2020130221](court/grjde-20final-2020130221/text.md) |
-| Guam Rules of Professional Conduct | 2019-11-08 | [court/7geth1](court/7geth1/text.md) |
-| Chapter 13. Government of Guam Health Insurance Negotiating Team | 2013-11-27 | [garr/2-4gar13](garr/2-4gar13/text.md) |
-| Chapter 2. Alcoholic Beverage Control Board | 2015-06-10 | [garr/03gar002](garr/03gar002/text.md) |
-| Chapter 12. Compensation to Farmers for Crop Damages | 1998-08-14 | [garr/08gar002-12](garr/08gar002-12/text.md) |
-| Chapter 2. Guam Accountancy Administrative Rules | 2017-01-01 | [garr/25gar002](garr/25gar002/text.md) |
-| Chapter 5.  Solid Waste Management Guam Solid Waste Authority | 2018-07-13 | [garr/28gar005](garr/28gar005/text.md) |
-| Chapter 21. Trust Companies Rules and Regulations | 1999-10-19 | [garr/30gar003-021-q](garr/30gar003-021-q/text.md) |
-| Chapter 4. Defined Contribution Retirement System | 2020-02-14 | [garr/2-1gar04](garr/2-1gar04/text.md) |
-| Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings (effective Aug. 1, 2021) | 2024-05-06 | [court/guam-rules-for-lawyer-discipl-enforce-disab-proc](court/guam-rules-for-lawyer-discipl-enforce-disab-proc/text.md) |
-| Chapter 5. Rules for Farmers and Fishermen to Purchase Equipment Through the General Services Agency | 1998-12-30 | [garr/08-gr01-005](garr/08-gr01-005/text.md) |
-| Chapter 8. Guam Registered Apprentice Program | 2026-04-07 | [garr/17gr01-008](garr/17gr01-008/text.md) |
+| Chapter 2. Initiative, Referendum and Legislative Submission | 2014-08-12 | [garr/06gr002](administrative-code/garr/06gr002/text.md) |
+| Chapter 4. Public Official Financial Disclosure | 2014-08-12 | [garr/06gr004](administrative-code/garr/06gr004/text.md) |
+| Chapter 6A - Senator Paul Bordallo Rules and Regulations for Chamorro Land Trust Commission Effective February 9, 2022 | 2022-02-09 | [garr/18gar00-6a](administrative-code/garr/18gar00-6a/text.md) |
+| Chapter 2. Insurance Continuing Education | 2022-08-01 | [garr/12gr-002](administrative-code/garr/12gr-002/text.md) |
+| Chapter 12. Tow Truck Regulations | 1999-01-01 | [garr/30gar002-12-doc](administrative-code/garr/30gar002-12-doc/text.md) |
+| Chapter 1. Conduct of Elections | 2014-08-12 | [garr/06gr001](administrative-code/garr/06gr001/text.md) |
+| Chapter 4B. Government of Guam Deferred Compensation Plan | 2018-01-01 | [garr/2-1gar04b](administrative-code/garr/2-1gar04b/text.md) |
+| Chapter 6. Fair Employment Practice | 2018-07-25 | [garr/17gr01-006](administrative-code/garr/17gr01-006/text.md) |
+| Chapter 56. Energy Efficient Products Mandate | 2020-01-18 | [garr/22gar011-56](administrative-code/garr/22gar011-56/text.md) |
+| Chapter 4. Bank Organizations | 1977-09-26 | [garr/14gar001-4](administrative-code/garr/14gar001-4/text.md) |
+| Chapter 7. Foreign Banking Corporation | 1977-11-08 | [garr/14gar001-7](administrative-code/garr/14gar001-7/text.md) |
+| Chapter 5. Prohibited Practices, Sanctions | 1979-03-20 | [garr/14gar001-5](administrative-code/garr/14gar001-5/text.md) |
+| Chapter 6. Branch Banks and International Banking Corporations | 1979-03-20 | [garr/14gar001-6](administrative-code/garr/14gar001-6/text.md) |
+| Chapter 3. Banking Practices | 1980-04-01 | [garr/14gar001-3](administrative-code/garr/14gar001-3/text.md) |
+| Chapter 2. Commissioner of Banking | 1981-01-08 | [garr/14gar001-2](administrative-code/garr/14gar001-2/text.md) |
+| Chapter 9. Guam Board of Examiners for Optometry | 1997-05-06 | [garr/25gar001-9](administrative-code/garr/25gar001-9/text.md) |
+| Interim Rules for Recording Grand Jury Proceedings (PRM08-002-1, effective July 16, 2008) | 2008-07-16 | [court/interim-20rules-20for-20recording-20grand-20jury-20proceedings-2007162008](court-rules/court/interim-20rules-20for-20recording-20grand-20jury-20proceedings-2007162008/text.md) |
+| Chapter 7. Temporary Alien Workers | 2009-07-20 | [garr/17gar007](administrative-code/garr/17gar007/text.md) |
+| Traffic Court Rules for the Superior Court of Guam (Amended by PRM20-003-02, effective April 3, 2024) | 2024-04-03 | [court/traffic-20court-20rules-2020240403](court-rules/court/traffic-20court-20rules-2020240403/text.md) |
+| Chapter 2. Customs and Quarantine | 2013-08-01 | [garr/04gar001-2](administrative-code/garr/04gar001-2/text.md) |
+| Chapter 4. Criminal Injuries Compensation Commission Rules and Regulation for the Adjudication of Victim Claims | 2025-08-18 | [garr/19gar004](administrative-code/garr/19gar004/text.md) |
+| Chapter 11. Guam Board of Medical Examiners | 2025-08-18 | [garr/25gr011](administrative-code/garr/25gr011/text.md) |
+| Chapter 3. Election Campaign Contributions and Expenditures | 2025-12-20 | [garr/06gr003](administrative-code/garr/06gr003/text.md) |
+| Chapter 13. Guam Board of Examiners for Pharmacy | 2017-05-22 | [garr/25gar013](administrative-code/garr/25gar013/text.md) |
+| Solid Waste Collection Regulations | 1986-07-31 | [garr/22gar004-21](administrative-code/garr/22gar004-21/text.md) |
+| Beverage Container Regulations | 1984-09-30 | [garr/22gar004-22](administrative-code/garr/22gar004-22/text.md) |
+| Invasive Species Inspection Fee | 2022-03-11 | [garr/08-gr04-014](administrative-code/garr/08-gr04-014/text.md) |
+| Farmers' and Fishermen's Small Loan Revolving Fund | 1990-09-09 | [garr/08gar001-3](administrative-code/garr/08gar001-3/text.md) |
+| Fishing Regulations | 1998-01-12 | [garr/09gar002-12](administrative-code/garr/09gar002-12/text.md) |
+| Chapter 15. Pesticides | 2011-10-01 | [garr/22gar003-15](administrative-code/garr/22gar003-15/text.md) |
+| Guam Rules of Civil Procedure | 2023-10-19 | [court/grcp-2020240401-control](court-rules/court/grcp-2020240401-control/text.md) |
+| Chapter 7. Guam Airport Authority | 1985-06-08 | [garr/04gar001-7](administrative-code/garr/04gar001-7/text.md) |
+| Guam Rules for Judicial Disciplinary Enforcement | 2012-12-28 | [court/grjde-20final-2020130221](court-rules/court/grjde-20final-2020130221/text.md) |
+| Guam Rules of Professional Conduct | 2019-11-08 | [court/7geth1](court-rules/court/7geth1/text.md) |
+| Chapter 13. Government of Guam Health Insurance Negotiating Team | 2013-11-27 | [garr/2-4gar13](administrative-code/garr/2-4gar13/text.md) |
+| Chapter 2. Alcoholic Beverage Control Board | 2015-06-10 | [garr/03gar002](administrative-code/garr/03gar002/text.md) |
+| Chapter 12. Compensation to Farmers for Crop Damages | 1998-08-14 | [garr/08gar002-12](administrative-code/garr/08gar002-12/text.md) |
+| Chapter 2. Guam Accountancy Administrative Rules | 2017-01-01 | [garr/25gar002](administrative-code/garr/25gar002/text.md) |
+| Chapter 5.  Solid Waste Management Guam Solid Waste Authority | 2018-07-13 | [garr/28gar005](administrative-code/garr/28gar005/text.md) |
+| Chapter 21. Trust Companies Rules and Regulations | 1999-10-19 | [garr/30gar003-021-q](administrative-code/garr/30gar003-021-q/text.md) |
+| Chapter 4. Defined Contribution Retirement System | 2020-02-14 | [garr/2-1gar04](administrative-code/garr/2-1gar04/text.md) |
+| Guam Rules for Lawyer Disciplinary Enforcement and Disability Proceedings (effective Aug. 1, 2021) | 2024-05-06 | [court/guam-rules-for-lawyer-discipl-enforce-disab-proc](court-rules/court/guam-rules-for-lawyer-discipl-enforce-disab-proc/text.md) |
+| Chapter 5. Rules for Farmers and Fishermen to Purchase Equipment Through the General Services Agency | 1998-12-30 | [garr/08-gr01-005](administrative-code/garr/08-gr01-005/text.md) |
+| Chapter 8. Guam Registered Apprentice Program | 2026-04-07 | [garr/17gr01-008](administrative-code/garr/17gr01-008/text.md) |
