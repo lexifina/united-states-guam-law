@@ -1,0 +1,533 @@
+# Public Law 36-73
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+2/7/2022 1:49 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Committee on Rules   
+by request of I Maga'hågan 
+Guåhan ,  the Governor of Guam, 
+in accordance with the Organic 
+Act of Guam.
+AN ACT TOADD A NEW ARTICLE 13.3 TO CHAPTER 1, TITLE 5, GUAM CODE ANNOTATED,
+RELATIVE TO ADOPTING THE IMPLEMENTATION PLAN FOR PAYMENTS FOR GUAM WORLD
+WAR II CLAIMS. 
+12/9/21
+11:26 a.m.
+12/9/2021 Committee on General Government 
+Operations, Appropriations, and 
+Housing
+12/21/21
+1:30 p.m.
+1/24/22
+11:49 a.m.
+Request: 12/13/21
+12/21/21
+Exhibit AD
+12/21/21
+5:25 p.m.
+As amended by the Committee 
+on General Government 
+Operations, Appropriations, and 
+Housing.
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+1/21/22
+AN ACT TOADD A NEW ARTICLE 13.3 TO CHAPTER 1, TITLE 5, GUAM CODE ANNOTATED,
+RELATIVE TO AMENDING THE IMPLEMENTATION PLAN FOR PAYMENTS FOR GUAM WORLD
+WAR II CLAIMS TO CLAIMANTS WHO FAILED TO MEET THE ONE (1) YEAR FILING DEADLINE
+UNDER U.S. PUBLIC LAW 114-328.
+1/28/22 1/28/22 2/9/22 36-73 2/3/22
+NOTES
+Received: 2/3/22
+Mess and Comm. Doc. No. 
+36GL-22-1638
+230-36 (LS)
+As amended by the 
+Committee on 
+General Government 
+Operations, Appropriations, 
+and Housing; and 
+substituted on the Floor and 
+further amended in the 
+Committee of the Whole.
+CLERKS OFFICE Page 1
+
+COMMITTEE ON RULES
+RECEIVED:
+February 3, 2022
+3:02 P.M.
+Doc. No. 36GL-22-1638.*
+
+lOURDESA.LEONGUERREROJOSHUAF.TENORIO
+GOVERNORLT.GOVERNOR
+IJFISINANIMAGA’HAGANCtJAHAN
+OFFICEOFTHEGOVERNOROFGUAM
+February3,2022
+HONORABLETHERESEM.TERLAJE
+Speaker,IMinatrentatSaisNaLiheslaturanGuâhan
+36thGuamLegislature
+GuamCongressBuilding
+163ChalanSantoPapa
+HagAtña,Guam96910
+Re:SUBSTITUTEBILLNO.230-36ILS)—AnActtoAddaNewArticle13.3toChapter
+1,Title5,GuamCodeAnnotated,RelativetoAmendingtheImplementationPlanfor
+PaymentsforGuamWorldWarIIClaimstoClaimantsWhoFailedtoMeettheOne
+(1)YearFilingDeadlineUnderU.S.Publiclaw114-328
+HafaAc/alMadameSpeaker,
+SubstituteBillNo.230-36revisestheGovernor’sImplementationPlan forpaymentof additional
+warclaimstoeligiblesurvivorsofGuam’soccupationduringWorldWarII,aswellaseligible
+descendantsofthosewelostduringthewar.ThisSubstituteBillbringstofruitionour
+administration’seffortstorecognizethesufferingourpeopleendured,andtoprovidethem
+recompense.WiththisSubstituteBill,wecanbeginagaintheprocessofaccepting,processing,
+andadjudicatingclaims,andpayingreparationstoclaimants,beginningwithourwarsurvivors.
+IhaveinstructedtheDepartmentof AdministrationandtheGuamMuseumtobegin
+operationalizingtheir respectiveresponsibilitiesundertheSubstituteBill,andwillfacilitatethe
+conveningoftheAdjudicationCommitteetaskedwithdeterminingthemeritsoftheindividual
+claims.
+AstheDepartmentofAdministrationpreparestoeffectuatetheImplementationPlan,Iwantto
+highlightlegislativeamendmentstotheappropriationslanguageinSection13.306,which
+identifiesasasourceoffunding“the GeneralFundbalanceoftherevenuescollectedinexcessof
+theadoptedFiscalYear2021revenues.”TheImplementationPlanouradministrationsubmitted
+totheLegislaturecontainedstraightforwardandunequivocallanguagethatwould have
+appropriatedfundsfromtheGeneralFundtotheDepartmentofAdministration.Butsomeinthe
+Legislatureadvocatedforthecomplicatedandflawedlanguagethatwasultimatelyadopted.
+TheLegislature’samendmentagainidentifies“excess”revenuesasasourceoffunding,which,as
+Ihavepointedoutinthepast,isirresponsiblefiscalpolicyanddemonstratesalackof
+understandingofhowgovernmentfinanceswork.Thisisnotatimetocomplicatemattersfurther
+attheexpenseofourpeople;itisatimetocometogetherandworktogethertoremedyawrong
+ourpeoplehavesufferedforgenerations.DespitetheLegislature’sinabilitytoagreeonthefund
+RICARDOJ.BORDALLO(;OvERN0R’sCOMPLEX
+513W.MarineCorpsDriveHagátna,Guam96910
+governor,guam.govI(671)472-8931
+Doc. No. 36GL-22-1638.*
+
+To:SpeakerTerlajePage2of2
+Fr:GovernorofGuam
+Date:February3.2022
+Re:SubstituteBillNo.230-36nkaP.L.36-73
+source,ouradministrationiscommittedtomakingtheselong-awaitedpayments,without
+compromisingresponsiblefiscalpolicy.
+AlongwithGovernorLeonGuerrero,itismyhopeandexpectationthattheseclaimswill be
+processedandpaidefficiently,thatourgreatestgenerationwillnothavetowaitmuchlongerto
+receivetheoverdueacknowledgmentandreparationstowhichtheyareentitled,andthatthis
+measurebringsourislandanditspeopleafinalmeasureofclosure,peaceandhealing.Ihereby
+signSubstituteBill No.230-36intolawasPublicLawNo.36-73.
+Senseremente,
+HUATENORIO
+AktoMagce‘IdlienGitahan
+Acting GovernorofGuam
+Enclosure:Sub.BillNo. 230-36(LS)nkaFL.No.6-73
+ccviaemail:HonorableLourdesA.LeonGuerrero,Maga ‘MganGutihan
+CompilerofLaws
+RICARDOJ.BORDAILOGOVERNOR’SCOMPLEX
+513W. MarineCorpsDriveHogàtna.Guam96910
+governor.guam.govI(671)472-8931
+Doc. No. 36GL-22-1638.*
+
+IMINA‘TRENTAISAISNALIHESLATURANGUI4HAN
+2022(SECOND)RegularSession
+CERTIFICATIONOFPASSAGEOFANACTTOIMAGA’HAGANGUISHAN
+ThisistocertifythatSubstituteBillNo.230-36(LS),“ANACTTOADDANEW
+ARTICLE13.3TOCHAPTER1,TITLE5,GUAMCODEANNOTATED,
+RELATIVETOAMENDINGTHEIMPLEMENTATIONPLANFOR
+PAYMENTSFORGUAMWORLDWARIICLAIMSTOCLAIMANTS
+WHOFAILEDTOMEETTHEONE(1)YEARFILINGDEADLINEUNDER
+U.S.PUBLICLAW114-328,”wasonthe28thdayofJanuary2022,dulyand
+regularlypassed.
+L4.
+t&<--
+ThereseM.TerlaJ&
+Speaker
+Attested:
+ètdaLh!ton
+LegislativeSecretary
+ThisActwasreceivedbyIMaga’háganGttdlzanthis
+________
+dayof________
+2022,at7
+ro’clockI.M.
+____
+7Po3C6Ste.-r
+AssistantStafficer
+Maga‘hâga‘sOffice
+JRIO.ACTINGGOVERNCYROFGUAM
+LourdesA.LeonGuerrero
+T-IMaga‘hdganGuáhan
+Date:
+__
+PublicLawNo.
+Doc. No. 36GL-22-1638.*
+
+IMINA‘TRENTAISAISNALIHESLATURANGUAHAN
+2021(FIRST)RegularSession
+BillNo.230-36(ES)
+AsamendedbytheCommitteeonGeneralGovernment
+Operations, Appropriations,andHousing;
+substitutedontheFloor;andfurtheramendedinthe
+CommitteeoftheWhole.
+Introducedby:CommitteeonRules
+byrequestofIMaga’hdganGuáhan,
+theGovernorofGuam,inaccordance
+withtheOrganicActofGuam
+ANACTTOADDANEWARTICLE13.3TOCHAPTER
+1,TITLES,GUAMCODEANNOTATED,RELATIVETO
+AMENDING THEIMPLEMENTATIONPLANFOR
+PAYMENTSFORGUAMWORLDWARIICLAIMSTO
+CLAIMANTS WHOFAILEDTOMEETTHEONE(1)
+YEARFILINGDEADLINEUNDERU.S.PUBLIC LAW
+114-328.
+IBEITENACTEDBYTHEPEOPLEOFGUAM:
+2Section1.TheImplementationPlanforPaymentsforGuamWorldWarII
+3ClaimsshallbeconsistentwithPublicLaw36-62,the“GuamWorldWarII
+4ReconciliationActof2021.”PaymentsauthorizedunderPublicLaw 36-62or
+5Article13.3ofChapter1,Title5,GuamCodeAnnotated,shall belimitedto
+6claimantswhofailedtofileaclaimwiththeForeignClaimsSettlementCommission
+7oftheUnitedStateson orbeforeJune20,2018underU.S.PublicLaw114-328.
+8Section2.ImplementationPlanforPaymentsforGuamWorldWarII
+9Claims.AnewArticle13.3 isherebyaddedtoChapter1,Title5,GuamCode
+10Annotatedtoread:
+1
+Doc. No. 36GL-22-1638.*
+
+1“ARTICLE13.3
+2IMPLEMENTATIONPLANFORPAYMENTS
+3FORGUAMWORLDWARIICLAIMS
+4§13.301.Definitions.
+5§13.302.PaymentsforCertifiedGuamWorldWarIIClaims.
+6§13.303.FilingPeriodforClaimsandNotice.
+7§13.304.AdjudicationandEligibility.
+8§13.305.Appeals.
+9§13.306.FundingSourceforPaymentofClaims.
+10§13.307.Office.
+11§13.308.LimitedCompensationforProvisionofRepresentational
+12Services.
+13§13.309.Affidavit.
+14§13.310.ReleaseofRelatedClaims.
+15§13.311.MemorandumofAgreement.
+16§13.312.Repository.
+17§13.313.PrivacyofClaimsInformation.
+18§13.314.ScheduleandExhibitstothe Schedule.
+19§13.301.Definitions.
+20ForpurposesofthisChapter:
+21(a)CompensableGuamdecedentmeansanindividualdeterminedbythe
+22AdjudicationCommitteepursuantto§13.304ofthisArticletohave beenaresident
+23ofGuamwhodiedasaresultoftheattackandoccupationofGuambyImperial
+24Japanesemilitaryforcesduring WorldWarII,orincidenttotheliberationofGuam
+25byUnitedStatesmilitaryforces,andwhosedeathwouldhavebeencompensable
+26undertheGuam MeritoriousClaimsActof1945(U.S.PublicLaw79-224)orU.S.
+27PublicLaw114-328ifatimelyclaimhadbeenfiledunderthetermsoftheGuam
+2
+Doc. No. 36GL-22-1638.*
+
+1MeritoriousClaimsActof1945(U.S.PublicLaw79-224)orU.S.PublicLaw114-
+2328.
+3(b)CompensableGuamvictimmeansanindividualwhoisnotdeceasedas
+4ofthedateoftheenactmentoftheGuamWorldWarIILoyaltyRecognitionAct,
+5U.S.PublicLaw114-328,andwhoisdeterminedbytheAdjudicationCommittee
+6pursuantto§13.304tohavesuffered,asaresultoftheattackandoccupationof
+7GuambyImperialJapanesemilitaryforces duringWorldWarII,orincidenttothe
+8liberationofGuambyUnitedStatesmilitaryforces,anyofthefollowing:
+9(1)rapeorseverepersonalinjury,suchaslossofalimb,
+10dismemberment,orparalysis.
+11(2)forcedlabororapersonal injurynotunderitem(1)ofthis
+12Subsection, suchasdisfigurement,scarring,orbums.
+13(3)forcedmarch,internment,orhidingtoevadeinternment.
+14(c)Personalinjurymeansadiscernibleinjury,suchasdisfigurement,
+15scarring,orburns,thatismoreseriousthanasuperficialinjury.
+16(d)Severepersonalinjurymeanslossofalimb,dismemberment,paralysis,
+17oranyinjuryofasimilartypethatiscomparableinseverity.
+18§13.302.PaymentsforCertifiedGuamWorldWarIIClaims.
+19(a)PaymentsforDeath,PersonalInjury,ForcedLabor,ForcedMarch,and
+20Internment. AftertheDirectoroftheDepartmentofAdministration(Director)
+21receivesthecertificationfromtheChairpersonoftheAdjudicationCommitteeas
+22requiredunder§13.304(f), theDirectorshallmakepayments,subjecttothe
+23availabilityofthnds,tocompensableGuamvictimsandsurvivorsofcompensable
+24Guamdecedentsasfollows:
+25(1)CompensableGuamVictim.Beforemakinganypaymentsunder
+26Subsection(a)(2)ofthisSection,theDirectorshallmakepaymentsto
+27compensableGuam victimsasfollows:
+3
+Doc. No. 36GL-22-1638.*
+
+1(A)Inthecaseofavictimwhohassufferedaninjury
+2describedin§13.301(b)(1),FifteenThousandDollars($15,000).
+3(B)InthecaseofavictimwhoisnotdescribedinSubsection
+4(a)(1)(A)ofthisSection,butwhohassufferedaninjurydescribedin§
+513.301(b)(2),TwelveThousandDollars($12,000).
+6(C)Inthecaseofavictim,whoisnotdescribedinSubsection
+7(a)(1)(A)orSubsection(a)(l)(B)ofthisSection,butwhohassuffered
+8aninjurydescribedin§13.301(b)(3),TenThousandDollars($10,000).
+9(2)SurvivorsofCompensableGuamDecedents.Inthecaseofa
+10compensableGuamdecedent,theDirectorshallpayTwenty-fiveThousand
+11Dollars($25,000)fordistributiontosurvivorsofthedecedentinaccordance
+12withSubsection(b)ofthisSection.TheDirectorshallmakepaymentsunder
+13thisSubsectiononlyafterallpaymentshavebeenmadeunderSubsection
+14(a)(l)ofthisSection.
+15(b)DistributionofSurvivorPayments.Apaymentmade under Subsection
+16(a)(2)ofthisSectiontothesurvivorsofacompensableGuamdecedentshallbe
+17distributedasfollows:
+18(1)Inthecaseofadecedentwhosespouseislivingasofthedateof
+19theenactmentoftheGuamWorldWarIILoyaltyRecognitionAct,U.S.
+20PublicLaw114-328,butwhohadnolivingchildrenasofsuchdate,the
+21paymentshallbemadetosuchspouse.
+22(2)Inthecaseofadecedentwhosespouseislivingasofthedateof
+23theenactmentoftheGuamWorldWarIILoyaltyRecognitionAct,U.S.
+24PublicLaw114-328,andwhohadone(1)ormorelivingchildrenasofsuch
+25date,fiftypercent(50%)ofthepaymentshallbemadetothespouseandfifty
+26percent(50%)shallbemadetosuch children,tobedividedamongsuch
+27childrentothegreatestextentpossibleintoequalshares.
+4
+Doc. No. 36GL-22-1638.*
+
+1(3)Inthecaseofadecedentwhosespouseisnotlivingasofthedate
+2oftheenactmentoftheGuamWorldWarIILoyaltyRecognitionAct,U.S.
+3PublicLaw114-328,andwhohad one(1)ormorelivingchildrenasofsuch
+4date,thepaymentshallbemadetosuchchildren,tobedividedamongsuch
+5childrentothegreatestextentpossibleintoequalshares.
+6(4)Inthecaseofadecedentwhosespouseisnotlivingasofthedate
+7oftheenactmentofthe GuamWorldWarIILoyaltyRecognitionAct,U.S.
+8PublicLaw114-328,andwhohadnolivingchildrenasofsuchdate,butwho:
+9(A)hadaparentwhoislivingasofsuch date,thepayment
+IUshallbemadetotheparent;or
+11(B)had two(2)parentswhoarelivingasofsuchdate,the
+12paymentshallbedividedequallybetweentheparents.
+13(5)Inthecaseofadecedentwhosespouseisnotlivingasofthedate
+14oftheenactmentoftheGuamWorldWarIILoyaltyRecognitionAct,U.S.
+15PublicLaw114-328,whohadnolivingchildrenasofsuchdate,and whohad
+16noparentswhoarelivingasofsuchdate,nopaymentshallbemade.
+17§13.303.FilingPeriod forClaimsandNotice.
+18(a)FilingPeriod.Anindividualfilingaclaimforapaymentunder§13.302
+19shallfilesuchclaimnotlater thantwelve(12)monthsafterthedateonwhich the
+20AdjudicationCommitteepublishesthenoticedescribedinSubsection(b)ofthis
+21Section.
+22(b)NoticeofFilingPeriod.Notlaterthanthirty(30)daysafierthedateof
+23theenactmentofthisAct,theAdjudicationCommitteeshallpublishanoticeofthe
+24deadlineforfilingaclaimdescribedinSubsection(a)ofthisSectioninanewspaper
+25ofgeneralcirculation,radio,televisionmediainGuamandtheGuamPublicNotice
+26website.
+27§13.304.AdjudicationandEligibility.
+5
+Doc. No. 36GL-22-1638.*
+
+1(a)TheAdjudicationCommitteeestablishedpursuanttoPublicLaw36-62
+2shalladjudicateclaimsanddeterminetheeligibilityofindividualsforpayments
+3under13.302.
+4(b)Eligibility.
+5(1)Anindividualshallnotbeeligibleforpaymentunder§13.302
+6unlesstheindividualsubmitsatimelyclaiminsuchmannerand formand
+7containinginformationasrequiredbytheAdjudicationCommittee.
+8(2)AnindividualwhofiledaclaimundertheGuamWorldWarII
+9LoyaltyRecognitionAct,U.S.PublicLaw114-328,withtheForeign Claims
+10SettlementCommissionoftheUnitedStates,onorbeforeJune20,2018,shall
+11notbeeligibletoreceivepaymentsunderPublicLaw36-62orthisAct.
+12(3)AnindividualwhoreceivedpaymentundertheGuamWorld
+13WarIILoyaltyRecognitionAct,U.S.PublicLaw114-328,shallnotbe
+14eligibletoreceivepaymentsunderPublicLaw 36-62orthis Act.
+15(c)The decisionoftheAdjudicationCommitteeoneachclaimfiledunder
+16thisActshall:
+17(1)bebymajorityvote;
+18(2)be inwriting;
+19(3)statethereasonsfortheapprovalordenialoftheclaim;and
+20(4)ifapproved,statetheamountofthepaymentawardedandthe
+21distribution,ifany,tobemadeofthe payment.
+22(d)TheAdjudicationCommitteeshalldeduct,fromapaymentmadetoa
+23compensableGuamvictimorsurvivorsofacompensableGuamdecedentunderthis
+24Section,amountspaidtosuchvictimorsurvivorsundertheGuamMeritorious
+25ClaimsActof1945(U.S.PublicLaw79-224)beforethedateoftheenactmentof
+26theGuamWorldWarIILoyaltyRecognitionAct,U.S.PublicLaw114-328.
+6
+Doc. No. 36GL-22-1638.*
+
+1(e)Nointerestshallbepaidonpaymentsmadeby theAdjudication
+2Committee under§13.302.
+3(f)Afteradecisionapprovingaclaimbecomesfinal,theChairpersonof
+4theAdjudicationCommitteemaycertifysuchdecisiontotheDirectorofthe
+5DepartmentofAdministration(Director)forauthorizationofapaymentunder§
+613.302.
+7§13.305.Appeals.
+8ObjectionsandappealsofdecisionsoftheAdjudicationCommitteeshallbe
+9filed withtheAdjudicationCommittee,whomayconsultwiththeOfficeofthe
+10AttorneyGeneral, anduponrehearing,thedecisionineachclaimshallbefinal,and
+11notsubjecttofurther reviewbyanycourtoragency.
+12§13.306.FundingSourceforPaymentofClaims.
+13(a)ClaimsapprovedbytheAdjudicationCommitteeandcertifiedbythe
+14ChairpersonshallfirstbepaidfromtheSeventy-Fifth(75tjGuamLiberationWar
+15ClaimsFund(GuamWarClaimsFund)assetforthin§13.206ofArticle13.2,
+16Chapter1,5GCA,PublicLaw36-62,andestablishedbyPublicLaw35-61.
+17(b)UponfillexpenditureofsuchfundsunderSubsection(a)ofthis
+18Section,thesumofTenMillionDollars($10,000,000)isherebyappropriatedfrom
+19the GeneralFundbalanceoftherevenuescollectedinexcessoftheadoptedFiscal
+20Year2021revenuestotheGuam WarClaimsFundforpaymentofclaimsapproved
+21bytheAdjudicationCommitteeandcertifiedbytheChairperson.IMaga’hdgan
+22GuâhanshallsubmitaFundTransferReportregardingeachtransferfromthe
+23GeneralFundtotheGuam War ClaimsFund.Section30fundsmade availablein
+24FiscalYear2023maybeusedtoreimbursetheGeneralFundtorecoupallamounts
+25authorizedbythisSubsectionasidentifiedintheFundTransferReportexecutedby
+26IMaga‘hâganGuáhan.AcopyofsuchwrittenreportshallbedeliveredtoI
+27LiheslaturanGuáhanwithinfifteen(15)daysuponexecution.ThisFundshallbe
+7
+Doc. No. 36GL-22-1638.*
+
+1exempt fromtheGovernor’stransferauthority;andanyhinds remainingshallbe
+2subjecttolegislativeappropriation.
+3(c)Fundsappropriated underthisSectionshallnotlapseandshallcontinue
+4tobeavailableuntilhillyexpended.
+5§13.307.Office.
+6TheDirectorshallserveastheAdministrativeOfficeroftheAdjudication
+7Committee.FiveHundred Thousand Dollars($500,000) maybeallocatedbythe
+8AdjudicationCommitteefromthefunding sourcesin§13.306ofthisArticlefor
+9administrativecostsorexpensesnecessarytocarryoutthemandatesofthis Article.
+10AmountsallocatedunderthisSectionshallnot lapseandcontinuetobeavailableto
+11theextentnecessarytocarryoutthemandatesofthisArticle.
+12§13.308.LimitedCompensationfor ProvisionofRepresentational
+13Services.
+14(a)Anyagreementunderwhichanindividualwhoprovided
+15representationalservicestoanindividualwhofiledaclaimforapaymentunderthis
+16Articlethatprovidesforcompensationtotheindividualwhoprovidedsuchservices
+17inanamount thatismorethanonepercent(1%)ofthetotalamountofsuchpayment
+18shall beunlawfulandvoid.
+19(b)Whoeverdemandsorreceivesanycompensationinexcessofthe
+20amountallowedunderSubsection(a)ofthisSectionshallbefinednotmorethan
+21FiveThousandDollars($5,000)orimprisonednot morethanone(1)year,orboth.
+22§13.309.Affidavit.
+23(a)Anindividualfilingaclaimpursuanttothis Actshallexecuteavalid
+24affidavitdeclaring,underpenaltyofperjury, thattheinformationprovidedinhisor
+25herapplicationandrequisiteformsistrue andcorrectandthathe or sheisaneligible
+26claimantunderthisArticle.
+8
+Doc. No. 36GL-22-1638.*
+
+1(b)TheAdjudicationCommitteeshalltreataclaimthatisaccompaniedby
+2anaffidavitofanindividualthatatteststoallofthematerialfactsrequiredfor
+3establishingtheeligibilityofsuchindividualforpaymentundersuchsectionas
+4establishingaprimafaciecaseoftheeligibilityoftheindividualforsuchpayment
+5withouttheneedforfurtherdocumentation,exceptastheAdjudicationCommittee
+6mayotherwiserequire.Suchmaterialfactsshallinclude,withrespecttoaclaimfor
+7paymentmadeunder§13.302(a)ofthisArticle,adetaileddescriptionoftheinjury
+8orothercircumstancesupporting theclaiminvolved,includingthelevelofpayment
+9sought.
+10§13.310.Release ofRelatedClaims.
+11Acceptanceofapaymentunder§13.302byanindividualforaclaimrelated
+12toacompensableGuamdecedentoracompensableGuamvictimshallbeinfull
+13satisfactionofallclaimsrelatedtosuchdecedentorvictim,respectively,arising
+14underthe GuamMeritoriousClaimsActof1945,U.S.Public Law79-224,the
+15implementingregulationsissuedbytheUnitedStatesNavypursuanttoU.S.Public
+16Law79-22,theGuamWorldWarIILoyaltyRecognitionAct,U.S.PublicLaw114-
+17328,PublicLaw36-62,orthisAct.
+18§13.311.MemorandumofAgreement.
+19TheDepartmentofAdministrationisherebyauthorizedtoenterintoa
+20MemorandumofAgreement(MOA)withtheForeignClaimsSettlement
+21CommissionortheU.S.DepartmentoftheTreasurytoverifywhetherindividuals
+22filing claimspursuanttothisActreceivedpaymentsfromtheU.S.Departmentof
+23theTreasurypursuanttothe GuamWorldWarIILoyaltyRecognitionActenacted
+24byU.S.PublicLaw114-328ortheGuam MeritoriousClaimsActof1945inorder
+25todetermineeligibilityandpaymentsforclaimsunderthis Act.
+26§13.312.Repository.
+9
+Doc. No. 36GL-22-1638.*
+
+1TheGuam Museumshallbetherepositoryofallpublic recordsandmaterials
+2pertainingtowarclaimsforGuam. TheAdjudicationCommitteeshalltransferallof
+3itspublic documentsuponcompletionofitsworktosuchrepository.
+4(a)Documentsorinformationconcerningtheidentityofwar
+5survivors,decedents, andtheir applicationforwarclaimsshallbeprotected,
+6shallremainconfidential,andnotsubjecttopublic disclosure.Anapplication
+7forwarclaimsshallinclude,butnotbelimitedto,anyStatementofClaim,
+8material(s),document(s),form(s),photograph(s), recording(s),written
+9testimony(s),andinformationsubmittedrelatingtoor insupportofaclaim.
+10Confidentialityunderthis SectionmaybewaivedbythecompensableGuam
+11victimorspouseofacompensableGuamdecedent.
+12InthecaseofacompensableGuamdecedentwhosespouseisnotliving
+13asofthedateofenactmentofthisAct,andwhohad one(1)ormoreliving
+14children,suchchildorchildren maywaiveconfidentialitybyunanimousvote
+15underthisSection.
+16§13.313.PrivacyofClaimsInformation.
+17(a)InformationprovidedbytheUnitedStatesgovernmenttothe
+18GovernmentofGuamconcerningtheidentityofwarsurvivors,decedents,andtheir
+19applicationforwarclaimsshallbeprotectedandshallnotbepartofthepublic
+20record.Anapplicationforwarclaimsshallinclude,butnotbelimitedto,any
+21StatementofClaim,material(s), document(s),form(s),photograph(s),recording(s),
+22writtentestimony(s),andinformationsubmittedrelatingtoorinsupportofaclaim.
+23(b)Informationconcerningtheidentityofwar survivors,decedentsand
+24theirapplicationforwarclaimsshallbeprotectedand shall notbepartofthepublic
+25recordunlesswaivedbythecompensableGuamvictimorspouseofacompensable
+26Guamdecedent.Anapplicationforwar claimsshallinclude, butnotbe limitedto,
+27anyStatementofClaim,material(s), document(s),form(s),photograph(s),
+10
+Doc. No. 36GL-22-1638.*
+
+1recording(s),writtentestimony(s),andinformationsubmittedrelatingtoorin
+2supportofaclaim.InthecaseofacompensableGuamdecedentwhosespouseis
+3notlivingasofthedateofenactmentofthis Act, andwhohadone(1)ormoreliving
+4children,suchchildorchildren may electtowaiveconfidentialitybyunanimous
+5voteunderthis Section.
+6(c)TheAdjudicationCommitteeisauthorizedtocollecttheinformation
+7requestedinExhibitA,StatementofClaimform;ExhibitB,Beneficiary
+8Designationform;andExhibitD,ElectronicFundTransferformorinformation
+9requestedatanyothertimeregardingaclaim,underU.S.PublicLaw114-328,
+10PublicLaw36-62,orArticle13.3ofChapter1,Title5,GuamCodeAnnotated.The
+11informationcollectedshallbeusedtoenabletheCommitteetocarryoutitsstatutory
+12responsibilitytodeterminethevalidityandamountoftheclaimssubmittedtoit
+13underPublicLaw36-62orArticle13.3ofChapter1,TitleS,GuamCodeAnnotated.
+14Furnishingtherequested informationtotheCommitteeisvoluntary;however,
+15failuretoprovidesuchinformationmay resultineitheradelayinadjudicationor
+16denialoftheclaim.Information collectedmaybedisclosedonly:
+17(1)totheDepartmentofAdministrationDivisionofAccountingin
+18connectionwith thepaymentofclaims;
+19(2)tocontractors,grantees,experts,consultants, students,andothers
+20performingorworkingonacontract,service,grant,cooperativeagreement,
+21orotherassignmentfortheGovernmentofGuam,whennecessaryto
+22accomplishanagencythnctionrelatedtotheirsystemofrecords;
+23(3)toaMemberoftheLegislatureorstaffactingupontheMember’s
+24behalfwhentheMemberisrequestinginformationonbehalfofthe individual
+25whoisthesubjectoftheinformationrequested;
+26(4)wherearecord,eitheraloneorinconjunctionwithother
+27information,indicatesaviolationorpotentialviolationoflawthatiscriminal,
+11
+Doc. No. 36GL-22-1638.*
+
+1civil,orregulatoryinnature,therelevantrecords maybereferredtothe
+2appropriatefederal,state,local,territorial,tribal,orforeignlawenforcement
+3authorityorotherappropriateentitychargedwiththeresponsibilityfor
+4investigatingorprosecutingsuchviolationorchargedwithenforcingor
+5implementingsuchlaw;
+6(5)inanappropriateproceedingbeforetheCommittee,orbeforea
+7court,grandjury,oradministrativeoradjudicativebody,whentheCommittee
+8determinesthattherecordsarearguablyrelevanttotheproceeding;orinan
+9appropriateproceedingbeforeanadministrativeoradjudicativebodywhen
+10theadjudicatordeterminestherecordstoberelevanttotheproceeding;or
+11(6)totheOfficeofPublicAccountabilityforauditingpurposes.
+12(d)AllagentsimplementingthisChaptershallundergodisclosureand
+13confidentialitytrainingandshallbeincompliancewithGuamlaw.
+14§13.314.ScheduleandExhibitstotheSchedule.
+15(a)ILiheslaturanGuâhanherebyadoptstheattachedscheduleand
+16exhibitsthereto,labeledExhibitA,ExhibitB,ExhibitC,andExhibitD,subjectto
+17theprovisionofthisAct.Anyprovisionorrequirementcontainedinsuchschedule
+18orexhibitsinconsistentwiththisActshallbenullandvoid.
+19(b)Suchadoptedscheduleandexhibitstheretoshallbeamendedbythe
+20AdjudicationCommitteepriortothepublicationofthenoticeofthedeadlinefor
+21filingaclaimtoconformwiththerequirementsunderthisAct,notwithstandingthe
+22AdministrativeAdjudicationLaw.
+23(c)TheNoticeofDisclosurecontainedinExhibitA,“StatementofClaim”
+24 shallcontainthefollowinglanguage:TheinformationprovidedinthisStatementof
+25Claimandinanyattachments,and anymaterialandinformationsubmittedrelating
+26toorinsupportoftheclaim,willbeprotectedandkeptconfidential,exceptwhen
+27publicdisclosureofsuchinformationisauthorizedunderPublicLaw36-62,Public
+12
+Doc. No. 36GL-22-1638.*
+
+1Law35-61,Article13.3ofChapter1,Title5,GuamCodeAnnotated,or federallaw.
+2Anydecision issuedbytheAdjudication CommitteeinrelationtothisStatementof
+3Claimmay bemadepubliclyavailableafterredactingallinformation exemptedfrom
+4public disclosurebyPublicLaw36-62,PublicLaw 35-61,Article13.3ofChapter
+51,TitleS,GuamCodeAnnotated,orfederallaw.”
+6Section3.Severability.Ifanyprovisionofthis Actoritsapplicationtoany
+7personorcircumstanceisfoundtobeinvalidorcontrarytolaw, suchinvalidityshall
+8not affect otherprovisionsorapplicationsofthisAct that canbegiveneffectwithout
+9the invalidprovisionorapplication,andtothisendtheprovisionsofthisActare
+10severable.
+13
+Doc. No. 36GL-22-1638.*
