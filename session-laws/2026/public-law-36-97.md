@@ -1,0 +1,57 @@
+# Public Law 36-97
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+5/16/2022 5:04 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Frank Blas Jr.
+Telo T. Taitague
+Telena Cruz Nelson
+Sabina Flores Perez
+Tina Rose Muña Barnes
+Christopher M. Dueñas
+V. Anthony Ada
+Joanne Brown
+Joe S. San Agustin
+James C. Moylan
+AN ACT TOAMEND SECTION 26203 (c) OF ARTICLE 2, CHAPTER 26, TITLE 11, GUAM CODE
+ANNOTATED, RELATIVE TO INCLUDING HOMEOWNER’S ASSOCIATIONS AS A PART OF THE
+AUTHORIZED CORPORATIONS, ASSOCIATIONS, OR SOCIETIES EXEMPTED FROM BUSINESS
+PRIVILEGE TAXES.
+2/21/22
+8:41 a.m.
+2/24/22 Committee on General Government 
+Operations, Appropriations, and 
+Housing
+4/7/22
+9:00 a.m.
+4/13/22
+11:55 a.m.
+As amended by the Committee on 
+General Government Operations, 
+Appropriations, 
+and Housing. 
+Request: 2/24/22
+3/2/22
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+4/22/22
+AN ACT TOADD A NEW § 26203(k)(39) TO ARTICLE 2 OF CHAPTER 26, TITLE 11, GUAM CODE
+ANNOTATED, RELATIVE TO EXEMPTING HOMEOWNER ASSOCIATION MEMBERSHIP DUESAND
+COMMON AREA FEES FROM THE BUSINESS PRIVILEGE TAX.
+4/29/22 5/2/22 5/13/22 36- 97 5/13/22
+NOTES
+Received: 5/13/22
+Mess and Comm. Doc. No. 
+36GL-22-2028
+258-36 (LS)
+As amended by the 
+Committee on General 
+Government Operations, 
+Appropriations, and 
+Housing; and substituted 
+and further amended on the 
+Floor.
+CLERKS OFFICE Page 1
