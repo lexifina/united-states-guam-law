@@ -1,0 +1,13 @@
+# Public Law 36-81
+
+COMMITTEE ON RULES
+RECEIVED:
+March 10, 2022
+5:13 P.M. 
+Doc. No. 36GL-21-1738.*
+
+Doc. No. 36GL-21-1738.*
+
+Doc. No. 36GL-21-1738.*
+
+Doc. No. 36GL-21-1738.*
