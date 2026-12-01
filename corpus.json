@@ -1,14 +1,14 @@
 {
   "corpus": "us/guam/acts",
   "parent": "us/federal/usc",
-  "name": "Guam Code Annotated (the laws of Guam, as compiled by the Office of the Compiler of Laws)",
-  "label": "Guam",
+  "name": "Guam law: the code, session laws, the administrative code, court rules and executive orders",
+  "label": "Guam law",
   "language": "en",
   "history": "current-only",
-  "history_from": "2006-06-30",
-  "record_to": "2026-11-11",
-  "checked_on": "2026-10-28",
-  "record_note": "The Compiler of Laws publishes only the current text of each chapter of the Guam Code Annotated and keeps no earlier versions, so each chapter has one version here: the text as compiled on the day stamped on its pages. The index says \"Updated through P.L. 38-143 (Oct. 13, 2026)\". There is no line-by-line history before that. The SOURCE notes naming each public law are kept as text and listed in data/amendments.csv. Four Title 3 chapters (5, 8, 12, 16) have the source compilation date 2013-07-31, corrected append-only. The cover seal in the Rules of Evidence is unrepresented. An inline image in 9 GCA section 67.801(c)(9) is also unrepresented and its meaning remains unresolved; this chapter is not certified image-complete.",
+  "history_from": "1967-12-14",
+  "record_to": "2026-12-01",
+  "checked_on": "2026-12-01",
+  "record_note": "The Compiler of Laws publishes only the current text of each chapter of the Guam Code Annotated and keeps no earlier versions, so each chapter has one version here: the text as compiled on the day stamped on its pages. The index says \"Updated through P.L. 38-143 (Oct. 13, 2026)\". There is no line-by-line history before that. The SOURCE notes naming each public law are kept as text and listed in data/amendments.csv. Four Title 3 chapters (5, 8, 12, 16) have the source compilation date 2013-07-31, corrected append-only. The cover seal in the Rules of Evidence is unrepresented. An inline image in 9 GCA section 67.801(c)(9) is also unrepresented and its meaning remains unresolved; this chapter is not certified image-complete. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-guam-regulations-law, lexifina/united-states-guam-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-guam-law-pre-2026-12.",
   "built": "2026-10-29",
   "baseline_trailer": "Consolidated",
   "in_force_trailer": "In-force",
@@ -47,5 +47,8 @@
     "note": "files are <title folder>/<chapter folder>/<section>.md; section numbers are unique within a title (1 GCA § 1607 is title-01/chapter-016/1607.md). The Rules of Evidence are rule-<n>.md."
   },
   "has_future_branch": false,
-  "tool": "tools/in_force_on.py"
+  "tool": "tools/in_force_on.py",
+  "path": "united-states/guam/acts",
+  "code": "US-GU",
+  "coverage": "1,863 dated versions of 19,723 files from 1967-12-14 to 2026-12-01: code 18,663 files; session laws 751 files, 2018-2026; administrative code 275 files; court rules 18 files; executive orders 16 files"
 }
