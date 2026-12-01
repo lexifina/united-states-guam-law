@@ -1,0 +1,56 @@
+# Public Law 35-74
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+3/17/2020 11:09 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Tina Rose Muña Barnes
+Joe S. San Agustin
+AN ACT TO AMEND § 32103(s) OF ARTICLE 1 AND § 32201 (c) (21) (C)
+OF ARTICLE 2, BOTH OF CHAPTER 32 OF TITLE 5, GUAM CODE
+ANNOTATED, RELATIVE TO PREVENTING PRICE GOUGING DURING A
+STATE OF EMERGENCY OR EPIDEMIC.
+9/20/19
+4:34 p.m.
+10/9/19 Committee on Health, 
+Tourism, Historic 
+Preservation, Land, and 
+Justice
+2/12/20
+5:35 p.m.
+2/26/20
+10:39 a.m.
+As amended by the Committee 
+on Health, Tourism, Historic 
+Preservation, Land, and Justice
+Waiver: 10/14/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+3/3/20
+AN ACT TO AMEND § 32103(s) OF ARTICLE 1 AND § 32201(c)(21)(C) OF
+ARTICLE 2, CHAPTER 32, TITLE 5, GUAM CODE ANNOTATED, RELATIVE
+TO PREVENTING PRICE GOUGING DURING A STATE OF EMERGENCY. 3/11/20 3/11/20 3/23/20 35‐74 3/16/20
+NOTES
+Received: 3/17/20
+Mess and Comm. Doc. No.
+ 35GL‐20‐1665.
+208‐35 (COR)
+As amended by the 
+Committee on
+Health, Tourism, Historic 
+Preservation,
+Land and Justice; and 
+further amended 
+on the Floor
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-20-1665.*
+
+Doc. No. 35GL-20-1665.*
+
+Doc. No. 35GL-20-1665.*
