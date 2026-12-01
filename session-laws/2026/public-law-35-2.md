@@ -1,0 +1,59 @@
+# Public Law 35-2
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+3/12/2019 10:06 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Tina Rose Muña Barnes AN ACT TO ADD § 4302(f)(1) OF CHAPTER 4, TITLE 4, GUAM CODE
+ANNOTATED, RELATIVE TO REQUIRING THAT ALL PRIVATE HOSPITALS
+BE COVERED UNDER THE GOVERNMENT OF GUAM HEALTH
+INSURANCE CONTRACT.
+1/25/19
+4:42 p.m.
+2/1/19 Committee on Public 
+Accountability, Human 
+Resources, and the Guam 
+Buildup
+2/11/19
+2:30 p.m.
+2/15/19
+3:19 p.m.
+As amended by the Committee 
+on Public Accountability, Human 
+Resources, and the Guam Buildup
+ Request: 2/4/19
+Fiscal Note: 2/8/19
+Fiscal Note: 2/25/19
+As Amended
+Fiscal Note: 2/26/19 
+Revised
+Supplemental Document to the 
+Committee Report
+2/20/19
+5:11 p.m. 
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO. DATE SIGNED
+2/25/19
+AN ACT TO ADD A NEW § 4302(c)(12) TO ARTICLE 3 OF CHAPTER 4,
+TITLE 4, GUAM CODE ANNOTATED, RELATIVE TO REQUIRING
+CONSIDERATION OF ONLY THOSE COMPANIES OR ENTITIES PROVIDING
+HEALTH INSURANCE TO THE GOVERNMENT OF GUAM WHOSE IN‐
+NETWORK COVERAGE INCLUDES ALL PUBLIC AND PRIVATE HOSPITALS
+OPERATING IN GUAM.
+2/27/19 2/27/195:57 p.m. 3/11/19 35‐2 3/7/19
+30‐35 (COR)
+As amended by the 
+Committee on Public 
+Accountability,
+Human Resources and the 
+Guam Buildup; 
+and further amended on 
+the Floor.
+NOTES
+Received: 3/7/19
+Mess and Comm. Doc. No.
+ 35GL‐19‐0211.
+CLERKS OFFICE Page 1
