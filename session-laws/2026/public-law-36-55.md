@@ -1,0 +1,78 @@
+# Public Law 36-55
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+10/1/2021 5:14 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+ Joe S. San AgusƟn
+Amanda L. Shelton
+Telena Cruz Nelson
+Tina Rose Muña Barnes
+Clynton E. Ridgell
+Jose ‘Pedo’ Terlaje
+V. Anthony Ada
+Frank Blas, Jr.
+James C. Moylan
+Christopher M. Dueñas
+Therese M. Terlaje
+Joanne Brown
+Telo T. Taitague
+AN ACT TO AUTHORIZE THE MILITARY ORDER OF THE PURPLE HEART, GUAM CHAPTER 1315,
+TO USE A PORTION OF THE SKINNER PLAZA TO ESTABLISH THE GUAM PACIFIC ISLAND GOLD
+STAR FAMILIES MONUMENT HONORING GUAM’S GOLD STAR SERVICE FAMILIES WHOSE SON
+OR DAUGHTER MADE THE ULTIMATE SACRIFICE IN SERVICE OF OUR ISLAND AND COUNTRY.
+9/1/21
+8:17 a.m.
+9/3/21 Committee on Public Safety, 
+Emergency Response, Military and 
+Veteran Affairs, Mayors Council, and 
+Public Transit
+9/14/21
+10:00 a.m.
+9/23/21
+5:29 p.m.
+As amended by the Committee on 
+Public Safety, Emergency Response, 
+Military and Veteran Affairs,  
+Mayors Council, and Public Transit.
+Request: 9/7/21
+Waiver: 9/9/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+9/24/21
+AN ACT TOADD A NEW § 79606 TO ARTICLE 6 OF CHAPTER 79, TITLE 21, GUAM CODE
+ANNOTATED, RELATIVE TO AUTHORIZING THE MILITARY ORDER OF THE PURPLE HEART,
+GUAM CHAPTER 1315, TO USE A PORTION OF THE SKINNER PLAZA TO ESTABLISH THE GUAM
+PACIFIC ISLAND GOLD STAR FAMILIES MONUMENT HONORING GUAM’S GOLD STAR SERVICE
+FAMILIES WHOSE SONS OR DAUGHTERS MADE THE ULTIMATE SACRIFICE IN SERVICE OFOUR
+ISLAND AND COUNTRY.
+9/29/21 9/30/21 10/11/21 36-55 9/30/21
+NOTES
+Received: 10/1/21
+Mess and Comm. Doc. No. 
+36GL-21-1100
+184-36 (COR)
+As amended by the 
+Committee on Public Safety, 
+Emergency Response, 
+Military and Veteran Affairs,
+Mayors Council, and Public 
+Transit; and further 
+amended on the Floor.
+CLERKS OFFICE Page 1
+
+COMMITTEE ON RULES 
+RECEIVED:
+October 1, 2021
+2:50 P.M. 
+Doc. No. 36GL-21-1100.*
+
+Doc. No. 36GL-21-1100.*
+
+Doc. No. 36GL-21-1100.*
+
+Doc. No. 36GL-21-1100.*
+
+Doc. No. 36GL-21-1100.*
