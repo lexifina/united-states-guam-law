@@ -1,0 +1,60 @@
+# Public Law 35-38
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+10/15/2019 4:30 PM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Joe S. San Agustin
+Régine Biscoe Lee
+Jose “Pedo” Terlaje
+Clynton E. Ridgell
+Kelly Marsh (Taitano), PhD
+Telena Cruz Nelson
+Tina Rose Muña Barnes
+Sabina Flores Perez
+Therese M. Terlaje
+Amanda L. Shelton
+AN ACT TOAMEND § 3105 OF ARTICLE 1, CHAPTER 3, TITLE 22,
+GUAM CODE ANNOTATED, RELATIVE TO RESPONSIBLY RAISING
+THE MINIMUM WAGE.
+5/13/19
+3:30 p.m.
+5/30/19 Committee on Federal and 
+Foreign Affairs, 
+Telecommunications, 
+Technology, and Labor
+6/28/19
+2:00 p.m.
+6:00 p.m.
+9/5/19
+2:03 p.m.
+Request: 5/30/19
+6/26/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+9/30/19
+AN ACT TOAMEND § 3105 OF ARTICLE 1, CHAPTER 3, TITLE 22,
+GUAM CODE ANNOTATED, RELATIVE TO RESPONSIBLY RAISING
+THE MINIMUM WAGE.
+10/4/19 10/7/19 10/18/19 35-38 10/14/19
+NOTES
+Received: 10/14/19
+Mess and Comm. Doc. No.
+ 35GL-19-1110.
+136-35 (COR)
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-19-1110.
+
+Doc. No. 35GL-19-1110.
+
+Doc. No. 35GL-19-1110.
+
+Doc. No. 35GL-19-1110.
+
+Doc. No. 35GL-19-1110.
