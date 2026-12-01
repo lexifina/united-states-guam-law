@@ -1,0 +1,403 @@
+# Public Law 35-99
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+9/16/2020 3:07 PM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Committee on Rules 
+By request of I Maga'hågan 
+Guåhan , the Governor of Guam, 
+in accordance with the Organic 
+Act of Guam.
+AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF THE
+EXECUTIVE BRANCH OF THE GOVERNMENT OF GUAM FOR FISCAL YEAR 
+ENDING SEPTEMBER 30, 2021, MAKING OTHER APPROPRIATIONS, AND
+ESTABLISHING MISCELLANEOUS AND ADMINISTRATIVE PROVISIONS.
+2/4/20
+11:42 a.m.
+2/4/20 Committee on General 
+Government Operations, 
+Appropriations, and Housing
+Request: 2/4/20
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE VETOED
+8/10/20
+AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF
+THE EXECUTIVE, LEGISLATIVE, AND JUDICIAL BRANCHES OF THE
+GOVERNMENT OF GUAM FOR FISCAL YEAR ENDING SEPTEMBER
+30, 2021, MAKING OTHER APPROPRIATIONS, AND
+ESTABLISHING MISCELLANEOUS AND ADMINISTRATIVE
+PROVISIONS.
+8/31/20 8/31/20 9/11/20 9/11/20
+SESSION DATE TITLE DATE OVERRIDDEN TRANSMITTED  PUBLIC LAW NO. 
+9/15/20
+Emergency Session
+AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF
+THE EXECUTIVE, LEGISLATIVE, AND JUDICIAL BRANCHES OF THE
+GOVERNMENT OF GUAM FOR FISCAL YEAR ENDING SEPTEMBER
+30, 2021, MAKING OTHER APPROPRIATIONS, AND
+ESTABLISHING MISCELLANEOUS AND ADMINISTRATIVE
+PROVISIONS.
+9/15/20 9/15/20 35‐99
+NOTES
+Received: 9/11/20
+Mess and Comm. Doc. No.
+ 35GL‐20‐2204.
+282‐35 (LS)
+As substituted; and 
+amended by the 
+Committee on General 
+Government Operations, 
+Appropriations, and 
+Housing; and further 
+amended in the 
+Committee of the Whole NOTES
+Received: 9/16/20
+Mess and Comm. Doc. No.
+ 35GL‐20‐2212.
+CLERKS OFFICE Page 1
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
+
+Doc. No. 35GL-20-2212.*
