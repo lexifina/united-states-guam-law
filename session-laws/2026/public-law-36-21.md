@@ -1,0 +1,92 @@
+# Public Law 36-21
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+5/14/2021 10:39 AM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Therese M. Terlaje
+Telena Cruz Nelson
+Sabina Flores Perez
+Christopher M. Dueñas
+Frank Blas Jr.
+Tina Rose Muña Barnes
+AN ACT RELATIVE TO THE AUTHORIZATION FOR THE USE OF REAL
+PROPERTY WITHIN THE ADMINISTRATIVE JURISDICTION OF THE GUAM
+WATERWORKS AUTHORITY FOR THE CONSTRUCTION AND MAINTENANCE
+OF SOCCER FIELDS AND RELATED FACILITIES.
+2/1/21
+4:42 p.m.
+2/3/21 Committee on Health, Land, 
+Justice, and Culture
+3/11/21
+9:00 a.m.
+4/15/21
+12:40 p.m.
+As amended by the Committee 
+on Health,
+Land, Justice and Culture
+Request: 2/3/21
+2/23/21
+4/28/21
+   8:00 a.m.
+Supplement Document to the 
+Committee Report on Bill No. 51-
+36 (COR). As amended by the 
+Committee.
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+4/23/21
+AN ACT RELATIVE TO THE AUTHORIZATION FOR THE USE OF REAL
+PROPERTY UNDER THE ADMINISTRATIVE JURISDICTION OF THE GUAM
+WATERWORKS AUTHORITY FOR THE CONSTRUCTION AND MAINTENANCE
+OF SOCCER FIELDS AND RELATED FACILITIES.
+4/30/21 4/30/21 5/12/21 36-21 5/12/21
+51-36 (COR)
+As amended by the 
+Committee on Health, 
+Land, Justice, and Culture 
+and further amended on 
+the Floor
+NOTES
+Received: 5/12/21
+Mess and Comm. Doc. No.
+ 36GL-21-0571
+CLERKS OFFICE Page 1
+
+COMMITTEE ON RULES 
+RECEIVED:
+May 13, 2021
+10:49 A.M.
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
+
+Doc. No. 36GL-21-0571.*
