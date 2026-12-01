@@ -1,0 +1,81 @@
+# Public Law 36-119
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+11/10/2022 11:13 AM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Frank Blas Jr.
+Joe S. San Agustin
+Therese M. Terlaje
+Joanne Brown
+Telo T. Taitague
+Tina Rose Muna Barnes
+Sabina Flores Perez
+Clynton E. Ridgell
+Mary Camacho Torres
+AN ACT TOADD A NEW CHAPTER 25 TO TITLE 1, GUAM CODE ANNOTATED, RELATIVE TO
+ESTABLISHING A GUAM CRIMINAL LAW AND PROCEDURE REVIEW COMMISSION FOR THE
+PURPOSE OF UPDATING TITLE 8 AND TITLE 9 OF THE GUAM CODE ANNOTATED.
+6/3/22
+2:35 p.m.
+6/6/22 Committee on General Government 
+Operations, Appropriations, and 
+Housing
+7/11/22
+1:30 p.m.
+9/27/22
+2:24 p.m.
+As amended by the Committee on 
+General 
+Government Operations, 
+Appropriations, and Housing.
+Request: 6/9/22
+6/15/22
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+10/21/22
+AN ACT TOADD A NEW CHAPTER 25 TO TITLE 1, GUAM CODE ANNOTATED, RELATIVE TO
+ESTABLISHING A GUAM CRIMINAL LAW AND PROCEDURE REVIEW COMMISSION FOR THE
+PURPOSE OF UPDATING TITLE 8 AND TITLE 9 OF THE GUAM CODE ANNOTATED. 10/28/22 10/28/22 11/9/22 36-119 11/9/22
+311-36 (COR) 
+As amended by the 
+Committee on General 
+Government Operations, 
+Appropriations, and 
+Housing;
+and further amended in 
+the Committee of the 
+Whole.
+NOTES
+Received: 11/10/22
+Mess and Comm. Doc. No. 
+36GL-22-2796
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
+
+Doc. No. 36GL-22-2796.
