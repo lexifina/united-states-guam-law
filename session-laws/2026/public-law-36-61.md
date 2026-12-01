@@ -1,0 +1,88 @@
+# Public Law 36-61
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+10/19/2021 2:28 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Sabina Flores Perez
+Tina Rose Muña Barnes
+Joanne Brown
+Jose “Pedo” Terlaje
+James C. Moylan
+Telo T. Taitague
+V. Anthony Ada
+AN ACT TOAMEND §§ 51202, 51204, 51205, AND 51207, ALL OF CHAPTER 51, TITLE 10,
+GUAM CODE ANNOTATED; AND TOAMEND § 40115(c) OF CHAPTER 40, TITLE 5, GUAM
+CODE ANNOTATED; AND TOAMEND § 77114.3 OF CHAPTER 77, TITLE 21, GUAM CODE
+ANNOTATED, RELATIVE TO ENHANCING AGENCY CAPACITY TO ADDRESS ILLEGAL DUMPING.
+4/13/21
+10:33 a.m.
+4/15/21 Committee on Environment, 
+Revenue and Taxation, Labor, 
+Procurement, and Statistics, 
+Research, and Planning
+5/6/21
+9:00 a.m.
+8/30/21
+8:00 a.m.
+As amended by the Committee on 
+Environment,
+Revenue and Taxation, Labor, 
+Procurement, and 
+Research, Statistics, and Planning
+Request: 4/16/21
+4/22/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+9/24/21
+AN ACT TOAMEND §§ 51202, 51204, 51205, AND 51207 OF ARTICLE 2, CHAPTER 51, TITLE
+10, GUAM CODE ANNOTATED; TOAMEND § 40115(c) OF ARTICLE 1, CHAPTER 40, TITLE 5,
+GUAM CODE ANNOTATED; AND TOAMEND § 77114.3 OF ARTICLE 1, CHAPTER 77, TITLE 21,
+GUAM CODE ANNOTATED, RELATIVE TO ENHANCING AGENCY CAPACITY TO ADDRESS
+ILLEGAL DUMPING.
+10/4/21 10/6/21 10/18/21 36-61 10/18/21
+NOTES
+Received: 10/19/21
+Mess and Comm. Doc. No. 
+36GL-21-1210
+116-36 (COR)
+As amended by the 
+Committee on Environment, 
+Revenue and Taxation, 
+Labor, Procurement, and  
+Research, Statistics, and 
+Planning; and further 
+amended on the Floor
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-21-1210.*
+
+COMMITTEE ON RULES
+RECEIVED:
+October 19, 2021
+8:00 A.M. 
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
+
+Doc. No. 36GL-21-1210.*
