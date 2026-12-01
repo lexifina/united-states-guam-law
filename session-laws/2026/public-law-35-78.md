@@ -1,0 +1,76 @@
+# Public Law 35-78
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+3/20/2020 9:43 PM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Sabina Flores Perez
+Clynton E. Ridgell
+Tina Rose Muña Barnes
+AN ACT TO ADD NEW §§ 63101(dd) AND 63116.3, AND AMEND §§
+63129 AND 63128, ALL OF ARTICLE 1, CHAPTER 63, TITLE 5, GUAM
+CODE ANNOTATED, RELATIVE TO THE PROHIBITION OF FISHING WITH
+THE USE OF A SELF‐CONTAINED UNDERWATER BREATHING
+APPARATUS (SCUBA) AND SIMILAR DEVICES IN THE WATERS OF GUAM
+OR IN ANY VESSEL IN THE WATERS OF GUAM.
+2/22/19
+1:32 p.m.
+3/7/19 Committee on Economic 
+Development, Agriculture, 
+Maritime Transportation, 
+Power and Energy Utilities, 
+and Emergency Response
+11/13/19
+3:00 p.m.
+2/19/20
+8:03 a.m.
+As substituted by the Committee 
+on Economic Development, 
+Agriculture, Maritime 
+Transportation, Power and 
+Energy Utilities, and Emergency 
+Response
+Request: 3/7/19
+3/11/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+3/3/20
+AN ACT TO ADD NEW §§ 63101(dd) AND 63116.3, AND AMEND §§
+63128 AND 63129, ALL OF ARTICLE 1, CHAPTER 63, TITLE 5, GUAM
+CODE ANNOTATED, RELATIVE TO THE PROHIBITION OF FISHING WITH
+THE USE OF A SELF‐CONTAINED UNDERWATER BREATHING
+APPARATUS (SCUBA) AND SIMILAR DEVICES IN THE WATERS OF GUAM
+OR IN ANY VESSEL IN THE WATERS OF GUAM.
+3/11/20 3/11/20 3/23/20 35‐78 3/20/20
+NOTES
+Received: 3/20/20
+Mess and Comm. Doc. No.
+ 35GL‐20‐1671.
+53‐35 (COR)
+As substituted by the 
+Committee on Economic 
+Development, Agriculture, 
+Maritime Transportation, 
+Power and Energy Utilities, 
+and Emergency Response; 
+and amended on the Floor
+CLERKS OFFICE Page 1
+
+Doc. No. 35GL-20-1671.*
+
+Doc. No. 35GL-20-1671.*
+
+Doc. No. 35GL-20-1671.*
+
+Doc. No. 35GL-20-1671.*
+
+Doc. No. 35GL-20-1671.*
+
+Doc. No. 35GL-20-1671.*
+
+Doc. No. 35GL-20-1671.*
+
+Doc. No. 35GL-20-1671.*
