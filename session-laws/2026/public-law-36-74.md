@@ -1,0 +1,689 @@
+# Public Law 36-74
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+2/7/2022 1:50 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Tina Rose Muña Barnes
+James C. Moylan
+AN ACT TOAMEND §5101, §5104, §5107, §5109, §5112, §5114, §5118 AND §5120 TO REPEAL 
+§5103 AND §5105, AND TOADD §5119, and ALL TO CHAPTER 5 OF TITLE 16, GUAM CODE
+ANNOTATED, RELATIVE TO THE SIZE, WEIGHT, AND LOAD LIMITATIONS, AND RESTRICTIONS
+OF CERTAIN VEHICLES.
+3/15/21
+1:52 p.m.
+3/19/21 Committee on Education, Self-
+Determination and Historic 
+Preservation, Infrastructure, Border 
+Safety, Federal and Foreign Affairs, and 
+Maritime Transportation
+5/18/21
+11:00 a.m.
+7/8/21
+10:03 a.m.
+Request: 3/22/21
+4/12/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+1/21/22
+AN ACT TOAMEND §§ 5101, 5104, 5107, 5109(b)(1)(F), 5109(b)(2), 5109(c), 5112, 5114(c),
+5114(e), 5114(f), AND 5118; TOREPEAL AND REENACT § 5114(h); TOREPEAL §§ 5103 AND
+5105; AND TOADD NEW §§ 5119 AND 5120, ALL OF CHAPTER 5, TITLE 16, GUAM CODE
+ANNOTATED, RELATIVE TO THE SIZE, WEIGHT, AND LOAD LIMITATIONS, AND RESTRICTIONS
+OF CERTAIN VEHICLES.
+1/28/22 1/28/22 2/9/22 36-74 2/3/22
+NOTES
+Received: 2/3/22
+Mess and Comm. Doc. No. 
+36GL-22-1639
+83-36 (COR)
+As substituted on the Floor; 
+and amended in the 
+Committee of the Whole.
+CLERKS OFFICE Page 1
+
+COMMITTEE ON RULES
+RECEIVED:
+February 3, 2022
+3:02 P.M.
+Doc. No. 36GL-22-1639.*
+
+LOURDESA.LEONGUERREROJOSHUAETENORTO
+GOVERNORIT.GOVERNOR
+UFJSINANIMACA’HAGANGUAHAN
+OFFICEOFTHEGOVERNOROFGUAM
+February3,2022
+HONORABLETHERESEM.TERLAJE
+Speaker
+IMimi‘IrentaiSaisNaLiheslaturanGuâhan
+36thGuamLegislature
+GuamCongressBuilding
+163ChalanSantoPapa
+HagAtha,Guam96910
+Re:SUBSTITUTEBILLNO.83.36(COR)—AnActtoAmend§5101,5104,5107,
+5109(b)(1)(F),5109(b)(2),5109(c),5112,5114(c),5114(e),5114(f),and5118;toRepeal
+andReenact§5114(h);toRepeal§5103and5105;andtoAddNew§5119and5120,
+AllofChapter5,Title16,GuamCodeAnnotated,RelativetotheSize,Weight,and
+LoadLimitations,andRestrictionsofCertainVehicles
+HafaAdaiMadameSpeaker,
+ItiswithgreatpleasurethatIsignBillNo.83-36intolawasPublicLawNo.36.74.Thismeasure
+istheculminationofnumerousmeetingsoveraperiodofyearsbetweenouradministration,the
+DepartmentofPublicWorks,privatestakeholders,volunteers,legislators,andengineers,and
+receivedwidebipartisansupportintheLegislature.Itaccomplisheswhatadministrationsbefore
+uspromised—anupdatetooutdatedhighwaysstatutesthatnolongeraccountedfortherealitiesof
+howourroadsoperate,inparticular,thehaulroadwaysbetweenthePortAuthorityofGuamand
+storagefacilitiesinHarmon,whichserveasthemainthoroughfarebywhichfoodandsuppliesare
+transportedupontheirarrivalinGuampriortotheirdistributiontoretailoutletsandultimately.
+ourhomesandbusinesses.Morethanever,theCOVID-19crisishasbroughttolightjusthow
+criticalitisthatwemodernizeourpracticesandpoliciesinawaythatbalancesourprioritiesof
+preservingourpublicresourceswhilemaximizingtheflexibilitytobothouragenciesandindustry,
+sothatthegoodsandservicesourislandneedstosurviveandthrivecontinuetoflow,ingood
+timesandinbad.ThisBillhelpsbringourislandforward.Itbringsusinlinewithbestpractices
+nationally,anditmakessenseforthespecificneedsofourpeoplenowandinthefuture.
+•OSHUAF.TENORIO
+Aktoiviaga‘lâhenGuc’than
+ActingGovernorofGuam
+Enclosure:Sub.BillNo.83-36(COR)nkaP.L.No.36-74
+ccviaemail:HonorableLourdesA.LeonGuerrero,Maga’lu7ganGu4han
+CompilerofLaws
+RICARDOJ.BORDAI1.O(;OvERNOR’sCOMPLEX
+513W.MarineCorpsDriveHagàtna,Guam96910
+governor.guam.govI(671)472-8931
+Doc. No. 36GL-22-1639.*
+
+I.’
+IMINA‘TRENTAISAISNALIHESLATURANGUAHAN
+2022(SECOND)RegularSession
+CERTIFICATIONOFPASSAGEOFANACTTOIMAGA‘HJJGANGUISHAN
+ThisistocertifSithatSubstituteBill No.83-36(COR),“ANACTTOAMEND§
+5101, 5104, 5107,5109(b)(1)(F),5109(b)(2),5109(c),5112,5114(c),5114(e),
+5114(1),AND5118;TO REPEALANDREENACfl5114(h);TOREPEAL§
+5103AND5105;ANDTOADDNEW§5119AND5120,ALLOFCHAPTER
+5,TITLE16,GUAM CODEANNOTATED,RELATIVETOTHESIZE,
+WEIGHT,ANDLOADLIMITATIONS,ANDRESTRICTIONSOF
+CERTAINVEHICLES,”wasonthe28thdayofJanuary2022,dulyandregularly
+p.
+CTCA-M.1
+ThereseM.Terlaje
+Speaker
+Attested:
+Qwicthd*CJcAmanda.Shelton
+LegislativeSecretary
+ThisAct wasreceivedbyIMaga‘hdgan
+_________________
+2022,at7.2o’clockP.M.
+QAt.
+JOSHVF.TENORIO,ACTINGGOVERNOROFGUM{
+LourdesA.Leon Guerrero
+IMaga‘hâganGuáhan
+a.?-?fl
+PublicLawNO.ft%“944
+Gudhan this
+_________
+dayof________
+AssistantStaffOfficer
+Maga’hâga‘sOffice
+Date:
+Doc. No. 36GL-22-1639.*
+
+IMINA‘TRENTAISAISNALIHESLATURANGUISHAN
+2021(FIRST)RegularSession
+BillNo.83-36(COR)
+Assubstitutedon the Floor;
+andamendedintheCommitteeoftheWhole.
+Introducedby:TinaRoseMuflaBarnes
+JamesC.Moylan
+V.AnthonyAda
+Frank BlasJr.
+Joanne Brown
+ChristopherM.Dueflas
+TelenaCruzNelson
+ClyntonE.Ridgell
+JoeS.SanAgustin
+AmandaL.Shelton
+TeloT.Taitague
+Jose“Pedo”Terlaje
+ThereseM.Terlaje
+MaryCamachoTorres
+ANACTTO AMEND§5101, 5104,5107,5109(b)(1)(F),
+5109(b)(2),5109(c), 5112, 5114(c),5114(e),5114(1),AND
+5118;TOREPEALANDREENACT§5114(h);TO
+REPEAL§5103AND 5105;ANDTOADDNEW§5119
+AND5120,ALLOFCHAPTER5,TITLE16,GUAM
+CODEANNOTATED,RELATIVETOTHESIZE,
+WEIGHT,ANDLOADLIMITATIONS,AND
+RESTRICTIONSOFCERTAINVEHICLES.
+BEITENACTEDBYTHEPEOPLEOF GUAM:
+2Section1.LegislativeFindingsandIntentILiheslaturanGuáhanfinds
+3thatthedesignationofhaulroadsonGuamisnecessarytotransportproductsfrom
+4theCommercialPortofGuamtowarehousesinHarmonandotherareaswhere
+1
+Doc. No. 36GL-22-1639.*
+
+Iproductscanbeunloaded,sorted,stored,andtransportedondeliverytrucksthat
+2meettherequirementsofthebridgeformulaandmoreweightrestrictiveregulations.
+3Thislegislationdoesnoteliminatethebridgeformulaneededtoprotectisland
+4bridges,especiallysouthoftheCommercialPortofGuam.Itclassifiesspecifichaul
+5roadsinordertoefficientlyandaffordablyassistcommerce.Thislegislationalso
+6updatesandmodernizesspecificsectionsofthe lawconcerningthesizeofthetrucks
+7travelingonGuam’s roads.
+8Section2.§5101ofChapter5,Title16,GuamCodeAnnotated,ishereby
+9amendedtoreadasfollows:
+10“5101.Definitions.
+11AsusedinthisChapter,thefollowingdefinitionswillholdtrue:
+12(a)Axle:Thecommonaxisofrotationofone(1)ormore wheels,
+13whetherinone(I)ormoresegmentsandregardlessofthenumberofwheels
+14carriedthereon.
+15(b)AxleGroup:Anassemblageoftwo(2)ormoreconsecutiveaxles
+16consideredtogetherindeterminingtheircombinedloadeffectonabridgeor
+17pavementstructure.
+18(c)AxleLoad:Thetotalweighttransmittedtotheroadbyasingle
+19axle.
+20(d)ConnectingMechanism:Anarrangementofparts
+21interconnectingtwo(2)ormoreconsecutiveaxlestotheframeofavehiclein
+22suchamannerastoequalizetheloadbetweentheaxles.
+23(e)DesignatedHaulRoadHighway:Designatedhaulroadhighways
+24withareconstructedlaneineachdirectionandahigherstandarddesign
+25recognizedbytheU.S.DepartmentofTransportationFederalHighway
+26AdministrationandapprovedbytheDirectorallowingforthemovementof
+27heaviervehiclesshallinclude thefollowing:
+2
+Doc. No. 36GL-22-1639.*
+
+1Route1;
+2Route8;
+3Route11;
+4Route16;and
+5otherhighwaysdesignatedbytheDirectorofPublicWorksastheyare
+6reconstructedforheavieruse.
+7(f)GrossCombinationWeight(GCW):Thetotal weightofthe
+8power unitandthetotalweightofthetowedunitandanyloadthereon.
+9(g)GrossCombinationWeightRating (GCWR):Thevalue
+10specifiedbythemanufacturerastheloadedweightofacombination
+11(articulated)motorvehicle.Intheabsenceofavaluespecifiedbythe
+12manufacturer,GCWRwillbedetermined byaddingtheGVWRofthepower
+13unitandthetotalweightofthetowedunitandanyloadthereon.
+14(h)GrossVehicleWeight(GVW): Thetotalweightoftheloaded
+15vehicle. Thisincludesthevehicleitselfandthecargothatisloadedwithinthat
+16vehicle.
+17(i)GrossVehicleWeightRating(GVWR):Thevaluespecified by
+18themanufacturerastheloadedweightofasinglemotorvehicle.
+19(j)GrossWeight:Theweightofavehicleand/orvehicle
+20combinationwithoutload,plustheweightofanyloadthereon.
+21(k)Height:Thetotalverticaldimensionofanyvehicle above the
+22groundsurface,includinganyload andloadholdingdevicethereon.
+23(1)Highway:Theentirewidthbetweentheboundarylinesofevery
+24publicly maintained surface,whenanypartthereofisopentotheuseofthe
+25publicfor purposesofvehiculartravel;synonymousandinterchangeablein
+26usage with“street.”
+3
+Doc. No. 36GL-22-1639.*
+
+(m)Length:Thetotal longitudinaldimensionofanyvehicleor
+2combinationofvehicles,includingany loador loadholding devicesthereon.
+3(n)LiftAxle:Anaxledesignedtobe raisedwhennotinuseand
+4loweredtohelpreducetheweightimposedonan axlegroup.
+5(o)Load:Aweightorquantityofanythingrestinguponasupport.
+6(p)MotorVehicle:Avehiclewhichisself-propelled.
+7(q)Owner:Aperson, otherthanalien holder,havingthepropertyin
+8ortitletoavehicle,includingapersonentitledtouseandpossessionofa
+9vehiclesubjecttoasecurityinterestinanotherperson,butexcludingalessee
+10underaleasenotintendedassecurity.
+11(r)PortableScales:Amovableweighingdevice.
+12(s)PrimaryRoad:Aprimaryroadisaroadwithtwo(2)ormore
+13laneseach way, oranyroadwithatleasttwo(2)contiguousmileswithaspeed
+14limitofthirty-five(35)milesper hourorgreater.
+15(t)ScaleTolerance:Anallowablevariationinthe staticweightof
+16anaxleloadinaccordancewith,butnotexceeding,theprecisionofthescale
+17involved.
+18(u)SecondaryRoad:Asecondaryroadisanyroad,pavedor
+19unpaved,thatdoesnotmeetthedefinitionof“primaryroad”ashereinstated.
+20(v)Semi-Trailer:Avehicledesignedforcarryingpersonsor
+21propertyanddrawnbyatruck-tractoronwhichpartsofitsweightandload
+22rests.
+23(w)SingleAxle:Anassemblyoftwo(2)ormorewheels,whose
+24centersare onone(1)transverseverticalplaneormaybeincludedbetween
+25two(2)paralleltransverseverticalplanesforty(40)inchesorlessapart
+26extendingthehillwidthofthevehicle.
+4
+Doc. No. 36GL-22-1639.*
+
+1(x)SingleAxleWeight:The totalweighttransmittedtotheroadby
+2 asingleaxle.
+3(y)SpecialPermit:Awrittenauthorizationtomoveoroperateona
+4highway,avehicleorvehicleswithindivisibleloadofasizeand/orweight
+5exceedingthelimitsprescribedforvehiclesinregularoperation.
+6(z)StaticScales:Animmovable measuringscale,similartoaruler,
+7thatisattachedtotheedgeofanopticalcomparatorscreen.
+8(aa)TandemAxle:Anytwo(2) ormoreconsecutiveaxleswhose
+9centersaremorethanforty(40)inchesandnotmorethanninety-six(96)
+10inchesapart,and areindividuallyattachedand/orarticulatedfromacommon
+11attachmenttothevehicle,includingaconnectingmechanismdesignedto
+12equalize theloadbetweentheaxles.
+13(bb)TandemAxleWeight:Thetotalweighttransmittedtotheroad
+14byatandemaxle.
+15(cc)Trailer:Avehicledesignedfor carryingpersonsorproperty and
+16drawnbyamotorvehiclewhichcarriesnopartoftheweightandloadofthe
+17traileron itsownwheels.
+18(dd)TridemAxle:Anythree(3)ormoreconsecutiveaxleswhose
+19centersaremorethaneighty(80)inchesbutnotmorethanonehundredforty-
+20four(144)inchesapart,andareindividuallyattached,orarticulatedfroma
+21commonattachmenttothevehicle,includingaconnectingmechanism
+22designedtoequalizetheloadbetween theaxles.
+23(ee)Tridem AxleWeight:Thetotalweighttransmittedtotheroadby
+24atridemaxle.
+25(ff)Truck:Amotorvehicle designed,usedormaintainedprimarily
+26for thetransportationofproperty.
+5
+Doc. No. 36GL-22-1639.*
+
+1(gg)Truck-Tractor:Amotorvehicle designedfordrawingother
+2vehicles,but notforaloadotherthanapartoftheweightofthevehicleand
+3load drawn.
+4(hh)Vehicle:Adevicein,uponorbywhichanypersonorproperty
+5maybetransportedor drawnuponahighway.
+6(ii)VehicleCombination:Atruck-tractorandsemi-trailer,
+7eitherwithorwithoutafulltrailer,oratruckwithone(1)ormorefrilltrailers.
+8(jj)Weigh-in-MotionScales:Weighing-in-Motion(WIM)is,
+9asthenameimplies,theprocessofweighingavehicleasitismovingalong
+10thehighwayinanefforttoestimatetheequivalentstaticweightofthevehicle.
+11(kk)WheelLoad:Thetotal loadtransmittedtotheroadbya
+12wheel.Dualwheelsthatshareanaxlemountingareconsideredasingle wheel
+13forloadrequirements.
+14(11)Width:Thetotaloutsidetransversedimensionofavehicle,
+15includinganyloadorloadholdingdevicesthereon,butexcluding approved
+16safetydevicesand tire bulgeduetoload.”
+17Section3.§5103ofChapter5,Title16,GuamCodeAnnotated,ishereby
+18repealed.
+19Section4.§5104ofChapter5,Title16,GuamCodeAnnotated,ishereby
+20amendedtoreadasfollows:
+21“5104.Height,Length, andWidthofVehiclesandLoads.
+22Avehicle,includinganyloadandloadholdingdevicesthereon,shall
+23notexceedatotal heightoffifteen(15) feet,orawidthofeightandahalf
+24(8.5)feet,oralengthofsixty-five(65)feet,forpublicroads,streetsor
+25highways,andshallnotexceedalengthofeighty-five(85)feetondesignated
+26haul roadhighways.Anyvehicleorloadsexceedingthedimensionsinheight,
+6
+Doc. No. 36GL-22-1639.*
+
+1length,orwidthshallobtainaSpecialPermitfromtheDirectorofthe
+2DepartmentofPublicWorksasspecifiedinthisChapter.”
+3SectionS.§5105ofChapter5,Title16,GuamCodeAnnotated,ishereby
+4repealed.
+5Section6.§5107ofChapter5,Title16,GuamCodeAnnotated,ishereby
+6amendedtoreadasfollows:
+7“5107.Gross Weight,Axle,andWheel Loads.
+8Nomotorvehicleorcombinationofvehiclesequippedwhollywith
+9pneumatictires,whichhasagrossweight,anaxle load,orawheelloadin
+10excessofthelimitssetforthinthisSectionshallbeoperatedormovedupon
+11anypublicroad, street,orhighway;andnovehicleorcombinationofvehicles
+12shallbe operatedonormovedoveranybridgeorotherhighwaystructureif
+13thegrossweight,including vehicleandload,exceedsthepostedmaximum
+14grossweightlimitationforthebridgeorotherhighwaystructure.
+15(a)Exceptfordesignatedhaulroadhighways,thetotalgrossweight,
+16inpounds, imposedonanypublicroad,street, orhighway,byanyaxlegroup
+17onavehicleorcombinationofvehiclesshallnotexceedthefollowingwhen
+18thedistancebetweenthefirst andlast axlesofthegroupunderconsideration
+19is:
+20(1)forty(40)inchesorless;theaxleloadshallnotexceed
+21twentythousand(20,000)pounds,ortheaxlemanufacturer’srating,
+22whicheverisless;
+23(2)morethanforty(40)inches,but notmorethaneight(8)
+24feet;thetandemaxleweightimposedshallnot exceedthirty-six
+25thousand(36,000)pounds;
+7
+Doc. No. 36GL-22-1639.*
+
+1(3)morethaneighty-six(86)inches, but notmorethanone
+2hundredforty-four(144)inches;thetridemaxleweightimposedshall
+3notexceedfiftythousand(50,000) pounds;and
+4(4)anyadditionalliftaxledesignedtohelpdistributeweight
+5shall notexceedtwentythousand(20,000)pounds,ortheaxle
+6manufacturer’srating,whicheverisless.
+7(b)The totalgrossweight,inpounds,imposedonanypublicroad,
+8street, orhighway, exceptondesignatedhaul roadhighways,byanyaxle
+9grouponavehicleorcombinationofvehiclesshallnotexceedthatresulting
+10fromapplicationoftheBridgeFormula:
+11W=500(LN/(N-1)+12N+36)whenthedistancebetweenthe
+12firstandlast axlesoftheaxle groupunderconsiderationisovereight
+13(8)feetandwhere
+14W=maximumgrossweightinpoundscarriedonanyaxlegroup,
+15L=distanceinfeetbetweentheouteraxlesofanyaxlegroup,to
+16thenearestfoot,and
+17N=numberofaxlesingroupunderconsideration;providedthat
+18two(2)consecutivesetsoftandemaxlesmaycarryagrossloadof
+19thirty-sixthousand(36,000)poundseachprovidingtheoveralldistance
+20betweenthefirst andlast axlesofsuchconsecutivesetsoftandemaxles
+21isthirty-six(36)feetormore;andprovidedalsothattheoverallgross
+22weightdoesnotexceedeightythousand(80,000)pounds.
+23(c)Thetotalgrossweight,inpounds,imposedonanydesignated
+24haulroadhighway, byanyaxle grouponavehicleorcombinationofvehicles
+25shallnotexceedthefollowing whenthedistancebetweenthefirstandlast
+26axlesofthegroupunderconsiderationis:
+8
+Doc. No. 36GL-22-1639.*
+
+1(1)forty(40)inchesorless;theaxle loadshall notexceed
+2twentythousand(20,000)pounds,ortheaxlemanufacturer’srating,
+3whicheverisless;
+4(2)morethanforty(40)inches,but notmorethaneight(8)
+5feet;thetandemaxleweightimposedshallnotexceed:
+6(A)thirty-sixthousand(36,000)poundsupon
+7completionofconstructionofthehaulroadhighwaytoahigher
+8design standard;
+9(B)forty thousand(40,000)poundsuponcompletionof
+10constructionofthehaulroadhighwaytoahigher design
+11standard;and
+12(C)forty-eightthousand(48,000)poundsupon
+13completionofconstructionofthehaul roadhighwaytoahigher
+14designstandard;
+15(3)morethaneighty-six(86) inches,but notmorethanone
+16hundred forty-four(144)inches;thetridemaxleweightimposedshall
+17notexceed:
+18(A)forty-sixthousand(46,000)poundsupon
+19completionofconstructionofthehaul roadhighwaytoahigher
+20designstandard;and
+21(B)fifty-twothousand(52,000)poundsupon
+22completionofconstructionofthehaulroadhighwaytoahigher
+23designstandard;
+24(4)anyadditionalliftaxledesignedtohelpdistributeweight
+25shallnotexceedtwentythousand(20,000)pounds,ortheaxle
+26manufacturer’srating,whicheverisless.
+9
+Doc. No. 36GL-22-1639.*
+
+1(d)Novehicleorcombinationofvehiclesshallbeusedoroperated
+2onanypublicroad,street,orhighwaywith:
+3(1)aloaduponanysingleortandemortridemaxleor
+4combinationofaxleswhichexceedsthecarryingcapacityofthe axles
+5specifiedbythemanufacturer;or
+6(2)withatotalweightinexcessofitsdesignedcapacityas
+7indicatedbyitsdesignedgrossvehicle weightsorgrosscombination
+8weights.
+9(e)Thesingleaxleweightshall notexceedtwenty thousand(20,000)
+10pounds.
+11(f)Maximumweightshallbeeightythousand(80,000)pounds,
+12grossvehicle weight,foracombinationoftrucktractorandsemi-trailer
+13combinationsbut notmorethanninety-fivethousand(95,000)poundson
+14designatedhaulroads.
+15(g)Themaximumwheelloadimposeduponanypublicroad,street,
+16orhighwayshallnotexceedeighthundred(800)poundsperinchoftiretread
+17widthor thetiremanufacturer’s ratinglistedonthetire,whicheverisless.
+18(h)TheDirectoroftheDepartmentofPublic Works(DPW Director)
+19mayplaceandmaintainsignstolimitthe grossweightofavehicleor
+20combinationofvehiclestravelingoverabridgeorotherhighwaystructurein
+21the interestofpublicsafetywhenitisdeterminedthatthetheoreticalload
+22carryingcapacityofthebridgeorstructureislessthanthemaximumgross
+23vehicularweightallowedbythis Chapter.
+24(i)TheDPWDirectormayissueaspecialpermitforavehiclethat
+25meetstheaxlegroup loadrequirementsoftheformulainSubsection(a)of
+26thisSection,butwithagrossvehicleweightinexcessoftheallowableweight
+10
+Doc. No. 36GL-22-1639.*
+
+1providedunderthisSection.Suchspecialpermitshallbeissuedinaccordance
+2with§5114ofthisChapter.”
+3Section7.§5109(b)(1)(F)ofChapter5,Title16,GuamCodeAnnotated,
+4isherebyamendedtoreadasfollows:
+5“(F)everypeaceofficer,orDMV/MCSAPinspectormayassistinthe
+6enforcementofthisChapterandofallrulesadoptedpursuanttothisChapter
+7andmayissuecitationsforviolationsasappropriate;and”
+8Section8.§5109(b)(2)ofChapter5,Title16,GuamCodeAnnotated,is
+9herebyamendedtoreadasfollows:
+10“(2)DepartmentofPublicWorks(DPW):
+11(A)operatetheTruckEnforcementScreeningStation(TESS)
+12FacilitylocatedonRoute11toweighvehiclesand/orcombinationsof
+13vehiclesoperatingonGuam’sroads,streets,orhighways;
+14(B)everypeaceofficerorDPWinspectorhavingreasonto
+15believethattheweightordimensionofavehicleoperatingonapublic
+16road,streetorhighway,includingdesignatedhaulroadhighways,
+17eitherwithorwithoutload,isinviolationoftheprovisionsofthis
+18Chapter,shallbeauthorizedtorequirethedrivertostopandsubmitto
+19aninspectionofsamebymeansofportablescales,staticscales,or
+20weigh-in-motionscales,orasotherwiseappropriate,exceptthatany
+21motorcarrierwithmilitarycargoshallbepermittedtoproceed,unless
+22safetytothegeneralpublicdictatesotherwise,tothevehicle’s
+23destinationforappropriatereviewthereinandsuchactionshallnotbe
+24aviolationofthisChapter.ViolationsforanydimensionsorGVWin
+25excessofpermissiblelimits,asestablishedbytheprovisionsofthis
+26Chapter,shallbesubjecttothepenaltiesprovidedintheDPWrulesand
+27regulationspromulgatedpursuantto§5112(a)ofthisChapter;
+11
+Doc. No. 36GL-22-1639.*
+
+1(C)wheneverapeaceofficerorDPWinspector,upon
+2weighingavehicleandload,asprovidedabove,determinesthatthe
+3GVWexceedsallowablelimits,suchpeaceofficerorDPWinspector
+4mayrequirethe drivertostopthevehicleinasuitableareawhere
+5correctiveactioncanbedeterminedbythepeaceofficerorDPW
+6inspector.Correctiveactionmayincluderemovalofthenon-
+7conformingportionoftheloadanddistributiontoanothervehicle,or
+8allowanceofthe vehicletoproceedtoanotherlocationforunloading.
+9Nothinghereinisintendedtowaiveanyapplicablefines;
+10(D)anyDMV/MCSAPtrainedandcertifiedpeaceofficeror
+11DPWinspectormayassistintheenforcementofthisChapterandofall
+12rulesandregulationsadoptedpursuanttothisChapterandissue
+13citationsforviolationsasappropriate;
+14(E)finescollectedfromcitationsissuedbyDPWinspectors
+15forviolationsofthisSubsectionshallbedepositedintheTESSFacility
+16Fundandshallbeexpendedinaccordancewith§5118ofthisChapter.”
+17Section9.§5109(c)ofChapter5,Title16,GuamCodeAnnotated,is
+18herebyamendedtoreadasfollows:
+19“(c)Anydriverofavehiclewhofailsorrefusestostopandsubmit
+20thevehicle,eitherwithorwithoutload,toaninspectionand/orweighing,or
+21whofails orrefuses whendirectedbyapeace officer,DMVinspector,or
+22DPWinspectoruponinspectionand/orweighingofthevehicletodiscontinue
+23theoperationofthevehicleandotherwisecomplywiththeprovisionsofthis
+24Sectionshallbeguiltyofacivilviolation,andsubjecttofinesandpenalties
+25asprovidedintheDPWrulesandregulations.”
+26Section10.§5112ofChapter5,Title16,GuamCodeAnnotated,ishereby
+27amendedtoreadasfollows:
+12
+Doc. No. 36GL-22-1639.*
+
+1“5112.Penalties.
+2(a)Everyperson,entityororganizationconvictedofaviolationof
+3anyoftheprovisionsofthisChapterforwhichanotherpenaltyisnotprovided
+4shallbeguiltyofacivilviolationandsubjecttoafineasprovidedintheDPW
+5rulesandregulations.
+6(b)Shouldaperson,entityororganizationbefoundguiltyofathird
+7violationoftheweightlimitationsestablishedbythisChapterwithinsix(6)
+8monthsafterasecondviolation,suchperson,entityororganizationshallbe
+9guiltyofacivilviolationandsubjecttoafineasprovidedintheDPWrules
+10andregulations,andtheresponsibleparty,asdefinedinSubsection(d)ofthis
+11Section,may havetheirGuambusinesslicenserevokedinaccordancewith
+12thefollowing:
+13(1)TheDirectoroftheDepartmentofPublicWorks(DPW
+14Director)shallnotifytheresponsibleparty(respondent),inwriting,of
+15thefindingofathirdviolationofthisSection.
+16(2)Therespondentmayrequest,inwriting,anadministrative
+17hearingtodisputethefindingsoftheDirector.Saidrequestfora
+18hearingmustbedelivered,inwriting,totheOfficeoftheDPWDirector
+19withinfifteen(15)calendardaysfromthedateofreceiptoftheDPW
+20Director’sfindings.
+21(3)Notwithstanding§9220ofChapter9,TitleS,GuamCode
+22Annotated,thehearingshallbeconductedby theDPWDirectorwho
+23shallbethehearingofficer.TheOfficeoftheAttorneyGeneralora
+24SpecialAssistantAttorneyGeneral,appointedbytheAttorneyGeneral,
+25shallassistinprovidingadvicetotheDPWDirectorwhenmattersof
+26lawarise.Thehearingprocessshallbesubjecttotheproceduresof
+27Chapter9ofTitle5,GuamCodeAnnotated,with theexceptionnoted
+13
+Doc. No. 36GL-22-1639.*
+
+1above,to§9220ofthe same.ThefindingsoftheDirector,uponthe
+2deliverytotherespondent,shallflulfihltherequirementsof§9201of
+3Chapter9,Title5,GuamCodeAnnotated.
+4(4)IntheeventthattheDPWDirectoraffirmsthefindingof
+5athirdviolationisvalid,orifnohearingisrequestedinwritingwithin
+6fifleen(15)calendardaysfromthedateofreceiptofthefindingsbythe
+7respondent,theDPWDirectormayrequest,inwriting,thatthe
+8appropriatelicensingentityrevoketherespondent’slicensetodo
+9businessonGuam immediately,foraperiodofuptothree(3)years,as
+10determinedbytheDirector.UponreceiptoftheDPWDirector’swritten
+11recommendation,theappropriatelicensing entitymaysuspend such
+12licensetodobusinessonGuaminaccordancewiththerecommendation
+13ofthe DPWDirector.ThehearingrequiredofthisSubsectionshall
+14fulfilltherequirementstosuspendabusinesslicensefoundinChapter
+159ofTitle5GCA.
+16(c)Anypersonfoundtobeinviolationofthedimensional
+17limitationsestablishedbythisChaptershallbeguiltyofacivilviolationand
+18subjecttofinesandpenaltiesasprovidedintheDPWrulesandregulations.
+19Upto5feetS50.00
+20Over5feetandupto10feet$100.00
+21Over10feetandupto15feet$150.00
+22Over15feet$200.00,
+23plus$10.00foreachadditionalfoot.
+24(d)PromulgationofRules.DPWshallpromulgaterules and
+25regulationsauthorizedbythisSection,orwhichitmaydeemnecessaryor
+26appropriatetogiveeffecttothisSection,pursuanttotheAdministrative
+27AdjudicationLaw.
+14
+Doc. No. 36GL-22-1639.*
+
+1(e)AllfinesleviedbyaDMV/MCSAPinspectorinaccordancewith
+2theapplicableprovisionsofthisChaptershall bedepositedintheBetterPublic
+3ServiceFundoftheDepartmentofRevenueandTaxation,tobeusedbythe
+4DivisionofMotorVehiclesinaccordancewith§16101ofChapter16,Title
+511,GuamCodeAnnotated.
+6(1)AllfinesleviedbyaDPW/TESSinspectorandanypermits and
+7administrativefeescollectedby theDepartmentofPublicWorksin
+8accordancewiththisChaptershallbedepositedinthe TESSFacilityFundand
+9shallbeexpendedinaccordancewith§5118ofthisChapter.
+10(g)ResponsibleParty.
+11(1)ImportShipping Containers UnderSeal.Any importeror
+12consignee,whetheranindividualoranentity,organization,or
+13company,whoseshipping container placedundersealhasbeen
+14determinedtobeinviolationof§5107ofthisChaptershallbe
+15responsiblefor anyfine,penalty,handling, additionaltransportationor
+16otherassociatedcost(includingstorage).
+17(2)ExportShippingContainersUnderSeal.Any exporter,
+18whetheranindividualoranentity,organization,orcompany,whose
+19shippingcontainerplacedundersealhasbeendeterminedtobein
+20violationof§5107ofthisChaptershallberesponsibleforanyfine,
+21penalty, handling,additionaltransportationorotherassociatedcost
+22(includingstorage).
+23(3)LocalContainers UnderSeal.Anyindividualandany
+24organization,entity,orcompanyloadingashippingcontainerunder
+25sealnotdesignatedforexport thathasbeendeterminedtobein
+26violationof§5107ofthisChaptershallberesponsibleforanyfine,
+15
+Doc. No. 36GL-22-1639.*
+
+1penalty,handling,additionaltransportationorother associatedcost
+2(includingstorage).
+3(4)AllOtherLocalTransportNotUnderSeal.Anyindividual
+4oranycargotransportingentity,organization,orcompanydetermined
+5tobeinviolationof§5107ofthisChaptershall beresponsibleforany
+6fine,penalty, handling, additionaltransportationorotherassociated
+7cost(includingstorage)prescribedinthisSection.
+8(h)Thefineschedulesofthe SuperiorCourtofGuamandthe
+9Commercial VehicleSafetyAlliance(CVSA)forviolationscitedduring
+10roadside inspections,andthemethod forpenaltyassessmentoutlinedinthe
+11Federal UniformFineAssessment(UFA)Program,specificallyforviolations
+12identifiedasaresultofaComplianceReview,areherebyadoptedpursuantto
+13fines and feesasapplicabletoGuam.
+14(i)ForthepurposesofthisSection,personmeansthedriverofthe
+15vehicle, unlessthedriverisanemployeeandisoperatingthevehicleinthe
+16scopeandcourseofemployment,inwhichcasepersonmeanstheemployer
+17ofthedriver.Inthecaseofthetransportationofasealedcontaineror
+18transportationbyflatrack,personmeans:
+19(1)theindividualorcompanythecargoisconsignedto;or
+20(2)theindividualorcompanylocatedonGuamshipping the
+21cargo.
+22Theownerofthe vehicleorcombinationofvehiclesmayrequest
+23theoperatorbeheldharmlessandthecitationbetransferredtothat
+24ownerofthevehicleorcombinationofvehicles.The consigneeorthe
+25shippershall notbecitedifthepowerunits’(tractors’)driveaxlegroup
+26isoverweight,andtheweightisnotmorethanthatallowedforatandem
+27axlewithanyapplicabletolerances.
+16
+Doc. No. 36GL-22-1639.*
+
+IU)Allpermitandadministrativefees, fines, andreimbursements
+2generatedunderthisChapter(applicabletotheDepartmentofPublicWorks)
+3shallbedepositedintheTESSFacilityFund,andshallnotlapseattheendof
+4thefiscalyear,butshallrolloverintothenextfiscalyearoruntilexpendedin
+5accordancewith§5118ofthisChapter.”
+6Section11.Subsections(c),(e),and(f)of§5114,Chapter5,Title16,Guam
+7CodeAnnotated,arehereby amendedtoreadasfollows:
+8“(c)Theapplicationforany suchpermitshallspecificallydescribe
+9thevehicleorcombinationofvehiclesandloadtobeoperatedormoved,and
+10theparticularhighwaysforwhichthepermittooperateisrequested.”
+11“(e)At thediscretionoftheDirectorofPublicWorksorhis
+12authorized representative,blanketpermits maybeissuedforover-sized
+13vehiclesalreadyregisteredwiththeDepartmentofRevenueandTaxation, and
+14saidover-sizedvehiclesmaybesubjecttotime-of-operationsrestrictions.”
+15“(0Everysuchpermitshallbecarriedinthevehicleorcombination
+16ofvehiclestowhichitrefers andshallbeopentoinspectionbyanypeace
+17officer.Itshallbeunlawfulforanypersontoviolateanyofthetermsor
+18conditionsofsuch permits.”
+19Section12.§5114(h)ofChapter5,Title16,GuamCodeAnnotated,is
+20herebyrepealedandreenactedtoreadasfollows:
+21“(h)PromulgationofRules.DPWshallpromulgaterulesand
+22regulationsauthorizedbythisSection,orwhichitmaydeemnecessaryor
+23appropriatetogiveeffecttothisSection,pursuanttotheAdministrative
+24AdjudicationLaw.”
+25Section13.§5118ofChapterS,Title16,GuamCodeAnnotated,ishereby
+26amendedtoreadasfollows:
+17
+Doc. No. 36GL-22-1639.*
+
+1“5118.TruckEnforcementScreeningStation(TESS)Facility
+2Fund.
+3Notwithstandinganylawtothe contrary,arevolvingfund,designated
+4asthe TESSFacilityFund(Fund),shall beestablishedseparateandapartfrom
+5otherfundsofthegovernmentofGuam,andseparaterecordsshallbekept
+6therefore.TheDirectorofPublicWorksshalladministertheFundandshall
+7issuevouchersproperlycertifying theuseoftheFund’smonies.TheDPW
+8DirectorisauthorizedtouserevenuesintheFundand anyinterestderived
+9therefromforpurposesprovided under Article1ofChapter54,Title5,Guam
+10CodeAnnotated,fortheoperationandmaintenanceoftheTESSFacility,or
+11toestablish,operateandmaintainsimilarcompliancefacilitiesorprograms.
+12AllmoniesintheFundareherebyappropriatedandarenotsubjecttoI
+13Maga‘hdga‘stransferauthority.”
+14Section14.Anew§5119isherebyaddedtoChapter5ofTitle16,Guam
+15CodeAnnotated,toreadasfollows:
+16“5119.Exemptions.
+17(a)Towtrucksshallbeexemptfromweightlimitationsunderthis
+18Chapter.Tow trucksmaytow anydisabledtruckorothermotorvehicleor
+19combinationofvehiclestoaplaceforrepairs,parking,orstoragefromthe
+20point thatthevehiclewasdisabled;provided,thatallaxlesonthetowvehicle
+21shallhaveanoperationalbraking system.
+22(b)Non-CommercialVehicles:Well-drillingrigs,concretepumps,
+23cranes,boomtrucksandbuckettrucks, andother heavy equipmentthatdonot
+24carrycargomay beregisteredandlicensedasaSpecialEquipment(SEplate)
+25vehicle.Ifsuchvehiclesdonotmeettheheight,width, andweightrestrictions,
+26theymaytravelonthehighwayssubjecttoaspecialpermitissuedunderthis
+27Chapter.
+18
+Doc. No. 36GL-22-1639.*
+
+1(c)FireTrucks,AmbulancesandOther EmergencyVehicles:Fire
+2trucks,ambulances,andotheremergencyvehiclesutilizedbygovernmentof
+3GuamagenciesareexemptfromGuam lawsgoverningsize,weight,and
+4load.”
+5Section15.Anew§5120isherebyaddedtoChapter5ofTitle16,Guam
+6CodeAnnotated,toreadasfollows:
+7“5120.RulesandRegulations.
+8TheDepartmentofPublicWorksshallpromulgaterulesand
+9regulationsasmaybenecessarytocarryoutthepurposesofthisChapter
+10withinonehundredeighty(180)daysaftertheenactmentofthisAct.All
+11currentfinesandpenaltieswillremainineffectuntil therulesandregulations
+12promulgatedbytheDepartmentofPublicWorksareadopted.Suchrulesand
+13regulationsshallbeadoptedinconfonnancewiththeAdministrative
+14AdjudicationLaw.”
+15Section16.Severability.Ifanyprovisionofthis Actoritsapplicationtoany
+16personorcircumstanceisfoundtobeinvalidorcontrarytolaw,such invalidity shall
+17notaffectotherprovisionsorapplicationsofthisActthatcanbegiven effectwithout
+18theinvalid provisionorapplication,andtothisendtheprovisionsofthisActare
+19severable.
+20Section17.EffectiveDate.Section15ofthis Actshallbeeffectiveupon
+21enactment.TheremainingprovisionsofthisActshallbeeffectiveuponthe
+22promulgationandadoptionoftherulesandregulationsbytheDepartmentofPublic
+23WorksinconformancewiththeAdministrative AdjudicationLaw,asprovidedin16
+24GCA,ChapterS,§5120.
+19
+Doc. No. 36GL-22-1639.*
