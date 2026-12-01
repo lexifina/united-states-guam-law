@@ -1,0 +1,60 @@
+# Public Law 35-4
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+4/4/2019 1:05 PM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+James C. Moylan
+Jose “Pedo” Terlaje
+Joe S. San Agustin
+William M. Castro
+AN ACT TO REPEAL AND REENACT § 64.62, ARTICLE 2, CHAPTER 64,
+TITLE 9, GUAM CODE ANNOTATED RELATIVE TO AUTHORIZING THE
+MAYORS COUNCIL OF GUAM TO ESTABLISH RULES AND REGULATIONS
+RELATED TO GAMES OF CHANCE AT THE GUAM ISLAND FAIR,
+LIBERATION DAY CARNIVAL.
+1/25/19
+3:53 p.m.
+1/31/19 Committee on Public Safety, 
+Border Safety, Military and 
+Veteran Affairs, Mayors 
+Council, Infrastructure, and 
+Public Transit
+3/8/19
+9:00 a.m.
+3/20/19
+5:08 p.m.
+As amended by the Committee 
+on Public Safety, Border Safety, 
+Military and Veteran Affairs, 
+Mayors Council, Infrastructure, 
+and Public Transit.
+ Request: 2/4/19
+Fiscal Note Waiver: 
+2/4/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO. DATE SIGNED
+3/21/19
+AN ACT TO REPEAL AND REENACT § 64.62 AND ADD NEW §§ 64.62.1
+AND 64.62.2, ALL OF ARTICLE 2, CHAPTER 64, TITLE 9, GUAM CODE
+ANNOTATED, RELATIVE TO AUTHORIZING THE MAYORS COUNCIL OF
+GUAM TO ESTABLISH RULES AND REGULATIONS RELATED TO GAMES
+OF CHANCE AT THE GUAM ISLAND FAIR AND LIBERATION DAY
+CARNIVAL.
+3/29/19 3/29/19 4/10/19 35‐4 4/3/19
+29‐35 (COR)
+As amended by the 
+Committee on Public 
+Safety, Border Safety, 
+Military and Veteran 
+Affairs, Mayors Council, 
+Infrastructure, and Public 
+Transit.
+NOTES
+Received: 4/4/19
+Mess and Comm. Doc. No.
+ 35GL‐19‐0316.
+CLERKS OFFICE Page 1
