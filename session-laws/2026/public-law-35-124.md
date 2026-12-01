@@ -1,0 +1,70 @@
+# Public Law 35-124
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+12/31/2020 4:11 PM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Tina Rose Muña Barnes
+Therese M. Terlaje
+Mary Camacho Torres
+William Mendiola Castro
+Louise B. Muña
+Joe S. San Agustin
+Sabina Flores Perez
+Amanda L. Shelton
+Kelly Marsh (Taitano), PhD
+Clynton E. Ridgell
+Jose “Pedo” Terlaje
+James C. Moylan
+AN ACT TO MAKE APPROPRIATIONS NECESSARY TO SAFEGUARD THE
+PUBLIC HEALTH OF THE PEOPLE OF GUAM BY AMENDING PUBLIC LAW
+NO. 35-99.
+9/17/20
+3:32 p.m.
+10/2/20 Committee on General 
+Government Operations, 
+Appropriations, and Housing
+10/20/20
+9:00 a.m.
+11/19/20
+10:26 a.m.
+As amended by the Committee on 
+General Government Operations,
+Appropriations, and Housing
+Request: 10/2/20
+10/19/20
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+12/7/20
+AN ACT TOAMEND SECTIONS 9 AND 19 OF PART II, CHAPTER III OF
+PUBLIC LAW 35-99, RELATIVE TO MAKING THE NECESSARY
+APPROPRIATIONS TO THE DEPARTMENT OF PUBLIC HEALTH AND
+SOCIAL SERVICES, FROM THE HEALTHY FUTURES FUND BALANCE AS OF
+FISCAL YEAR 2019, REFLECTED IN THE GOVERNMENT OF GUAM’S
+BASIC FINANCIAL STATEMENTS, TO SAFEGUARD THE PUBLIC HEALTH
+OF THE PEOPLE OF GUAM.
+12/17/20 12/17/20 12/29/20 35-124 12/24/20
+NOTES
+Received: 12/24/20
+Mess and Comm. Doc. No.
+ 35GL-20-2540
+400-35 (COR)
+As amended by the 
+Committee on General 
+Government Operations, 
+Appropriations, and 
+Housing; and further 
+amended in the 
+Committee of the Whole
+CLERKS OFFICE Page 1
+
+Doc. No. 35GL-20-2540.*
+
+Doc. No. 35GL-20-2540.*
+
+Doc. No. 35GL-20-2540.*
+
+Doc. No. 35GL-20-2540.*
