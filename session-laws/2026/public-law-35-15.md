@@ -1,0 +1,52 @@
+# Public Law 35-15
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+5/7/2019 5:29 PM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Telo T. Taitague AN ACT TO AMEND § 49119 OF CHAPTER 49, DIVISION 2, TITLE 10,
+GUAM CODE ANNOTATED, RELATIVE TO THE ULTRA‐LOW SULFUR
+DIESEL FUEL STANDARD ON GUAM.
+1/18/19
+4:07 p.m.
+1/23/19 Committee on Environment, 
+Revenue and Taxation, and 
+Procurement
+3/13/19
+9:00 a.m.
+4/15/19
+4:32 p.m.
+As amended by the Committee 
+on Environment, Revenue and 
+Taxation, and Procurement
+ Request: 1/24/19
+Fiscal Note Waiver: 
+1/31/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+4/22/19
+AN ACT TO AMEND § 49119 OF CHAPTER 49, DIVISION 2, TITLE 10,
+GUAM CODE ANNOTATED, RELATIVE TO THE ULTRA‐LOW SULFUR
+DIESEL FUEL STANDARD ON GUAM. 4/25/19 4/26/19 5/8/19 35‐15 5/7/19
+NOTES
+Received: 5/7/19
+Mess and Comm. Doc. No.
+ 35GL‐19‐0494.
+25‐35 (COR)
+As amended by the 
+Committee on 
+Environment, Revenue and 
+Taxation, and 
+Procurement
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-19-0494.
+
+Doc. No. 35GL-19-0494.
+
+Doc. No. 35GL-19-0494.
