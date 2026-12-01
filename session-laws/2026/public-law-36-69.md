@@ -1,0 +1,62 @@
+# Public Law 36-69
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY‐SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+12/28/2021 9:57 AM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+James C. Moylan
+Joe S. San Agustin
+Jose “Pedo” Terlaje
+Frank Blas Jr.
+AN ACT TO ADD § 60109.1(l)(1)(I) AND § 60109.1(l)(1)(J) TO CHAPTER 60, TITL E 10, GUAM
+CODE ANNOTATED, RELATIVE TO INCLUDING POLICE PRECINCTS AND GOVERNMENT OF FICES
+TO THE LIST OF EXCEPTIONS WHERE AN AUTHORIZED INDIVIDUAL SHALL NOT OPENLY C ARRY
+A FIREARM OR CARRY A CONCEALED FIREARM.
+4/6/21
+8:00 a.m.
+4/9/21 Committee on Public Safety, 
+Emergency Response, Military and 
+Veteran Affairs, Mayors Council, and 
+Public Transit
+5/10/21
+2:00 p.m.
+8/12/21
+10:56 a.m.
+As amended by the Committee on 
+Public Safety, 
+Emergency Response, Military and 
+Veteran Affairs, 
+Mayors Council, and Public Transit
+Waiver: 4/14/21
+Request: 4/9/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+12/6/21
+AN ACT TO AMEND § 60109.1(l) OF CHAPTER 60, TITLE 10, GUAM CODE ANNOTATED,
+RELATIVE TO INCLUDING POLICE PRECINCTS UNDER THE LIST OF EXCEPTIONS WHERE AN
+AUTHORIZED INDIVIDUAL SHALL NOT OPENLY CARRY A FIREARM OR CARRY A CONCEALE D
+FIREARM. 12/15/21 12/15/21 12/27/21 36‐69 12/27/21
+NOTES
+Received: 12/28/21
+Mess and Comm. Doc. No. 
+36GL‐21‐1458
+106‐36 (COR)
+As amended by the 
+Committee on Public Safety, 
+Emergency Response, 
+Military and Veteran Affairs, 
+Mayors Council, and Public 
+Transit.
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-21-1458.*
+
+Doc. No. 36GL-21-1458.*
+
+Doc. No. 36GL-21-1458.*
+
+Doc. No. 36GL-21-1458.*
+
+Doc. No. 36GL-21-1458.*
