@@ -1,0 +1,58 @@
+# Public Law 36-67
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY‐SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+12/28/2021 9:43 AM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Joe S. San Agustin
+V. Anthony Ada
+Frank Blas Jr.
+Joanne Brown
+Christopher M. Dueñas
+James C. Moylan
+Tina Rose Muña Barnes
+Telena Cruz Nelson
+Sabina Flores Perez
+Clynton E. Ridgell
+Amanda L. Shelton
+Telo T. Taitague
+Jose “Pedo” Terlaje
+Therese M. Terlaje
+Mary Camacho Torres
+AN ACT TO ADD A NEW SUBSECTION (8) TO § 15401(a) OF ARTICLE 4, CHAPTER 15, TITLE 4,
+GUAM CODE ANNOTATED RELATIVE TO AUTHORIZING THE GUAM ETHICS COMMISSION TO
+RETAIN LEGAL SERVICES.
+9/29/21
+1:08 p.m.
+10/1/21 Committee on General Government 
+Operations, Appropriations, and 
+Housing
+10/11/21
+9:00 a.m.
+10/20/21
+1:21 p.m.
+Request: 10/5/21
+10/12/21
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+12/6/21
+AN ACT TO ADD A NEW SUBSECTION (8) TO § 15401(a) OF ARTICLE 4, CHAPTER 15, TITLE 4,
+GUAM CODE ANNOTATED, RELATIVE TO AUTHORIZING THE GUAM ETHICS COMMISSION T O
+RETAIN LEGAL SERVICES. 12/15/21 12/15/21 12/27/21 36‐67 12/27/21
+205‐36 (LS)
+As amended on the Floor. 
+NOTES
+Received: 12/28/21
+Mess and Comm. Doc. No. 
+36GL‐21‐1456
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-21-1456.*
+
+Doc. No. 36GL-21-1456.*
+
+Doc. No. 36GL-21-1456.*
+
+Doc. No. 36GL-21-1456.*
