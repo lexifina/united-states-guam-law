@@ -1,0 +1,56 @@
+# Public Law 35-70
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+2/14/2020 9:01 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Telo T. Taitague
+Jose “Pedo” Terlaje
+AN ACT TO AMEND § 61545 OF SUBARTICLE 5, ARTICLE 5, CHAPTER
+61, DIVISION 2, TITLE 21, GUAM CODE ANNOTATED, RELATIVE TO
+VIOLATIONS INVOLVING OF SIGN REGULATIONS.
+5/23/19
+4:50 p.m.
+7/17/19 Committee on Health, 
+Tourism, Historic 
+Preservation, Land, and 
+Justice
+12/12/19
+8:00 a.m.
+1/21/20
+2:36 p.m.
+As amended by the Committee 
+on Health, Tourism, Historic 
+Preservation, Land, and Justice
+Request: 7/18/19
+8/28/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+1/27/20
+AN ACT TO AMEND § 61545 OF SUBARTICLE 5, ARTICLE 5, CHAPTER
+61, DIVISION 2, TITLE 21, GUAM CODE ANNOTATED, RELATIVE TO
+VIOLATIONS OF SIGN REGULATIONS.
+2/4/20 2/4/20 2/15/20 35‐70 2/13/20
+141‐35 (COR)
+As amended by the 
+Committee on Health, 
+Historic Preservation, Land 
+and Justice;
+and further amended on 
+the Floor NOTESReceived: 2/13/20
+Mess and Comm. Doc. No.
+35GL‐20‐1541.
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-20-1541.
+
+Doc. No. 35GL-20-1541.
+
+Doc. No. 35GL-20-1541.
+
+Doc. No. 35GL-20-1541.
