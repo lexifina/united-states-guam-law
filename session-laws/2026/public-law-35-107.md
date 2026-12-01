@@ -1,0 +1,74 @@
+# Public Law 35-107
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+11/4/2020 10:56 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Régine Biscoe Lee
+Telena Cruz Nelson
+Amanda L. Shelton
+Tina Rose Muña Barnes
+Sabina Flores Perez
+Clynton E. Ridgell
+Joe S. San Agustin
+ Louise B. Muña
+Kelly Marsh (Taitano), PhD
+AN ACT RELATIVE TO ESTABLISHING A TASK FORCE TO EXPLORE THE
+FEASIBILITY OF OBTAINING PARAMETRIC INSURANCE FOR THE REEF
+AND BEACH OF TUMON BAY AND TO FURTHER EXPLORE A PUBLIC‐
+PRIVATE PARTNERSHIP TO EFFECTUATE THE SAME.
+6/29/20
+11:34 a.m.
+7/10/20 Committee on Environment, 
+Revenue and Taxation, and 
+Procurement
+8/4/20
+9:00 a.m.
+10/13/20
+7:54 p.m.
+As amended by the 
+Committee on Environment, 
+Revenue and Taxation, and 
+Procurement
+Waiver: 7/13/20
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+10/12/20
+AN ACT TO ESTABLISH A TUMON BAY INSURANCE TASK FORCE TO
+EXPLORE THE FEASIBILITY OF OBTAINING PARAMETRIC INSURANCE
+FOR THE REEF AND BEACH OF TUMON BAY AND TO FURTHER EXPLORE
+A PUBLIC‐PRIVATE PARTNERSHIP TO EFFECTUATE THE SAME.
+10/19/20 10/19/20 10/30/20 35‐107 10/30/20
+NOTES
+Received: 10/30/20
+Mess and Comm. Doc. No.
+ 35GL‐20‐2394.
+372‐35 (COR)
+As amended by the 
+Committee on 
+Environment, Revenue 
+and Taxation, and 
+Procurement; and further 
+amended on the Floor
+CLERKS OFFICE Page 1
+
+Doc. No. 35GL-20-2394.*
+
+Doc. No. 35GL-20-2394.*
+
+Doc. No. 35GL-20-2394.*
+
+Doc. No. 35GL-20-2394.*
+
+Doc. No. 35GL-20-2394.*
+
+Doc. No. 35GL-20-2394.*
+
+Doc. No. 35GL-20-2394.*
+
+Doc. No. 35GL-20-2394.*
+
+Doc. No. 35GL-20-2394.*
