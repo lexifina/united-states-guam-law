@@ -1,0 +1,355 @@
+# Public Law 35-36
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+9/5/2019 10:36 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Joe S. San Agustin AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF TH E
+EXECUTIVE, LEGISLATIVE, AND JUDICIAL BRANCHES OF THE
+GOVERNMENT OF GUAM FOR FISCAL YEAR ENDING SEPTEMBER 30,
+2020, MAKING OTHER APPROPRIATIONS, AND ESTABLISHING
+MISCELLANEOUS AND ADMINISTRATIVE PROVISIONS.
+7/29/19
+2:05 p.m.
+7/29/19 Committee on General 
+Government Operations, 
+Appropriations, and Housing
+8/6/19
+9:00 a.m.
+8/20/19
+5:50 p.m.
+As amended by the Committee 
+on General Government 
+Operations, Appropriations, and 
+Housing
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+8/14/19
+AN ACT MAKING APPROPRIATIONS FOR THE OPERATIONS OF THE
+EXECUTIVE, LEGISLATIVE, AND JUDICIAL BRANCHES OF THE
+GOVERNMENT OF GUAM FOR FISCAL YEAR ENDING SEPTEMBER 30,
+2020, MAKING OTHER APPROPRIATIONS, AND ESTABLISHING
+MISCELLANEOUS AND ADMINISTRATIVE PROVISIONS.
+8/31/19 8/31/19 9/12/19 35‐36 9/4/19
+186‐35 (COR)
+As amended by the 
+Committee on General 
+Government Operations, 
+Appropriations, and 
+Housing; and further 
+amended in the 
+Committee of the Whole
+NOTES
+Received: 9/4/19
+Mess and Comm. Doc. No.
+ 35GL‐19‐0981.
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
+
+Doc. No. 35GL-19-0981.
