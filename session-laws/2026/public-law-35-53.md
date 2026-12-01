@@ -1,0 +1,59 @@
+# Public Law 35-53
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+11/29/2019 10:58 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Telo T. Taitague AN ACT TO AMEND § 3229(c)(7) OF ARTICLE 2, CHAPTER 3, DIVISION 1,
+TITLE 1112, GUAM CODE ANNOTATED, RELATIVE TO ESTABLISHING
+THE “ALCOHOLIC BEVERAGE COMPLIANCE FEES AND FINES FUND.”
+2/6/19
+3:02 p.m.
+2/13/19 Committee on General 
+Government Operations, 
+Appropriations, and Housing
+7/16/19
+9:00 a.m.
+11/7/19
+4:20 p.m.
+As amended by the Committee 
+on General Government 
+Operations, Appropriations, and 
+Housing
+Request 2/13/19
+3/26/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+11/12/19
+AN ACT TOAMEND § 3229(c)(7) OF ARTICLE 2, ANDADD A
+NEW § 3126 TO ARTICLE 1, BOTH OF CHAPTER 3, TITLE 11,
+GUAM CODE ANNOTATED, RELATIVE TO ESTABLISHING THE
+“ALCOHOLIC BEVERAGE COMPLIANCE FEES AND FINES FUND.”
+11/18/19 11/18/19 11/29/19 35-53 11/27/19
+40-35 (COR)
+As amended by the 
+Committee on General 
+Government Operations, 
+Appropriations, and 
+Housing; and further 
+amended in the 
+Committee
+of the Whole
+NOTES
+Received: 11/27/19
+Mess and Comm. Doc. No.
+ 35GL-19-1271.
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-19-1271.
+
+Doc. No. 35GL-19-1271.
+
+Doc. No. 35GL-19-1271.
+
+Doc. No. 35GL-19-1271.
