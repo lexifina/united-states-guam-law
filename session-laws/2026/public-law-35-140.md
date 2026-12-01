@@ -1,0 +1,70 @@
+# Public Law 35-140
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY-FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+1/26/2021 8:26 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Amanda L. Shelton
+Joe S. San Agustin
+Tina Rose Muña Barnes
+AN ACT TOADD A NEW ARTICLE 13 TO CHAPTER 2 OF DIVISION 1,
+TITLE 10, GUAM CODE ANNOTATED, RELATIVE TO THE
+ESTABLISHMENT OF THE SENIOR CITIZEN HOUSING TASK FORCE ACT
+OF 2020.
+10/5/20
+11:02 a.m.
+10/21/20 Committee on Higher 
+Education and the 
+Advancement of Women, 
+Youth, and Senior Citizens
+12/1/20
+3:30 p.m. 
+12/14/20
+6:33 p.m.
+As Amended by the Committee 
+on Higher 
+Education and the 
+Advancement of Women, 
+Youth, and Senior Citizens
+10/15/20
+SESSION DATE TITLE DATE PASSED TRANSMITTED DUE DATE PUBLIC LAW NO. DATE SIGNED
+12/7/20
+AN ACT TOADD A NEW ARTICLE 13 TO CHAPTER 2 OF DIVISION 1,
+TITLE 10, GUAM CODE ANNOTATED, RELATIVE TO ESTABLISHING THE
+SENIOR CITIZENS HOUSING TASK FORCE ACT OF 2020. 12/23/20 12/23/20 1/4/21 35-140 1/22/21
+NOTES
+Received: 1/22/21
+Mess and Comm. Doc. No.
+ 36GL-21-0096
+416-35 (COR)
+As amended by the 
+Committee on Higher 
+Education
+and the Advancement of 
+Women, Youth, 
+and Senior Citizens
+CLERKS OFFICE Page 1
+
+Doc. No. 36GL-21-0096.*
+
+Doc. No. 36GL-21-0096.*
+
+Doc. No. 36GL-21-0096.*
+
+Doc. No. 36GL-21-0096.*
+
+Doc. No. 36GL-21-0096.*
+
+Doc. No. 36GL-21-0096.*
+
+Doc. No. 36GL-21-0096.*
+
+Doc. No. 36GL-21-0096.*
+
+Doc. No. 36GL-21-0096.*
+
+Doc. No. 36GL-21-0096.*
