@@ -1,0 +1,64 @@
+# Public Law 35-42
+
+I Mina’trentai Singko Na Liheslaturan Guåhan
+THE THIRTY‐FIFTH GUAM LEGISLATURE
+Bill HISTORY 
+10/17/2019 8:28 AM
+I Mina'trentai Singko Na Liheslaturan Guåhan
+BILL STATUS
+BILL
+NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Sabina Flores Perez
+Telo T. Taitague
+Tina Rose Muña Barnes
+Kelly Marsh (Taitano), PhD 
+James C. Moylan
+AN ACT TO ADD A NEW § 104115.1 TO ARTICLE 1 OF CHAPTER 104,
+TITLE 21, GUAM CODE ANNOTATED, RELATIVE TO PUBLIC AWARENESS
+OF RADON RISKS AND THE REPORTING OF RADON RESULTS, UPON THE
+SALE OF REAL PROPERTY.
+6/21/19
+4:12 p.m.
+7/12/19 Committee on Environment, 
+Revenue and Taxation, and 
+Procurement
+8/7/19
+11:00 a.m.
+8/14/19
+3:36 p.m.
+As amended by the Committee 
+on Environment, Revenue and 
+Taxation, and Procurement
+Waiver: 7/2/19
+SESSION DATE TITLE DATE PASSED TRANSMITTED  DUE DATE PUBLIC LAW NO.  DATE SIGNED
+9/30/19
+AN ACT TO ADD A NEW § 104115.1 TO ARTICLE 1 OF CHAPTER 104,
+TITLE 21, GUAM CODE ANNOTATED, RELATIVE TO PUBLIC AWARENESS
+OF RADON RISKS AND THE REPORTING OF RADON RESULTS, UPON THE
+SALE OF REAL PROPERTY.
+10/4/19 10/7/19 10/18/19 35‐42 10/16/19
+169‐35 (COR)
+As amended by the 
+Committee on 
+Environment,
+Revenue and Taxation, 
+and Procurement; and 
+further
+amended on the Floor
+NOTES
+Received: 10/16/19
+Mess and Comm. Doc. No.
+ 35GL‐19‐1119.
+CLERKS OFFICE Page 1
+
+
+
+Doc. No. 35GL-19-1119.
+
+Doc. No. 35GL-19-1119.
+
+Doc. No. 35GL-19-1119.
+
+Doc. No. 35GL-19-1119.
+
+Doc. No. 35GL-19-1119.
