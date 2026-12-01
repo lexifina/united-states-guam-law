@@ -1,0 +1,53 @@
+# Public Law 36-99
+
+I Mina’trentai Sais Na Liheslaturan Guåhan
+THE THIRTY-SIXTH GUAM LEGISLATURE
+Bill HISTORY 
+5/16/2022 5:04 PM
+I Mina'trentai Sais Na Liheslaturan Guåhan
+BILL STATUS
+BILL NO. SPONSOR TITLE DATEINTRODUCED DATEREFERRED CMTEREFERRED PUBLICHEARINGDATE DATECOMMITTEEREPORT FILED FISCAL NOTES NOTES
+Sabina F. Perez
+Telo T. Taitague
+AN ACT TOAMEND § 13103 AND §§ 13104 (a)-(b) ALL OF CHAPTER 13, DIVISION 1, TITLE 12,
+GUAM CODE ANNOTATED AND TOAMEND § 2121 ARTICLE 1, CHAPTER 2 OF TITLE 28, GUAM
+ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO ESTABLISHING A FAIR PROCESS
+FOR RESOLVING PUBLIC UTILITY RATEPAYER DISPUTES.
+3/4/22
+4:31 p.m.
+3/11/22 Committee on Environment, Revenue 
+and Taxation, Labor, Procurement, and 
+Statistics, Research, and Planning
+3/23/22
+2:00 p.m.
+4/18/22
+8:39 a.m.
+ 
+As Amended by the Committee on 
+Environment, Revenue
+and Taxation, Labor, Procurement, 
+and Statistics, Research and 
+Planning 
+Request: 3/14/22
+Waiver: 3/22/22
+SESSION DATE TITLE DATE PASSED TRANSMITTED LAPSED PUBLIC LAW NO. DATE SIGNED
+4/22/22
+AN ACT TOAMEND §§ 13102(6), 13103, AND 13104 (a) AND (b) OF CHAPTER 13, DIVISION 1,
+TITLE 12, GUAM CODE ANNOTATED; AND TO AMEND § 2121 OF ARTICLE 1, CHAPTER 2, TITLE
+28, GUAM ADMINISTRATIVE RULES AND REGULATIONS, RELATIVE TO ESTABLISHINGA FAIR
+PROCESS FOR RESOLVING PUBLIC UTILITY RATEPAYER DISPUTES.
+4/29/22 5/2/22 5/13/22 36- 99 Lapsed into Law
+NOTES
+Received: 5/13/22
+Mess and Comm. Doc. No. 
+36GL-22-2030
+267-36 (COR)
+As amended by the 
+Committee on Environment, 
+Revenue and Taxation, 
+Labor, Procurement, and 
+Statistics, Research and 
+Planning; substituted; and 
+further substituted on the 
+Floor. 
+CLERKS OFFICE Page 1
